@@ -1,0 +1,159 @@
+{
+  "benchmark_version": "benchmark_v2.0.0",
+  "schema_version": "2.0.0",
+  "generated_at_utc": "2026-12-06T09:00:11.946810+00:00",
+  "seeds": {
+    "candidate_pool_seed": 42,
+    "pilot_sampling_seed": 303,
+    "annotator_a_shuffle_seed": 1101,
+    "annotator_b_shuffle_seed": 2202
+  },
+  "counts": {
+    "total_pairs": 500,
+    "total_scenarios": 25,
+    "candidates_per_scenario": 20,
+    "unique_schemes": 409,
+    "pilot_pairs": 50,
+    "pilot_scenarios": 25
+  },
+  "source_file_checksums_sha256": {
+    "ml-engine/data/schemes_cache.csv": "a74b23f5f12c0a472f288a4b0d1b341c976a385e32361a960e87313b2b755f75",
+    "ml-engine/data/scheme_embeddings.npy": "0699e9301d0fd8ece5a56fb935a0347b3174184349b3a2157b84ee1c45bf6f48",
+    "Schemes.csv": "31605736a693fb638cbb722d8a36f95ee46ddd13ce7ecc970a401ee4c3fd739e"
+  },
+  "v1_baseline_checksums_sha256": {
+    "remediation/data/benchmark_scenarios.csv": "56229247800bca817418040ffbb1b490a62ef71116f3711c0b56e3d7827643e4",
+    "remediation/data/benchmark_candidate_pairs_unlabeled.csv": "050b0697dccb494a5671a8c0e2f3a750f9f882aee6201119ea0b7ab2163ba1eb",
+    "remediation/data/benchmark_candidate_pairs_provenance.csv": "19b59502f066556e45cc7f97f9027a550a7faeab9493fa20dabd3147458b595b",
+    "remediation/annotation/annotator_A_sheet.csv": "8313ab14dce7234411d2455dcf4d98fc1e2d0a6914aa4eb0fd955d0766ec7759",
+    "remediation/annotation/annotator_B_sheet.csv": "7dc906efdcbabe3115a6e1b3d885ab4426d9fc28439bb921f06a6f74874c6686"
+  },
+  "generated_artifact_checksums_sha256": {
+    "remediation/v2/benchmark_v2_pairs_unlabeled.csv": "2cf9558bf54920cf076f2178ecd8133e4a55e883ed8d00f9156f57f89c631854",
+    "remediation/v2/benchmark_v2_provenance.csv": "48da594f6588d2883c7f74179852924f5b62f0eb77a8b26d196cb5ec4b6c1587",
+    "remediation/v2/annotator_A_sheet.csv": "d843555555281a24f53c39bbcef2da03422d738800128a905af2b0fac17625db",
+    "remediation/v2/annotator_B_sheet.csv": "6c33ab957c17155cd6bf996fada6238ad4f92da963a0eb29e21745a41cecb5b8",
+    "remediation/v2/pilot_50_A_sheet.csv": "8d22bb4a1f37cdcf206c67635b4058efc502ec78702fce0daedf87432e33b6b2",
+    "remediation/v2/pilot_50_B_sheet.csv": "290f5519c2f51b7e394091a5c1e7092d49c105285e77d2afe465b64f2ec9b441"
+  },
+  "warnings": [
+    "scheme_id=709 (Chief Minister Sustainable Agriculture Irrigation Scheme - Magel Tyala Shettale (Individual Farm Pond)) has NULL/empty MySQL 'beneficiary_type'; schemes_cache.csv applied db.py default 'Individual' -> V2 records 'Not specified in source record'.",
+    "scheme_id=2828 (National Handloom Development Programme: Concessional Credit/Weaver MUDRA Scheme) has NULL/empty MySQL 'beneficiary_type'; schemes_cache.csv applied db.py default 'Individual' -> V2 records 'Not specified in source record'.",
+    "scheme_id=3218 (Prabhuddha Overseas Scholarship) has NULL/empty MySQL 'beneficiary_type'; schemes_cache.csv applied db.py default 'Individual' -> V2 records 'Not specified in source record'.",
+    "scheme_id=3236 (Pradhan Mantri Jeevan Jyoti Bima Yojana) has NULL/empty documents_required in source database.",
+    "scheme_id=3276 (Pradhan Mantri Suraksha Bima Yojana) has NULL/empty documents_required in source database.",
+    "scheme_id=4693 (National Scholarship Scheme) has NULL/empty MySQL 'level'; schemes_cache.csv applied db.py default 'State' -> V2 records 'Not specified in source record'.",
+    "scheme_id=4693 (National Scholarship Scheme) has NULL/empty MySQL 'beneficiary_type'; schemes_cache.csv applied db.py default 'Individual' -> V2 records 'Not specified in source record'.",
+    "scheme_id=4699 (Crop Insurance Scheme (PMFBY) - Tamil Nadu) has NULL/empty MySQL 'beneficiary_type'; schemes_cache.csv applied db.py default 'Individual' -> V2 records 'Not specified in source record'."
+  ],
+  "validation_results": {
+    "overall_status": "PASS",
+    "total_checks": 10,
+    "passed_checks": 10,
+    "checks": [
+      {
+        "id": 1,
+        "name": "exact_500_unique_v1_pairs",
+        "passed": true,
+        "details": {
+          "row_count": 500,
+          "unique_pair_ids": 500
+        }
+      },
+      {
+        "id": 2,
+        "name": "all_409_schemes_complete_and_verified",
+        "passed": true,
+        "details": {
+          "unique_schemes": 409,
+          "missing_sources": 0,
+          "incomplete_core_fields": 0
+        }
+      },
+      {
+        "id": 3,
+        "name": "identical_coverage_and_schema_v2",
+        "passed": true,
+        "details": {
+          "columns": 23,
+          "leaked_columns": []
+        }
+      },
+      {
+        "id": 4,
+        "name": "independent_ordering_and_scenario_grouping",
+        "passed": true,
+        "details": {
+          "blocks_a": 25,
+          "blocks_b": 25,
+          "scenarios_with_distinct_candidate_order": 25
+        }
+      },
+      {
+        "id": 5,
+        "name": "no_prefilled_human_labels",
+        "passed": true,
+        "details": {
+          "errors": []
+        }
+      },
+      {
+        "id": 6,
+        "name": "no_missing_required_fields",
+        "passed": true,
+        "details": {
+          "missing_context_counts": {}
+        }
+      },
+      {
+        "id": 7,
+        "name": "zero_silent_text_truncation",
+        "passed": true,
+        "details": {
+          "text_parity_mismatches": 0
+        }
+      },
+      {
+        "id": 8,
+        "name": "html_normalization_clean",
+        "passed": true,
+        "details": {
+          "residual_html_tag_cells": 0,
+          "residual_html_entity_cells": 0
+        }
+      },
+      {
+        "id": 9,
+        "name": "correct_provenance_quotas",
+        "passed": true,
+        "details": {
+          "global_quotas": {
+            "IN_STATE_OR_CENTRAL_SEMANTIC": 150,
+            "SAME_STATE_CATEGORY_CORE": 100,
+            "ADJACENT_DOMAIN": 100,
+            "CONTROLLED_OUT_OF_STATE": 75,
+            "HARD_DISJOINT_NEGATIVE": 75
+          },
+          "pilot_quotas": {
+            "IN_STATE_OR_CENTRAL_SEMANTIC": 15,
+            "ADJACENT_DOMAIN": 10,
+            "SAME_STATE_CATEGORY_CORE": 10,
+            "HARD_DISJOINT_NEGATIVE": 8,
+            "CONTROLLED_OUT_OF_STATE": 7
+          },
+          "unknown_misclassified": 0
+        }
+      },
+      {
+        "id": 10,
+        "name": "correct_pilot_50_coverage",
+        "passed": true,
+        "details": {
+          "pilot_rows_a": 50,
+          "pilot_rows_b": 50,
+          "scenarios_covered": 25
+        }
+      }
+    ]
+  }
+}

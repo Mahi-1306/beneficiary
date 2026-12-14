@@ -1,0 +1,15 @@
+config_id,description,track,ndcg_at_1_all25,ndcg_at_2_all25,ndcg_at_1_nonzero_ideal,ndcg_at_2_nonzero_ideal,precision_at_1_ge2,precision_at_1_ge1,mrr_ge2_all25,mrr_ge2_valid_queries,mrr_ge1_all25,tied_scenarios,out_of_state_top1_count,unknown_top1_count,strict_accessible_empty_scenarios
+Exp1_Keyword_Baseline,Java keyword/state baseline (matchesRequestedState + domain gate),TRACK_A_TOPICAL,0.7181,0.8795,0.748,0.9162,0.56,0.84,0.62,0.9118,0.9,2,0,0,0
+Exp1_Keyword_Baseline,Java keyword/state baseline (matchesRequestedState + domain gate),TRACK_B_JURISDICTION_FILTERED,0.8133,0.8823,0.8841,0.9591,0.56,0.84,0.58,0.9667,0.88,2,0,0,0
+Exp2_Semantic_Baseline,Pure all-MiniLM-L6-v2 cosine similarity (unfiltered),TRACK_A_TOPICAL,0.9067,0.9437,0.9444,0.9831,0.6,0.96,0.64,0.9412,0.96,0,7,0,0
+Exp2_Semantic_Baseline,Pure all-MiniLM-L6-v2 cosine similarity (unfiltered),TRACK_B_JURISDICTION_FILTERED,0.6533,0.8233,0.7101,0.8949,0.36,0.68,0.48,0.8,0.8,0,7,0,0
+Exp3_Heuristic_Baseline,0.6*sem + 0.2*state + 0.2*category (from train_model.py),TRACK_A_TOPICAL,0.7981,0.9091,0.8313,0.9469,0.56,0.92,0.62,0.9118,0.94,0,0,0,0
+Exp3_Heuristic_Baseline,0.6*sem + 0.2*state + 0.2*category (from train_model.py),TRACK_B_JURISDICTION_FILTERED,0.8933,0.9119,0.971,0.9912,0.56,0.92,0.58,0.9667,0.92,0,0,0,0
+Exp4_Semantic_Strict_Jurisdiction,"Tiered (IN_STATE/CENTRAL > UNKNOWN > OUT_OF_STATE), ranked by MiniLM",TRACK_A_TOPICAL,0.7981,0.9091,0.8313,0.9469,0.56,0.92,0.62,0.9118,0.94,0,0,0,0
+Exp4_Semantic_Strict_Jurisdiction,"Tiered (IN_STATE/CENTRAL > UNKNOWN > OUT_OF_STATE), ranked by MiniLM",TRACK_B_JURISDICTION_FILTERED,0.8933,0.9119,0.971,0.9912,0.56,0.92,0.58,0.9667,0.92,0,0,0,0
+Exp5_Semantic_Plus_Lexical_Jurisdiction,Tiered + 0.5*sem + 0.5*(lex/(lex+200)),TRACK_A_TOPICAL,0.7581,0.8943,0.7897,0.9316,0.56,0.88,0.62,0.9118,0.92,0,0,0,0
+Exp5_Semantic_Plus_Lexical_Jurisdiction,Tiered + 0.5*sem + 0.5*(lex/(lex+200)),TRACK_B_JURISDICTION_FILTERED,0.8533,0.8971,0.9275,0.9751,0.56,0.88,0.58,0.9667,0.9,0,0,0,0
+Exp6_Semantic_Lexical_Category_Jurisdiction,Tiered + 0.50*sem + 0.30*lex_norm + 0.20*cat (domain-gated),TRACK_A_TOPICAL,0.7581,0.8943,0.7897,0.9316,0.56,0.88,0.62,0.9118,0.92,1,0,0,0
+Exp6_Semantic_Lexical_Category_Jurisdiction,Tiered + 0.50*sem + 0.30*lex_norm + 0.20*cat (domain-gated),TRACK_B_JURISDICTION_FILTERED,0.8533,0.8971,0.9275,0.9751,0.56,0.88,0.58,0.9667,0.9,1,0,0,0
+Exp7_RRF_Semantic_Lexical_Jurisdiction,"RRF (k=60, semantic rank + positive lexical rank) + jurisdiction tiering",TRACK_A_TOPICAL,0.7581,0.8943,0.7897,0.9316,0.56,0.88,0.62,0.9118,0.92,2,0,0,0
+Exp7_RRF_Semantic_Lexical_Jurisdiction,"RRF (k=60, semantic rank + positive lexical rank) + jurisdiction tiering",TRACK_B_JURISDICTION_FILTERED,0.8533,0.8971,0.9275,0.9751,0.56,0.88,0.58,0.9667,0.9,2,0,0,0

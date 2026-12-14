@@ -2,7 +2,7 @@
 
 ## Overview
 
-A Spring Boot 4.1 (Java 21) REST API that guides a beneficiary through a multi-step workflow:
+A Spring Boot 4.1 (Java 21) REST APyI that guides a beneficiary through a multi-step workflow:
 1. Express a need in plain text → AI/deterministic intent derivation
 2. Receive recommended government schemes
 3. Upload identity/income/other documents → OCR + classification + data extraction

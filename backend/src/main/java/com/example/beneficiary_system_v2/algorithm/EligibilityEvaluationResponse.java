@@ -9,6 +9,7 @@ public record EligibilityEvaluationResponse(
         EligibilityStatus status,
         String message,
         SchemeResults schemeResults,
+        List<EligibilityCriterion> criteria,
         List<String> missingFields,
         boolean conflictDetected,
         boolean insufficientInformation,

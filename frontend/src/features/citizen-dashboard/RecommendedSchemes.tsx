@@ -53,7 +53,7 @@ function SchemeCard({
             <Badge variant={scheme.status === 'OPEN' ? 'success' : 'muted'} size="sm">
               {scheme.status}
             </Badge>
-            {scheme.eligibilityScore > 0 && (
+            {scheme.eligibilityScore != null && scheme.eligibilityScore > 0 && (
               <span className="text-[10px] font-medium text-[var(--muted-foreground)]">
                 Match {scheme.eligibilityScore}
               </span>
@@ -145,9 +145,17 @@ export default function RecommendedSchemes({ workflow }: { workflow: Workflow })
     mutationFn: (schemeId: number) => workflowsApi.selectScheme(workflow.id, schemeId),
     onSuccess: (updated) => {
       updateWorkflowStatus(workflow.id, updated.status)
-      queryClient.setQueryData<Workflow>(['workflow', workflow.id], (prev) =>
-        prev ? { ...prev, status: updated.status as Workflow['status'] } : prev,
-      )
+      queryClient.setQueryData<Workflow>(['workflow', workflow.id], (prev) => {
+        if (!prev) return prev
+        const chosen = (prev.recommendedSchemes ?? []).find((s) => s.id === updated.schemeId) ?? prev.selectedScheme
+        return {
+          ...prev,
+          status: updated.status as Workflow['status'],
+          selectedScheme: chosen ?? prev.selectedScheme,
+        }
+      })
+      queryClient.invalidateQueries({ queryKey: ['workflow', workflow.id] })
+      queryClient.invalidateQueries({ queryKey: ['requirements', workflow.id] })
       navigate(`/dashboard/workflow/${workflow.id}/documents`)
     },
     onError: (err) => setError(normalizeApiError(err)),

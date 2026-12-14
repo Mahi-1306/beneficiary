@@ -35,7 +35,7 @@ export default function SchemeDetail() {
     )
   }
 
-  const docs = scheme.documentsRequired?.split(',').filter(Boolean) ?? []
+  const docs = scheme.documentsRequired?.split(/[\n,;]+/).map((s) => s.trim()).filter(Boolean) ?? []
 
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
@@ -47,33 +47,74 @@ export default function SchemeDetail() {
         <div className="bg-gradient-to-r from-[var(--primary)] to-[#2a3a7a] px-8 py-8 text-white">
           <div className="flex flex-wrap gap-2 mb-4">
             <Badge variant="accent" size="md">{scheme.category}</Badge>
-            <Badge variant={scheme.status === 'OPEN' ? 'success' : 'muted'} size="md">{scheme.status}</Badge>
+            <Badge variant={scheme.status === 'OPEN' || scheme.status === 'ACTIVE' ? 'success' : 'muted'} size="md">{scheme.status}</Badge>
             {scheme.verified && <Badge variant="success" size="md">✓ Verified</Badge>}
+            {scheme.beneficiaryType && <Badge variant="muted" size="md">{scheme.beneficiaryType}</Badge>}
           </div>
           <h1 className="font-display text-3xl mb-2">{scheme.schemeName}</h1>
-          <p className="text-white/60 text-sm">{scheme.department} · {scheme.state}</p>
+          <p className="text-white/60 text-sm">
+            {scheme.department || scheme.ministry || 'Government of India'} · {scheme.state || 'All India'}
+          </p>
         </div>
 
         <div className="p-8 space-y-8">
+          {/* Structured Criteria Highlights if available */}
+          {(scheme.ageMin || scheme.ageMax || scheme.incomeMax || scheme.genderCriteria || scheme.casteCriteria) && (
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 p-4 bg-[var(--secondary)] rounded-[var(--radius)] text-sm">
+              <div>
+                <span className="block text-xs text-[var(--muted-foreground)]">Age Criteria</span>
+                <span className="font-semibold text-[var(--foreground)]">
+                  {scheme.ageMin && scheme.ageMax ? `${scheme.ageMin} - ${scheme.ageMax} yrs` :
+                   scheme.ageMin ? `${scheme.ageMin}+ yrs` :
+                   scheme.ageMax ? `Up to ${scheme.ageMax} yrs` : 'No age limit'}
+                </span>
+              </div>
+              <div>
+                <span className="block text-xs text-[var(--muted-foreground)]">Max Annual Income</span>
+                <span className="font-semibold text-[var(--foreground)]">
+                  {scheme.incomeMax ? `₹${scheme.incomeMax.toLocaleString('en-IN')}` : 'No income cap'}
+                </span>
+              </div>
+              <div>
+                <span className="block text-xs text-[var(--muted-foreground)]">Eligible Gender</span>
+                <span className="font-semibold text-[var(--foreground)] capitalize">
+                  {scheme.genderCriteria || 'All genders'}
+                </span>
+              </div>
+              <div>
+                <span className="block text-xs text-[var(--muted-foreground)]">Target Category</span>
+                <span className="font-semibold text-[var(--foreground)]">
+                  {scheme.casteCriteria && scheme.casteCriteria !== '[]' ? scheme.casteCriteria.replace(/[\[\]"]/g, '') : 'All Categories'}
+                </span>
+              </div>
+            </div>
+          )}
+
           <Section title="About this Scheme">
-            <p className="text-[var(--muted-foreground)] leading-relaxed">{scheme.description}</p>
+            <p className="text-[var(--muted-foreground)] leading-relaxed whitespace-pre-line">{scheme.description}</p>
           </Section>
 
           <Section title="Benefits">
-            <p className="text-[var(--muted-foreground)] leading-relaxed">{scheme.benefits}</p>
+            <p className="text-[var(--muted-foreground)] leading-relaxed whitespace-pre-line">{scheme.benefits}</p>
           </Section>
 
           <Section title="Eligibility">
-            <p className="text-[var(--muted-foreground)] leading-relaxed">{scheme.eligibility}</p>
+            <p className="text-[var(--muted-foreground)] leading-relaxed whitespace-pre-line">{scheme.eligibility}</p>
           </Section>
 
           {docs.length > 0 && (
             <Section title="Documents Required">
               <ul className="flex flex-wrap gap-2">
                 {docs.map((doc) => (
-                  <Badge key={doc} variant="muted" size="md">{doc.trim().replace(/_/g, ' ')}</Badge>
+                  <Badge key={doc} variant="muted" size="md">{doc.replace(/^[-•*]\s*/, '').replace(/_/g, ' ')}</Badge>
                 ))}
               </ul>
+            </Section>
+          )}
+
+          {scheme.application && (
+            <Section title="How to Apply">
+              <p className="text-[var(--muted-foreground)] leading-relaxed whitespace-pre-line">{scheme.application}</p>
             </Section>
           )}
 
@@ -84,6 +125,16 @@ export default function SchemeDetail() {
             >
               Check My Eligibility
             </Button>
+            {scheme.applicationLink && (
+              <a
+                href={scheme.applicationLink}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm font-semibold rounded-[var(--radius)] bg-[var(--primary)] text-white hover:opacity-90 transition-opacity"
+              >
+                Apply Online ↗
+              </a>
+            )}
             {scheme.officialLink && (
               <a
                 href={scheme.officialLink}
@@ -97,7 +148,7 @@ export default function SchemeDetail() {
             )}
           </div>
           <p className="text-xs text-[var(--muted-foreground)]">
-            ↗ Official website links take you away from this platform to the government portal.
+            ↗ External links redirect to official government department portals.
           </p>
         </div>
       </div>

@@ -25,6 +25,8 @@ export const DOCUMENT_CLASSIFICATION_LABELS: Record<DocumentClassification, stri
   DISABILITY_CERTIFICATE: 'Disability Certificate',
   BANK_PASSBOOK: 'Bank Passbook',
   FARMER_LAND_RECORD: 'Farmer/Land Record',
+  MARKSHEET_12TH: 'Class 12 Marksheet',
+  PREVIOUS_YEAR_MARKSHEET: 'Previous Year Marksheet',
   UNKNOWN: 'Unknown Document',
 }
 

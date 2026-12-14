@@ -1,0 +1,655 @@
+{
+  "fastApiHealth": {
+    "status": "UP",
+    "embeddingCount": 4703,
+    "embeddingDimension": 384,
+    "modelName": "all-MiniLM-L6-v2",
+    "offlineLoaded": true
+  },
+  "mysqlSchemeCount": 4703,
+  "frontendApiContractCompatible": true,
+  "semanticServiceRunningResults": [
+    {
+      "domain": "Education",
+      "citizenState": "Tamil Nadu",
+      "query": "I am an undergraduate college student in Tamil Nadu looking for scholarship for tuition fees",
+      "workflowId": 133,
+      "rankingSourceExpected": "HYBRID_SEMANTIC",
+      "createWorkflowLatencyMs": 2721.92,
+      "getWorkflowLatencyMs": 150.16,
+      "standaloneSemanticLatencyMs": 255.76,
+      "returnedCount": 5,
+      "duplicateCount": 0,
+      "outOfStateLeakage": 0,
+      "schemes": [
+        {
+          "schemeId": 3963,
+          "schemeName": "Scholarships to Students Studying in Central Government Institution like IIT, IIM, IIIT, NIT and Central Universities",
+          "state": "Tamil Nadu",
+          "level": "State",
+          "category": "Education & Learning",
+          "jurisdictionClassification": "IN_STATE_MATCH"
+        },
+        {
+          "schemeId": 2864,
+          "schemeName": "National Scholarship For Post Graduate Studies",
+          "state": "All India",
+          "level": "Central",
+          "category": "Education & Learning",
+          "jurisdictionClassification": "CENTRAL_ALL_INDIA"
+        },
+        {
+          "schemeId": 1473,
+          "schemeName": "Free Education Scholarship for Three-Year Diploma (Polytechnic Courses)",
+          "state": "Tamil Nadu",
+          "level": "State",
+          "category": "Education & Learning",
+          "jurisdictionClassification": "IN_STATE_MATCH"
+        },
+        {
+          "schemeId": 1472,
+          "schemeName": "Free Education Scholarship for Professional Courses (Engineering, Medical, Agriculture, Veterinary, and Law)",
+          "state": "Tamil Nadu",
+          "level": "State",
+          "category": "Education & Learning",
+          "jurisdictionClassification": "IN_STATE_MATCH"
+        },
+        {
+          "schemeId": 3926,
+          "schemeName": "Scholarship (Above VIII Standard) - Tamil Nadu",
+          "state": "Tamil Nadu",
+          "level": "State",
+          "category": "Education & Learning, Social welfare & Empowerment",
+          "jurisdictionClassification": "IN_STATE_MATCH"
+        }
+      ]
+    },
+    {
+      "domain": "Healthcare",
+      "citizenState": "Maharashtra",
+      "query": "Need financial assistance for major hospital surgery and medical treatment in Maharashtra",
+      "workflowId": 134,
+      "rankingSourceExpected": "HYBRID_SEMANTIC",
+      "createWorkflowLatencyMs": 1228.67,
+      "getWorkflowLatencyMs": 60.67,
+      "standaloneSemanticLatencyMs": 27.98,
+      "returnedCount": 5,
+      "duplicateCount": 0,
+      "outOfStateLeakage": 0,
+      "schemes": [
+        {
+          "schemeId": 1287,
+          "schemeName": "Financial Assistance for Normal Delivery and Surgical Delivery",
+          "state": "Maharashtra",
+          "level": "State",
+          "category": "Women and Child",
+          "jurisdictionClassification": "IN_STATE_MATCH"
+        },
+        {
+          "schemeId": 2447,
+          "schemeName": "Medical Assistance for the Treatment of Critical Illness",
+          "state": "Maharashtra",
+          "level": "State",
+          "category": "Health & Wellness",
+          "jurisdictionClassification": "IN_STATE_MATCH"
+        },
+        {
+          "schemeId": 1139,
+          "schemeName": "Educational Assistance for Medical and Engineering Courses",
+          "state": "Maharashtra",
+          "level": "State",
+          "category": "Education & Learning",
+          "jurisdictionClassification": "IN_STATE_MATCH"
+        },
+        {
+          "schemeId": 204,
+          "schemeName": "AFFDF-Financial Assistance For Treatment Of Serious Diseases To Non Pensioner Ex-Servicemen (All Ranks)/Widows",
+          "state": "All India",
+          "level": "Central",
+          "category": "Health & Wellness",
+          "jurisdictionClassification": "CENTRAL_ALL_INDIA"
+        },
+        {
+          "schemeId": 1347,
+          "schemeName": "Financial Assistance To Disabled For Self Employment",
+          "state": "Maharashtra",
+          "level": "State",
+          "category": "Skills & Employment, Social welfare & Empowerment, Business & Entrepreneurship",
+          "jurisdictionClassification": "IN_STATE_MATCH"
+        }
+      ]
+    },
+    {
+      "domain": "Agriculture",
+      "citizenState": "Tamil Nadu",
+      "query": "Heavy rain destroyed my paddy crop in Tamil Nadu and I need financial relief",
+      "workflowId": 135,
+      "rankingSourceExpected": "HYBRID_SEMANTIC",
+      "createWorkflowLatencyMs": 884.74,
+      "getWorkflowLatencyMs": 44.5,
+      "standaloneSemanticLatencyMs": 17.44,
+      "returnedCount": 5,
+      "duplicateCount": 0,
+      "outOfStateLeakage": 0,
+      "schemes": [
+        {
+          "schemeId": 3445,
+          "schemeName": "Quality Paddy Seed Distribution",
+          "state": "Tamil Nadu",
+          "level": "State",
+          "category": "Agriculture,Rural & Environment",
+          "jurisdictionClassification": "IN_STATE_MATCH"
+        },
+        {
+          "schemeId": 1226,
+          "schemeName": "Farmers Training",
+          "state": "Tamil Nadu",
+          "level": "State",
+          "category": "Agriculture,Rural & Environment",
+          "jurisdictionClassification": "IN_STATE_MATCH"
+        },
+        {
+          "schemeId": 4699,
+          "schemeName": "Crop Insurance Scheme (PMFBY) - Tamil Nadu",
+          "state": "Tamil Nadu",
+          "level": "STATE",
+          "category": "Agriculture",
+          "jurisdictionClassification": "IN_STATE_MATCH"
+        },
+        {
+          "schemeId": 985,
+          "schemeName": "Distribution of Manually Operated Plant Protection Equipment",
+          "state": "Tamil Nadu",
+          "level": "State",
+          "category": "Agriculture,Rural & Environment",
+          "jurisdictionClassification": "IN_STATE_MATCH"
+        },
+        {
+          "schemeId": 3450,
+          "schemeName": "Rainfed Area Development",
+          "state": "All India",
+          "level": "Central",
+          "category": "Agriculture,Rural & Environment",
+          "jurisdictionClassification": "CENTRAL_ALL_INDIA"
+        }
+      ]
+    },
+    {
+      "domain": "Employment",
+      "citizenState": "Karnataka",
+      "query": "Unemployed youth seeking free vocational skill training and job placement in Karnataka",
+      "workflowId": 136,
+      "rankingSourceExpected": "HYBRID_SEMANTIC",
+      "createWorkflowLatencyMs": 802.34,
+      "getWorkflowLatencyMs": 68.39,
+      "standaloneSemanticLatencyMs": 19.39,
+      "returnedCount": 5,
+      "duplicateCount": 0,
+      "outOfStateLeakage": 0,
+      "schemes": [
+        {
+          "schemeId": 4082,
+          "schemeName": "Skill Development Training Karnataka",
+          "state": "Karnataka",
+          "level": "State",
+          "category": "Skills & Employment",
+          "jurisdictionClassification": "IN_STATE_MATCH"
+        },
+        {
+          "schemeId": 796,
+          "schemeName": "Community Based Training Scheme",
+          "state": "Karnataka",
+          "level": "State",
+          "category": "Skills & Employment",
+          "jurisdictionClassification": "IN_STATE_MATCH"
+        },
+        {
+          "schemeId": 4087,
+          "schemeName": "Skill Upgradation Program Karnataka",
+          "state": "Karnataka",
+          "level": "State",
+          "category": "Skills & Employment",
+          "jurisdictionClassification": "IN_STATE_MATCH"
+        },
+        {
+          "schemeId": 4044,
+          "schemeName": "Sikhligar\u2019s Community Development Scheme",
+          "state": "Karnataka",
+          "level": "State",
+          "category": "Business & Entrepreneurship, Skills & Employment",
+          "jurisdictionClassification": "IN_STATE_MATCH"
+        },
+        {
+          "schemeId": 4291,
+          "schemeName": "Supply of Tool Kits to their Trained Workers",
+          "state": "Karnataka",
+          "level": "State",
+          "category": "Skills & Employment",
+          "jurisdictionClassification": "IN_STATE_MATCH"
+        }
+      ]
+    },
+    {
+      "domain": "Housing",
+      "citizenState": "Uttar Pradesh",
+      "query": "Low income rural family needing financial subsidy to build a concrete pucca house in Uttar Pradesh",
+      "workflowId": 137,
+      "rankingSourceExpected": "HYBRID_SEMANTIC",
+      "createWorkflowLatencyMs": 787.04,
+      "getWorkflowLatencyMs": 30.7,
+      "standaloneSemanticLatencyMs": 23.45,
+      "returnedCount": 5,
+      "duplicateCount": 0,
+      "outOfStateLeakage": 0,
+      "schemes": [
+        {
+          "schemeId": 3124,
+          "schemeName": "PM Janjati Adivasi Nyaya Maha Abhiyan (PM JANMAN)",
+          "state": "All India",
+          "level": "Central",
+          "category": "Housing & Shelter, Utility & Sanitation, Health & Wellness, Education & Learning",
+          "jurisdictionClassification": "CENTRAL_ALL_INDIA"
+        },
+        {
+          "schemeId": 3224,
+          "schemeName": "Pradhan Mantri Awas Yojana - Urban",
+          "state": "All India",
+          "level": "Central",
+          "category": "Housing & Shelter, Utility & Sanitation",
+          "jurisdictionClassification": "CENTRAL_ALL_INDIA"
+        },
+        {
+          "schemeId": 849,
+          "schemeName": "Credit Linked Subsidy Scheme for Middle Income Group",
+          "state": "All India",
+          "level": "Central",
+          "category": "Housing & Shelter",
+          "jurisdictionClassification": "CENTRAL_ALL_INDIA"
+        },
+        {
+          "schemeId": 665,
+          "schemeName": "Central Assistance For One Time Settlement Of Displaced Families From PoK And Chhamb Under Prime Minister's Development Package",
+          "state": "All India",
+          "level": "Central",
+          "category": "Agriculture,Rural & Environment, Banking,Financial Services and Insurance, Business & Entrepreneurship, Housing & Shelter, Skills & Employment, Social welfare & Empowerment",
+          "jurisdictionClassification": "CENTRAL_ALL_INDIA"
+        },
+        {
+          "schemeId": 3221,
+          "schemeName": "Pradhan Mantri Anusuchit Jaati Abhyuday Yojana (PM-AJAY) - Adarsh Gram",
+          "state": "All India",
+          "level": "Central",
+          "category": "Social welfare & Empowerment, Transport & Infrastructure, Agriculture,Rural & Environment",
+          "jurisdictionClassification": "CENTRAL_ALL_INDIA"
+        }
+      ]
+    },
+    {
+      "domain": "Pension",
+      "citizenState": "Gujarat",
+      "query": "Senior citizen above 65 years looking for monthly old age pension assistance in Gujarat",
+      "workflowId": 138,
+      "rankingSourceExpected": "HYBRID_SEMANTIC",
+      "createWorkflowLatencyMs": 686.79,
+      "getWorkflowLatencyMs": 41.76,
+      "standaloneSemanticLatencyMs": 20.59,
+      "returnedCount": 5,
+      "duplicateCount": 0,
+      "outOfStateLeakage": 0,
+      "schemes": [
+        {
+          "schemeId": 1344,
+          "schemeName": "Financial Assistance to Destitute Elderly and Disabled Person",
+          "state": "Gujarat",
+          "level": "State",
+          "category": "Social welfare & Empowerment",
+          "jurisdictionClassification": "IN_STATE_MATCH"
+        },
+        {
+          "schemeId": 2939,
+          "schemeName": "NSAP - Indira Gandhi National Old Age Pension Scheme",
+          "state": "All India",
+          "level": "Central",
+          "category": "Social welfare & Empowerment, Banking,Financial Services and Insurance",
+          "jurisdictionClassification": "CENTRAL_ALL_INDIA"
+        },
+        {
+          "schemeId": 3240,
+          "schemeName": "Pradhan Mantri Kisan Maandhan Yojana",
+          "state": "All India",
+          "level": "Central",
+          "category": "Agriculture,Rural & Environment, Banking,Financial Services and Insurance, Social welfare & Empowerment",
+          "jurisdictionClassification": "CENTRAL_ALL_INDIA"
+        },
+        {
+          "schemeId": 2807,
+          "schemeName": "National Family Benefit Scheme - Gujarat",
+          "state": "Gujarat",
+          "level": "State",
+          "category": "Social welfare & Empowerment",
+          "jurisdictionClassification": "IN_STATE_MATCH"
+        },
+        {
+          "schemeId": 448,
+          "schemeName": "AVYAY - National Action Plan for Senior Citizens: Health and Shelter for Senior Citizens",
+          "state": "All India",
+          "level": "Central",
+          "category": "Housing & Shelter, Social welfare & Empowerment, Health & Wellness",
+          "jurisdictionClassification": "CENTRAL_ALL_INDIA"
+        }
+      ]
+    },
+    {
+      "domain": "Entrepreneurship",
+      "citizenState": "Rajasthan",
+      "query": "Small retail shop needing business loan in Rajasthan",
+      "workflowId": 139,
+      "rankingSourceExpected": "HYBRID_SEMANTIC",
+      "createWorkflowLatencyMs": 733.47,
+      "getWorkflowLatencyMs": 61.09,
+      "standaloneSemanticLatencyMs": 20.62,
+      "returnedCount": 5,
+      "duplicateCount": 0,
+      "outOfStateLeakage": 0,
+      "schemes": [
+        {
+          "schemeId": 1882,
+          "schemeName": "Indira Gandhi Shehri Credit Card Yojana",
+          "state": "Rajasthan",
+          "level": "State",
+          "category": "Social welfare & Empowerment",
+          "jurisdictionClassification": "IN_STATE_MATCH"
+        },
+        {
+          "schemeId": 4157,
+          "schemeName": "Stand-Up India",
+          "state": "All India",
+          "level": "Central",
+          "category": "Business & Entrepreneurship, Banking,Financial Services and Insurance, Social welfare & Empowerment",
+          "jurisdictionClassification": "CENTRAL_ALL_INDIA"
+        },
+        {
+          "schemeId": 2739,
+          "schemeName": "Mukhyamantri Vishesh Yogyajan Swaraozgar Yojana",
+          "state": "Rajasthan",
+          "level": "State",
+          "category": "Business & Entrepreneurship",
+          "jurisdictionClassification": "IN_STATE_MATCH"
+        },
+        {
+          "schemeId": 372,
+          "schemeName": "Assistance for Quality Enhancement",
+          "state": "Rajasthan",
+          "level": "State",
+          "category": "Business & Entrepreneurship",
+          "jurisdictionClassification": "IN_STATE_MATCH"
+        },
+        {
+          "schemeId": 4347,
+          "schemeName": "Technology Acquisition Assistance",
+          "state": "Rajasthan",
+          "level": "State",
+          "category": "Business & Entrepreneurship",
+          "jurisdictionClassification": "IN_STATE_MATCH"
+        }
+      ]
+    },
+    {
+      "domain": "Unrelated_Gibberish",
+      "citizenState": null,
+      "query": "quantum spaceship propulsion blueprint xyzzy",
+      "workflowId": 140,
+      "rankingSourceExpected": "HYBRID_SEMANTIC",
+      "createWorkflowLatencyMs": 2871.26,
+      "getWorkflowLatencyMs": 31.27,
+      "standaloneSemanticLatencyMs": null,
+      "returnedCount": 0,
+      "duplicateCount": 0,
+      "outOfStateLeakage": 0,
+      "schemes": []
+    },
+    {
+      "domain": "Unknown_State_Student",
+      "citizenState": null,
+      "query": "I am a college student looking for tuition scholarship support",
+      "workflowId": 141,
+      "rankingSourceExpected": "HYBRID_SEMANTIC",
+      "createWorkflowLatencyMs": 1816.38,
+      "getWorkflowLatencyMs": 57.35,
+      "standaloneSemanticLatencyMs": null,
+      "returnedCount": 5,
+      "duplicateCount": 0,
+      "outOfStateLeakage": 0,
+      "schemes": [
+        {
+          "schemeId": 4693,
+          "schemeName": "National Scholarship Scheme",
+          "state": "All India",
+          "level": null,
+          "category": "Education",
+          "jurisdictionClassification": "CENTRAL_ALL_INDIA"
+        },
+        {
+          "schemeId": 2864,
+          "schemeName": "National Scholarship For Post Graduate Studies",
+          "state": "All India",
+          "level": "Central",
+          "category": "Education & Learning",
+          "jurisdictionClassification": "CENTRAL_ALL_INDIA"
+        },
+        {
+          "schemeId": 2032,
+          "schemeName": "IVRI Institute Scholarship For M.V.Sc. And Ph.D.",
+          "state": "All India",
+          "level": "Central",
+          "category": "Education & Learning",
+          "jurisdictionClassification": "CENTRAL_ALL_INDIA"
+        },
+        {
+          "schemeId": 2871,
+          "schemeName": "National Talent Scholarship Undergraduate",
+          "state": "All India",
+          "level": "Central",
+          "category": "Education & Learning",
+          "jurisdictionClassification": "CENTRAL_ALL_INDIA"
+        },
+        {
+          "schemeId": 672,
+          "schemeName": "Centrally Sponsored Scheme of Pre-matric Scholarship to Other Backward Classes (OBC) for Studies in India",
+          "state": "All India",
+          "level": "Central",
+          "category": "Social welfare & Empowerment, Education & Learning",
+          "jurisdictionClassification": "CENTRAL_ALL_INDIA"
+        }
+      ]
+    }
+  ],
+  "semanticServiceStoppedOutageFallbackResults": [
+    {
+      "domain": "Education",
+      "citizenState": "Tamil Nadu",
+      "query": "I am an undergraduate college student in Tamil Nadu looking for scholarship for tuition fees",
+      "workflowId": 142,
+      "rankingSourceExpected": "LEXICAL_FALLBACK",
+      "createWorkflowLatencyMs": 689.69,
+      "getWorkflowLatencyMs": 40.16,
+      "returnedCount": 5,
+      "schemes": [
+        {
+          "schemeId": 3771,
+          "schemeName": "Scheme for Meritorious Students to Pursue Higher Secondary Education in the Best Schools of Tamil Nadu",
+          "state": "Tamil Nadu",
+          "category": "Education & Learning",
+          "jurisdictionClassification": "IN_STATE_MATCH"
+        },
+        {
+          "schemeId": 3926,
+          "schemeName": "Scholarship (Above VIII Standard) - Tamil Nadu",
+          "state": "Tamil Nadu",
+          "category": "Education & Learning, Social welfare & Empowerment",
+          "jurisdictionClassification": "IN_STATE_MATCH"
+        },
+        {
+          "schemeId": 4693,
+          "schemeName": "National Scholarship Scheme",
+          "state": "All India",
+          "category": "Education",
+          "jurisdictionClassification": "CENTRAL_ALL_INDIA"
+        },
+        {
+          "schemeId": 3278,
+          "schemeName": "Pradhan Mantri Uchchatar Shiksha Protsahan (PM-USP) Central Sector Scheme of Scholarship for College and University students",
+          "state": "All India",
+          "category": "Education & Learning",
+          "jurisdictionClassification": "CENTRAL_ALL_INDIA"
+        },
+        {
+          "schemeId": 3963,
+          "schemeName": "Scholarships to Students Studying in Central Government Institution like IIT, IIM, IIIT, NIT and Central Universities",
+          "state": "Tamil Nadu",
+          "category": "Education & Learning",
+          "jurisdictionClassification": "IN_STATE_MATCH"
+        }
+      ]
+    },
+    {
+      "domain": "Healthcare",
+      "citizenState": "Maharashtra",
+      "query": "Need financial assistance for major hospital surgery and medical treatment in Maharashtra",
+      "workflowId": 143,
+      "rankingSourceExpected": "LEXICAL_FALLBACK",
+      "createWorkflowLatencyMs": 588.71,
+      "getWorkflowLatencyMs": 46.18,
+      "returnedCount": 5,
+      "schemes": [
+        {
+          "schemeId": 2447,
+          "schemeName": "Medical Assistance for the Treatment of Critical Illness",
+          "state": "Maharashtra",
+          "category": "Health & Wellness",
+          "jurisdictionClassification": "IN_STATE_MATCH"
+        },
+        {
+          "schemeId": 3557,
+          "schemeName": "RMEWF-Financial Assistance For Medical Treatment Of Ex-Servicemen",
+          "state": "All India",
+          "category": "Health & Wellness",
+          "jurisdictionClassification": "CENTRAL_ALL_INDIA"
+        },
+        {
+          "schemeId": 4293,
+          "schemeName": "Support for Marginalized Individuals for Livelihood and Enterprise (SMILE): Composite Medical Health for Transgender Persons",
+          "state": "All India",
+          "category": "Social welfare & Empowerment, Health & Wellness",
+          "jurisdictionClassification": "CENTRAL_ALL_INDIA"
+        },
+        {
+          "schemeId": 1139,
+          "schemeName": "Educational Assistance for Medical and Engineering Courses",
+          "state": "Maharashtra",
+          "category": "Education & Learning",
+          "jurisdictionClassification": "IN_STATE_MATCH"
+        },
+        {
+          "schemeId": 3212,
+          "schemeName": "Post-Matric Scholarship To VJNT Students - Maharashtra",
+          "state": "Maharashtra",
+          "category": "Education & Learning",
+          "jurisdictionClassification": "IN_STATE_MATCH"
+        }
+      ]
+    },
+    {
+      "domain": "Agriculture",
+      "citizenState": "Tamil Nadu",
+      "query": "Heavy rain destroyed my paddy crop in Tamil Nadu and I need financial relief",
+      "workflowId": 144,
+      "rankingSourceExpected": "LEXICAL_FALLBACK",
+      "createWorkflowLatencyMs": 519.68,
+      "getWorkflowLatencyMs": 48.86,
+      "returnedCount": 5,
+      "schemes": [
+        {
+          "schemeId": 4699,
+          "schemeName": "Crop Insurance Scheme (PMFBY) - Tamil Nadu",
+          "state": "Tamil Nadu",
+          "category": "Agriculture",
+          "jurisdictionClassification": "IN_STATE_MATCH"
+        },
+        {
+          "schemeId": 4697,
+          "schemeName": "Tamil Nadu Mission for Sustainable Dry Land Development (TNMSDD)",
+          "state": "Tamil Nadu",
+          "category": "Agriculture",
+          "jurisdictionClassification": "IN_STATE_MATCH"
+        },
+        {
+          "schemeId": 4698,
+          "schemeName": "Collective Farming - Tamil Nadu",
+          "state": "Tamil Nadu",
+          "category": "Agriculture",
+          "jurisdictionClassification": "IN_STATE_MATCH"
+        },
+        {
+          "schemeId": 4696,
+          "schemeName": "Chief Minister's Uzhavar Pathukappu Thittam - Tamil Nadu",
+          "state": "Tamil Nadu",
+          "category": "Agriculture",
+          "jurisdictionClassification": "IN_STATE_MATCH"
+        },
+        {
+          "schemeId": 1551,
+          "schemeName": "Generator Subsidy-Tamil Nadu",
+          "state": "Tamil Nadu",
+          "category": "Agriculture,Rural & Environment",
+          "jurisdictionClassification": "IN_STATE_MATCH"
+        }
+      ]
+    },
+    {
+      "domain": "Unrelated_Gibberish",
+      "citizenState": null,
+      "query": "quantum spaceship propulsion blueprint xyzzy",
+      "workflowId": 145,
+      "rankingSourceExpected": "LEXICAL_FALLBACK",
+      "createWorkflowLatencyMs": 1507.02,
+      "getWorkflowLatencyMs": 22.22,
+      "returnedCount": 0,
+      "schemes": []
+    }
+  ],
+  "backendRecommendationLogExcerpt": [
+    "2026-12-12T21:52:26.857+05:30  INFO 23004 --- [beneficiary-system-v2] [io-18080-exec-3] c.e.b.w.SchemeRecommendationService      : [RECOMMENDATION] workflowId=133 source=HYBRID_SEMANTIC semanticStatus=SUCCESS requestedState=Tamil Nadu accessiblePool=927 returned=5 unknownJurisdictionReturned=0 latencyMs=2282",
+    "2026-12-12T21:52:28.368+05:30  INFO 23004 --- [beneficiary-system-v2] [io-18080-exec-4] c.e.b.w.SchemeRecommendationService      : [RECOMMENDATION] workflowId=134 source=HYBRID_SEMANTIC semanticStatus=SUCCESS requestedState=Maharashtra accessiblePool=769 returned=5 unknownJurisdictionReturned=0 latencyMs=1087",
+    "2026-12-12T21:52:29.355+05:30  INFO 23004 --- [beneficiary-system-v2] [io-18080-exec-6] c.e.b.w.SchemeRecommendationService      : [RECOMMENDATION] workflowId=135 source=HYBRID_SEMANTIC semanticStatus=SUCCESS requestedState=Tamil Nadu accessiblePool=927 returned=5 unknownJurisdictionReturned=0 latencyMs=788",
+    "2026-12-12T21:52:30.239+05:30  INFO 23004 --- [beneficiary-system-v2] [io-18080-exec-8] c.e.b.w.SchemeRecommendationService      : [RECOMMENDATION] workflowId=136 source=HYBRID_SEMANTIC semanticStatus=SUCCESS requestedState=Karnataka accessiblePool=742 returned=5 unknownJurisdictionReturned=0 latencyMs=734",
+    "2026-12-12T21:52:31.097+05:30  INFO 23004 --- [beneficiary-system-v2] [o-18080-exec-10] c.e.b.w.SchemeRecommendationService      : [RECOMMENDATION] workflowId=137 source=HYBRID_SEMANTIC semanticStatus=SUCCESS requestedState=Uttar Pradesh accessiblePool=732 returned=5 unknownJurisdictionReturned=0 latencyMs=727",
+    "2026-12-12T21:52:31.805+05:30  INFO 23004 --- [beneficiary-system-v2] [io-18080-exec-3] c.e.b.w.SchemeRecommendationService      : [RECOMMENDATION] workflowId=138 source=HYBRID_SEMANTIC semanticStatus=SUCCESS requestedState=Gujarat accessiblePool=1322 returned=5 unknownJurisdictionReturned=0 latencyMs=621",
+    "2026-12-12T21:52:32.588+05:30  INFO 23004 --- [beneficiary-system-v2] [io-18080-exec-4] c.e.b.w.SchemeRecommendationService      : [RECOMMENDATION] workflowId=139 source=HYBRID_SEMANTIC semanticStatus=SUCCESS requestedState=Rajasthan accessiblePool=842 returned=5 unknownJurisdictionReturned=0 latencyMs=660",
+    "2026-12-12T21:52:35.537+05:30  INFO 23004 --- [beneficiary-system-v2] [io-18080-exec-7] c.e.b.w.SchemeRecommendationService      : [RECOMMENDATION] workflowId=140 source=HYBRID_SEMANTIC semanticStatus=SUCCESS requestedState=UNSPECIFIED accessiblePool=4703 returned=0 unknownJurisdictionReturned=0 latencyMs=2239",
+    "2026-12-12T21:52:37.358+05:30  INFO 23004 --- [beneficiary-system-v2] [io-18080-exec-8] c.e.b.w.SchemeRecommendationService      : [RECOMMENDATION] workflowId=141 source=HYBRID_SEMANTIC semanticStatus=SUCCESS requestedState=UNSPECIFIED accessiblePool=4703 returned=5 unknownJurisdictionReturned=0 latencyMs=1726",
+    "2026-12-12T21:52:38.348+05:30  WARN 23004 --- [beneficiary-system-v2] [o-18080-exec-10] c.e.b.ai.SemanticRetrievalClient         : Semantic retrieval failed (null) \ufffd falling back safely.",
+    "2026-12-12T21:52:38.729+05:30  INFO 23004 --- [beneficiary-system-v2] [o-18080-exec-10] c.e.b.w.SchemeRecommendationService      : [RECOMMENDATION] workflowId=142 source=LEXICAL_FALLBACK semanticStatus=FAILURE requestedState=Tamil Nadu accessiblePool=927 returned=5 unknownJurisdictionReturned=0 latencyMs=582",
+    "2026-12-12T21:52:39.052+05:30  WARN 23004 --- [beneficiary-system-v2] [io-18080-exec-3] c.e.b.ai.SemanticRetrievalClient         : Semantic retrieval failed (null) \ufffd falling back safely.",
+    "2026-12-12T21:52:39.360+05:30  INFO 23004 --- [beneficiary-system-v2] [io-18080-exec-3] c.e.b.w.SchemeRecommendationService      : [RECOMMENDATION] workflowId=143 source=LEXICAL_FALLBACK semanticStatus=FAILURE requestedState=Maharashtra accessiblePool=769 returned=5 unknownJurisdictionReturned=0 latencyMs=476",
+    "2026-12-12T21:52:39.665+05:30  WARN 23004 --- [beneficiary-system-v2] [io-18080-exec-4] c.e.b.ai.SemanticRetrievalClient         : Semantic retrieval failed (null) \ufffd falling back safely.",
+    "2026-12-12T21:52:39.923+05:30  INFO 23004 --- [beneficiary-system-v2] [io-18080-exec-4] c.e.b.w.SchemeRecommendationService      : [RECOMMENDATION] workflowId=144 source=LEXICAL_FALLBACK semanticStatus=FAILURE requestedState=Tamil Nadu accessiblePool=927 returned=5 unknownJurisdictionReturned=0 latencyMs=413",
+    "2026-12-12T21:52:40.421+05:30  WARN 23004 --- [beneficiary-system-v2] [io-18080-exec-7] c.e.b.ai.SemanticRetrievalClient         : Semantic retrieval failed (null) \ufffd falling back safely.",
+    "2026-12-12T21:52:41.488+05:30  INFO 23004 --- [beneficiary-system-v2] [io-18080-exec-7] c.e.b.w.SchemeRecommendationService      : [RECOMMENDATION] workflowId=145 source=LEXICAL_FALLBACK semanticStatus=FAILURE requestedState=UNSPECIFIED accessiblePool=4703 returned=0 unknownJurisdictionReturned=0 latencyMs=1265"
+  ],
+  "cleanedTemporaryWorkflowIds": [
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145
+  ]
+}

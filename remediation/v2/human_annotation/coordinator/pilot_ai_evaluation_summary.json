@@ -1,0 +1,635 @@
+{
+  "provenance_metadata": {
+    "annotation_provenance": "AI_GENERATED",
+    "is_independent_human_gold": false,
+    "warning": "AI-generated scheme-query judgments ONLY. NOT independent human annotations and NOT gold ground truth.",
+    "source_workbook": "C:\\Users\\kmahi\\OneDrive\\Desktop\\new project\\remediation\\v2\\human_annotation\\coordinator\\Pilot_AI_Annotated.xlsx",
+    "source_workbook_sha256": "114ed728f6ebc2066ed1918d07201ca2805deb745211f9ed0c867e7f57b0ba40",
+    "exported_csv": "C:\\Users\\kmahi\\OneDrive\\Desktop\\new project\\remediation\\v2\\human_annotation\\coordinator\\pilot_ai_annotations.csv",
+    "exported_csv_sha256": "4f7ceec5c5633d7ee88480cb912292acb71f472944a5d12ede48fe2bda8e635d",
+    "benchmark_version": "benchmark_v2.0.0",
+    "schema_version": "2.0.0",
+    "exported_at_utc": "2026-12-10T16:37:29.395759+00:00",
+    "validation": {
+      "reviewer": "AI_GENERATED_PILOT",
+      "file": "C:\\Users\\kmahi\\OneDrive\\Desktop\\new project\\remediation\\v2\\human_annotation\\coordinator\\Pilot_AI_Annotated.xlsx",
+      "passed": true,
+      "row_count": 50,
+      "completed_rows": 50,
+      "prefilled_rows": 50,
+      "errors": [],
+      "jurisdiction_vs_reference_mismatches": 0
+    },
+    "distributions": {
+      "relevance_grade": {
+        "0": 15,
+        "1": 14,
+        "2": 12,
+        "3": 9
+      },
+      "jurisdiction_status": {
+        "CENTRAL_ALL_INDIA": 23,
+        "OUT_OF_STATE": 14,
+        "IN_STATE_MATCH": 13
+      },
+      "insufficient_information_flag": {
+        "0": 50
+      },
+      "reasoning_note_non_empty": 50,
+      "uncertainty_note_non_empty": 0
+    }
+  },
+  "provenance_semantic_max_abs_diff": 5e-05,
+  "lgbm_unseen_ordinal_categorical_cells": 16,
+  "model2_constant_features_on_pilot": {
+    "adjacent_sector_flag_nonzero": 4,
+    "scheme_verified_prior_unique": [
+      1
+    ],
+    "log_scheme_recommendations_unique": [
+      0.0
+    ]
+  },
+  "classification_metrics": {
+    "RandomForest": {
+      "model_classes": [
+        0,
+        1,
+        2
+      ],
+      "macro_f1_4class_0_to_3": 0.125,
+      "confusion_matrix_4x4": [
+        [
+          14,
+          1,
+          0,
+          0
+        ],
+        [
+          14,
+          0,
+          0,
+          0
+        ],
+        [
+          8,
+          4,
+          0,
+          0
+        ],
+        [
+          5,
+          1,
+          3,
+          0
+        ]
+      ],
+      "macro_f1_3class_grade3_collapsed_to_2_diagnostic": 0.25,
+      "confusion_matrix_3x3_collapsed_diagnostic": [
+        [
+          14,
+          1,
+          0
+        ],
+        [
+          14,
+          0,
+          0
+        ],
+        [
+          13,
+          5,
+          3
+        ]
+      ],
+      "exact_accuracy_4class": 0.28
+    },
+    "XGBoost": {
+      "model_classes": [
+        0,
+        1,
+        2
+      ],
+      "macro_f1_4class_0_to_3": 0.2029,
+      "confusion_matrix_4x4": [
+        [
+          14,
+          1,
+          0,
+          0
+        ],
+        [
+          11,
+          3,
+          0,
+          0
+        ],
+        [
+          7,
+          5,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          5,
+          0
+        ]
+      ],
+      "macro_f1_3class_grade3_collapsed_to_2_diagnostic": 0.3987,
+      "confusion_matrix_3x3_collapsed_diagnostic": [
+        [
+          14,
+          1,
+          0
+        ],
+        [
+          11,
+          3,
+          0
+        ],
+        [
+          9,
+          7,
+          5
+        ]
+      ],
+      "exact_accuracy_4class": 0.34
+    }
+  },
+  "comparison": [
+    {
+      "model_name": "1a_Keyword_Lexical_QueryOnly",
+      "track": "TRACK_A_TOPICAL",
+      "evaluated_scenarios": 25,
+      "nonzero_ideal_scenarios": 24,
+      "ndcg_at_1_all25": 0.8267,
+      "ndcg_at_2_all25": 0.9142,
+      "ndcg_at_1_nonzero_ideal": 0.8611,
+      "ndcg_at_2_nonzero_ideal": 0.9523,
+      "precision_at_1_ge2": 0.6,
+      "precision_at_1_ge1": 0.88,
+      "mrr_ge2_all25": 0.64,
+      "mrr_ge2_valid_queries": 0.9412,
+      "mrr_ge1_all25": 0.92,
+      "tied_scenarios": 2,
+      "out_of_state_top1_count": 7,
+      "out_of_state_top1_rate": 0.28,
+      "macro_f1_4class": "N/A (Ranker/Score)",
+      "macro_f1_3class_collapsed_diag": "N/A"
+    },
+    {
+      "model_name": "1a_Keyword_Lexical_QueryOnly",
+      "track": "TRACK_B_JURISDICTION_FILTERED",
+      "evaluated_scenarios": 25,
+      "nonzero_ideal_scenarios": 23,
+      "ndcg_at_1_all25": 0.5733,
+      "ndcg_at_2_all25": 0.7938,
+      "ndcg_at_1_nonzero_ideal": 0.6232,
+      "ndcg_at_2_nonzero_ideal": 0.8628,
+      "precision_at_1_ge2": 0.36,
+      "precision_at_1_ge1": 0.6,
+      "mrr_ge2_all25": 0.48,
+      "mrr_ge2_valid_queries": 0.8,
+      "mrr_ge1_all25": 0.76,
+      "tied_scenarios": 2,
+      "out_of_state_top1_count": 7,
+      "out_of_state_top1_rate": 0.28,
+      "macro_f1_4class": "N/A (Ranker/Score)",
+      "macro_f1_3class_collapsed_diag": "N/A"
+    },
+    {
+      "model_name": "1b_Keyword_Lexical_StateGated",
+      "track": "TRACK_A_TOPICAL",
+      "evaluated_scenarios": 25,
+      "nonzero_ideal_scenarios": 24,
+      "ndcg_at_1_all25": 0.7181,
+      "ndcg_at_2_all25": 0.8795,
+      "ndcg_at_1_nonzero_ideal": 0.748,
+      "ndcg_at_2_nonzero_ideal": 0.9162,
+      "precision_at_1_ge2": 0.56,
+      "precision_at_1_ge1": 0.84,
+      "mrr_ge2_all25": 0.62,
+      "mrr_ge2_valid_queries": 0.9118,
+      "mrr_ge1_all25": 0.9,
+      "tied_scenarios": 2,
+      "out_of_state_top1_count": 0,
+      "out_of_state_top1_rate": 0.0,
+      "macro_f1_4class": "N/A (Ranker/Score)",
+      "macro_f1_3class_collapsed_diag": "N/A"
+    },
+    {
+      "model_name": "1b_Keyword_Lexical_StateGated",
+      "track": "TRACK_B_JURISDICTION_FILTERED",
+      "evaluated_scenarios": 25,
+      "nonzero_ideal_scenarios": 23,
+      "ndcg_at_1_all25": 0.8133,
+      "ndcg_at_2_all25": 0.8823,
+      "ndcg_at_1_nonzero_ideal": 0.8841,
+      "ndcg_at_2_nonzero_ideal": 0.9591,
+      "precision_at_1_ge2": 0.56,
+      "precision_at_1_ge1": 0.84,
+      "mrr_ge2_all25": 0.58,
+      "mrr_ge2_valid_queries": 0.9667,
+      "mrr_ge1_all25": 0.88,
+      "tied_scenarios": 2,
+      "out_of_state_top1_count": 0,
+      "out_of_state_top1_rate": 0.0,
+      "macro_f1_4class": "N/A (Ranker/Score)",
+      "macro_f1_3class_collapsed_diag": "N/A"
+    },
+    {
+      "model_name": "2_Semantic_allMiniLM_L6_v2",
+      "track": "TRACK_A_TOPICAL",
+      "evaluated_scenarios": 25,
+      "nonzero_ideal_scenarios": 24,
+      "ndcg_at_1_all25": 0.9067,
+      "ndcg_at_2_all25": 0.9437,
+      "ndcg_at_1_nonzero_ideal": 0.9444,
+      "ndcg_at_2_nonzero_ideal": 0.9831,
+      "precision_at_1_ge2": 0.6,
+      "precision_at_1_ge1": 0.96,
+      "mrr_ge2_all25": 0.64,
+      "mrr_ge2_valid_queries": 0.9412,
+      "mrr_ge1_all25": 0.96,
+      "tied_scenarios": 0,
+      "out_of_state_top1_count": 7,
+      "out_of_state_top1_rate": 0.28,
+      "macro_f1_4class": "N/A (Ranker/Score)",
+      "macro_f1_3class_collapsed_diag": "N/A"
+    },
+    {
+      "model_name": "2_Semantic_allMiniLM_L6_v2",
+      "track": "TRACK_B_JURISDICTION_FILTERED",
+      "evaluated_scenarios": 25,
+      "nonzero_ideal_scenarios": 23,
+      "ndcg_at_1_all25": 0.6533,
+      "ndcg_at_2_all25": 0.8233,
+      "ndcg_at_1_nonzero_ideal": 0.7101,
+      "ndcg_at_2_nonzero_ideal": 0.8949,
+      "precision_at_1_ge2": 0.36,
+      "precision_at_1_ge1": 0.68,
+      "mrr_ge2_all25": 0.48,
+      "mrr_ge2_valid_queries": 0.8,
+      "mrr_ge1_all25": 0.8,
+      "tied_scenarios": 0,
+      "out_of_state_top1_count": 7,
+      "out_of_state_top1_rate": 0.28,
+      "macro_f1_4class": "N/A (Ranker/Score)",
+      "macro_f1_3class_collapsed_diag": "N/A"
+    },
+    {
+      "model_name": "3_Heuristic_Baseline_0.6Sim_0.2St_0.2Cat",
+      "track": "TRACK_A_TOPICAL",
+      "evaluated_scenarios": 25,
+      "nonzero_ideal_scenarios": 24,
+      "ndcg_at_1_all25": 0.7981,
+      "ndcg_at_2_all25": 0.9091,
+      "ndcg_at_1_nonzero_ideal": 0.8313,
+      "ndcg_at_2_nonzero_ideal": 0.9469,
+      "precision_at_1_ge2": 0.56,
+      "precision_at_1_ge1": 0.92,
+      "mrr_ge2_all25": 0.62,
+      "mrr_ge2_valid_queries": 0.9118,
+      "mrr_ge1_all25": 0.94,
+      "tied_scenarios": 0,
+      "out_of_state_top1_count": 0,
+      "out_of_state_top1_rate": 0.0,
+      "macro_f1_4class": "N/A (Ranker/Score)",
+      "macro_f1_3class_collapsed_diag": "N/A"
+    },
+    {
+      "model_name": "3_Heuristic_Baseline_0.6Sim_0.2St_0.2Cat",
+      "track": "TRACK_B_JURISDICTION_FILTERED",
+      "evaluated_scenarios": 25,
+      "nonzero_ideal_scenarios": 23,
+      "ndcg_at_1_all25": 0.8933,
+      "ndcg_at_2_all25": 0.9119,
+      "ndcg_at_1_nonzero_ideal": 0.971,
+      "ndcg_at_2_nonzero_ideal": 0.9912,
+      "precision_at_1_ge2": 0.56,
+      "precision_at_1_ge1": 0.92,
+      "mrr_ge2_all25": 0.58,
+      "mrr_ge2_valid_queries": 0.9667,
+      "mrr_ge1_all25": 0.92,
+      "tied_scenarios": 0,
+      "out_of_state_top1_count": 0,
+      "out_of_state_top1_rate": 0.0,
+      "macro_f1_4class": "N/A (Ranker/Score)",
+      "macro_f1_3class_collapsed_diag": "N/A"
+    },
+    {
+      "model_name": "4a_Model1_LightGBM_Hybrid_20feat",
+      "track": "TRACK_A_TOPICAL",
+      "evaluated_scenarios": 25,
+      "nonzero_ideal_scenarios": 24,
+      "ndcg_at_1_all25": 0.8571,
+      "ndcg_at_2_all25": 0.929,
+      "ndcg_at_1_nonzero_ideal": 0.8929,
+      "ndcg_at_2_nonzero_ideal": 0.9677,
+      "precision_at_1_ge2": 0.56,
+      "precision_at_1_ge1": 0.96,
+      "mrr_ge2_all25": 0.62,
+      "mrr_ge2_valid_queries": 0.9118,
+      "mrr_ge1_all25": 0.96,
+      "tied_scenarios": 6,
+      "out_of_state_top1_count": 6,
+      "out_of_state_top1_rate": 0.24,
+      "macro_f1_4class": "N/A (Ranker/Score)",
+      "macro_f1_3class_collapsed_diag": "N/A"
+    },
+    {
+      "model_name": "4a_Model1_LightGBM_Hybrid_20feat",
+      "track": "TRACK_B_JURISDICTION_FILTERED",
+      "evaluated_scenarios": 25,
+      "nonzero_ideal_scenarios": 23,
+      "ndcg_at_1_all25": 0.6667,
+      "ndcg_at_2_all25": 0.8299,
+      "ndcg_at_1_nonzero_ideal": 0.7246,
+      "ndcg_at_2_nonzero_ideal": 0.9021,
+      "precision_at_1_ge2": 0.36,
+      "precision_at_1_ge1": 0.72,
+      "mrr_ge2_all25": 0.48,
+      "mrr_ge2_valid_queries": 0.8,
+      "mrr_ge1_all25": 0.82,
+      "tied_scenarios": 6,
+      "out_of_state_top1_count": 6,
+      "out_of_state_top1_rate": 0.24,
+      "macro_f1_4class": "N/A (Ranker/Score)",
+      "macro_f1_3class_collapsed_diag": "N/A"
+    },
+    {
+      "model_name": "4b_Model1_LightGBM_Residual_19feat",
+      "track": "TRACK_A_TOPICAL",
+      "evaluated_scenarios": 25,
+      "nonzero_ideal_scenarios": 24,
+      "ndcg_at_1_all25": 0.8171,
+      "ndcg_at_2_all25": 0.9142,
+      "ndcg_at_1_nonzero_ideal": 0.8512,
+      "ndcg_at_2_nonzero_ideal": 0.9523,
+      "precision_at_1_ge2": 0.52,
+      "precision_at_1_ge1": 0.92,
+      "mrr_ge2_all25": 0.6,
+      "mrr_ge2_valid_queries": 0.8824,
+      "mrr_ge1_all25": 0.94,
+      "tied_scenarios": 9,
+      "out_of_state_top1_count": 4,
+      "out_of_state_top1_rate": 0.16,
+      "macro_f1_4class": "N/A (Ranker/Score)",
+      "macro_f1_3class_collapsed_diag": "N/A"
+    },
+    {
+      "model_name": "4b_Model1_LightGBM_Residual_19feat",
+      "track": "TRACK_B_JURISDICTION_FILTERED",
+      "evaluated_scenarios": 25,
+      "nonzero_ideal_scenarios": 23,
+      "ndcg_at_1_all25": 0.7067,
+      "ndcg_at_2_all25": 0.8447,
+      "ndcg_at_1_nonzero_ideal": 0.7681,
+      "ndcg_at_2_nonzero_ideal": 0.9181,
+      "precision_at_1_ge2": 0.4,
+      "precision_at_1_ge1": 0.76,
+      "mrr_ge2_all25": 0.5,
+      "mrr_ge2_valid_queries": 0.8333,
+      "mrr_ge1_all25": 0.84,
+      "tied_scenarios": 9,
+      "out_of_state_top1_count": 4,
+      "out_of_state_top1_rate": 0.16,
+      "macro_f1_4class": "N/A (Ranker/Score)",
+      "macro_f1_3class_collapsed_diag": "N/A"
+    },
+    {
+      "model_name": "5a_Model2_RandomForest_8feat",
+      "track": "TRACK_A_TOPICAL",
+      "evaluated_scenarios": 25,
+      "nonzero_ideal_scenarios": 24,
+      "ndcg_at_1_all25": 0.8838,
+      "ndcg_at_2_all25": 0.9371,
+      "ndcg_at_1_nonzero_ideal": 0.9206,
+      "ndcg_at_2_nonzero_ideal": 0.9761,
+      "precision_at_1_ge2": 0.6,
+      "precision_at_1_ge1": 0.96,
+      "mrr_ge2_all25": 0.64,
+      "mrr_ge2_valid_queries": 0.9412,
+      "mrr_ge1_all25": 0.96,
+      "tied_scenarios": 1,
+      "out_of_state_top1_count": 6,
+      "out_of_state_top1_rate": 0.24,
+      "macro_f1_4class": 0.125,
+      "macro_f1_3class_collapsed_diag": 0.25
+    },
+    {
+      "model_name": "5a_Model2_RandomForest_8feat",
+      "track": "TRACK_B_JURISDICTION_FILTERED",
+      "evaluated_scenarios": 25,
+      "nonzero_ideal_scenarios": 23,
+      "ndcg_at_1_all25": 0.6933,
+      "ndcg_at_2_all25": 0.8381,
+      "ndcg_at_1_nonzero_ideal": 0.7536,
+      "ndcg_at_2_nonzero_ideal": 0.9109,
+      "precision_at_1_ge2": 0.4,
+      "precision_at_1_ge1": 0.72,
+      "mrr_ge2_all25": 0.5,
+      "mrr_ge2_valid_queries": 0.8333,
+      "mrr_ge1_all25": 0.82,
+      "tied_scenarios": 1,
+      "out_of_state_top1_count": 6,
+      "out_of_state_top1_rate": 0.24,
+      "macro_f1_4class": 0.125,
+      "macro_f1_3class_collapsed_diag": 0.25
+    },
+    {
+      "model_name": "5b_Model2_XGBoost_8feat",
+      "track": "TRACK_A_TOPICAL",
+      "evaluated_scenarios": 25,
+      "nonzero_ideal_scenarios": 24,
+      "ndcg_at_1_all25": 0.84,
+      "ndcg_at_2_all25": 0.9208,
+      "ndcg_at_1_nonzero_ideal": 0.875,
+      "ndcg_at_2_nonzero_ideal": 0.9592,
+      "precision_at_1_ge2": 0.52,
+      "precision_at_1_ge1": 0.92,
+      "mrr_ge2_all25": 0.6,
+      "mrr_ge2_valid_queries": 0.8824,
+      "mrr_ge1_all25": 0.94,
+      "tied_scenarios": 2,
+      "out_of_state_top1_count": 6,
+      "out_of_state_top1_rate": 0.24,
+      "macro_f1_4class": 0.2029,
+      "macro_f1_3class_collapsed_diag": 0.3987
+    },
+    {
+      "model_name": "5b_Model2_XGBoost_8feat",
+      "track": "TRACK_B_JURISDICTION_FILTERED",
+      "evaluated_scenarios": 25,
+      "nonzero_ideal_scenarios": 23,
+      "ndcg_at_1_all25": 0.6533,
+      "ndcg_at_2_all25": 0.8233,
+      "ndcg_at_1_nonzero_ideal": 0.7101,
+      "ndcg_at_2_nonzero_ideal": 0.8949,
+      "precision_at_1_ge2": 0.32,
+      "precision_at_1_ge1": 0.68,
+      "mrr_ge2_all25": 0.46,
+      "mrr_ge2_valid_queries": 0.7667,
+      "mrr_ge1_all25": 0.8,
+      "tied_scenarios": 2,
+      "out_of_state_top1_count": 6,
+      "out_of_state_top1_rate": 0.24,
+      "macro_f1_4class": 0.2029,
+      "macro_f1_3class_collapsed_diag": 0.3987
+    }
+  ],
+  "integrity_audit": {
+    "train_rows": 1200,
+    "pilot_pairs": 50,
+    "unique_pilot_schemes": 49,
+    "overlapping_scheme_ids_count": 13,
+    "overlapping_scheme_ids": [
+      845,
+      1022,
+      1035,
+      1347,
+      1915,
+      2823,
+      2854,
+      3179,
+      3224,
+      4278,
+      4398,
+      4432,
+      4542
+    ],
+    "exact_pair_overlap_count": 0,
+    "exact_query_text_overlap": [
+      "need freeship and financial scholarship for undergraduate degree college tuition fees"
+    ],
+    "high_semantic_query_overlap_ge_0.70": [
+      {
+        "pilot_scenario_id": "BENCH_Q01",
+        "pilot_query": "Need freeship and financial scholarship for undergraduate degree college tuition fees",
+        "closest_train_family": "FAM_EDU_UG_SCHOLARSHIP",
+        "closest_train_query": "Need freeship and financial scholarship for undergraduate degree college tuition fees",
+        "cosine_sim": 1.0
+      },
+      {
+        "pilot_scenario_id": "BENCH_Q02",
+        "pilot_query": "Post matric scholarship after class 10 for higher secondary school studies and books",
+        "closest_train_family": "FAM_EDU_POST_MATRIC",
+        "closest_train_query": "Post matric scholarship after class 10 for higher secondary school studies",
+        "cosine_sim": 0.9708
+      },
+      {
+        "pilot_scenario_id": "BENCH_Q05",
+        "pilot_query": "Merit fellowship and research stipend for post graduate science students",
+        "closest_train_family": "FAM_EDU_MERIT_FELLOWSHIP",
+        "closest_train_query": "Merit based research fellowship and PhD stipend assistance for post graduates",
+        "cosine_sim": 0.9227
+      },
+      {
+        "pilot_scenario_id": "BENCH_Q06",
+        "pilot_query": "Heavy rain and drought damaged my standing soybean crop need crop insurance compensation",
+        "closest_train_family": "FAM_AGRI_CROP_INSURANCE",
+        "closest_train_query": "Heavy rain and drought damaged my crops need crop insurance compensation",
+        "cosine_sim": 0.895
+      },
+      {
+        "pilot_scenario_id": "BENCH_Q07",
+        "pilot_query": "Water conservation subsidy for installing micro drip irrigation system and sprinkler in farm",
+        "closest_train_family": "FAM_AGRI_DRIP_IRRIGATION",
+        "closest_train_query": "Subsidy for installing micro drip irrigation system and sprinkler in farm land",
+        "cosine_sim": 0.9288
+      },
+      {
+        "pilot_scenario_id": "BENCH_Q08",
+        "pilot_query": "Government capital subsidy scheme for purchasing agriculture tractor and farm machinery",
+        "closest_train_family": "FAM_AGRI_TRACTOR_MACHINERY",
+        "closest_train_query": "Government subsidy for purchasing agricultural tractor and farm equipment",
+        "cosine_sim": 0.8932
+      },
+      {
+        "pilot_scenario_id": "BENCH_Q11",
+        "pilot_query": "Maternity financial assistance and cash incentive for first delivery of pregnant mother",
+        "closest_train_family": "FAM_WOMEN_MATERNITY_BENEFIT",
+        "closest_train_query": "Government cash benefit scheme for first institutional delivery of pregnant women",
+        "cosine_sim": 0.809
+      },
+      {
+        "pilot_scenario_id": "BENCH_Q12",
+        "pilot_query": "Revolving fund and subsidized bank credit loan for rural women self help group SHG",
+        "closest_train_family": "FAM_WOMEN_SELF_HELP_LOAN",
+        "closest_train_query": "Revolving fund and low interest bank loan for women self help group SHG",
+        "cosine_sim": 0.886
+      },
+      {
+        "pilot_scenario_id": "BENCH_Q13",
+        "pilot_query": "Monthly maintenance pension and ration support for destitute widow with school going children",
+        "closest_train_family": "FAM_WOMEN_WIDOW_SUPPORT",
+        "closest_train_query": "Monthly pension support for destitute widow with two school children",
+        "cosine_sim": 0.8962
+      },
+      {
+        "pilot_scenario_id": "BENCH_Q16",
+        "pilot_query": "Financial subsidy grant for constructing rural pucca concrete house under housing scheme",
+        "closest_train_family": "FAM_HOUSING_PMAY",
+        "closest_train_query": "Financial grant for constructing pucca house under rural housing scheme",
+        "cosine_sim": 0.9146
+      },
+      {
+        "pilot_scenario_id": "BENCH_Q18",
+        "pilot_query": "Monthly old age pension financial assistance for senior citizens aged above 60 years",
+        "closest_train_family": "FAM_OLD_AGE_PENSION",
+        "closest_train_query": "Old age monthly pension assistance for senior citizen aged above 60 years",
+        "cosine_sim": 0.9683
+      },
+      {
+        "pilot_scenario_id": "BENCH_Q19",
+        "pilot_query": "Disability pension and motorized tricycle assistive aid grant for physically handicapped divyang",
+        "closest_train_family": "FAM_DISABILITY_PENSION",
+        "closest_train_query": "Divyang disability pension for severely physically challenged citizens",
+        "cosine_sim": 0.7765
+      },
+      {
+        "pilot_scenario_id": "BENCH_Q21",
+        "pilot_query": "Free vocational skill training course with monthly stipend and industrial job placement",
+        "closest_train_family": "FAM_SKILL_APPRENTICESHIP",
+        "closest_train_query": "Free vocational skill training with monthly stipend and job placement",
+        "cosine_sim": 0.9634
+      },
+      {
+        "pilot_scenario_id": "BENCH_Q22",
+        "pilot_query": "Collateral free business loan under Mudra scheme for working capital of small retail shop",
+        "closest_train_family": "FAM_MUDRA_MICRO_LOAN",
+        "closest_train_query": "Collateral free business loan to start small grocery shop or retail store",
+        "cosine_sim": 0.7694
+      },
+      {
+        "pilot_scenario_id": "BENCH_Q24",
+        "pilot_query": "Tool kit subsidy grant and exhibition market exposure financial assistance for traditional handicraft artisan",
+        "closest_train_family": "FAM_ARTISAN_HANDICRAFT",
+        "closest_train_query": "Tool kit grant and marketing subsidy for traditional handicraft artisan",
+        "cosine_sim": 0.9452
+      }
+    ],
+    "ai_grade_vs_waterfall_grade_crosstab": {
+      "0": {
+        "0": 14,
+        "1": 4,
+        "2": 3,
+        "3": 0
+      },
+      "1": {
+        "0": 1,
+        "1": 9,
+        "2": 9,
+        "3": 3
+      },
+      "2": {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 6
+      }
+    }
+  }
+}

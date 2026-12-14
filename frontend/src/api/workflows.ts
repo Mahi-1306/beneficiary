@@ -1,4 +1,4 @@
-import { get, post } from './client'
+import { get, post, getBlob } from './client'
 import type { Workflow, WorkflowDetailsResponse, BeneficiaryProfile, EligibilityResult, DocumentRequirement, ApplicationGuidance } from '@/lib/types'
 
 export const workflowsApi = {
@@ -17,6 +17,7 @@ export const workflowsApi = {
       ...workflow,
       need: workflow.rawNeed ?? workflow.need ?? '',
       recommendedSchemes: response.recommendedSchemes ?? workflow.recommendedSchemes ?? [],
+      selectedScheme: response.selectedScheme ?? workflow.selectedScheme ?? null,
     }
   },
 
@@ -34,4 +35,7 @@ export const workflowsApi = {
 
   getApplication: (workflowId: number) =>
     get<ApplicationGuidance>(`/api/workflows/${workflowId}/application`),
+
+  downloadPdfReport: (workflowId: number): Promise<Blob> =>
+    getBlob(`/api/workflows/${workflowId}/report/pdf`),
 }

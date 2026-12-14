@@ -29,7 +29,7 @@ public class GovernmentScheme {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @Column(nullable = false, unique = true)
+    @Column(nullable = false, unique = true, length = 500)
     private String schemeName;
 
     private String slug;
@@ -51,10 +51,29 @@ public class GovernmentScheme {
     @Lob
     private String application;
 
+    @Column(length = 2048)
     private String officialLink;
+
+    @Column(length = 2048)
     private String applicationLink;
+
+    @Column(length = 2048)
+    private String applicationUrl;
+
     private String state;
     private String department;
+    private String ministry;
+    private String beneficiaryType;
+
+    // Structured Eligibility Criteria
+    private Integer ageMin;
+    private Integer ageMax;
+    private Long incomeMax;
+    private String genderCriteria;
+    private String casteCriteria;
+    private Boolean bplRequired;
+    private Boolean disabilityRequired;
+    private String residenceCriteria;
 
     @Lob
     private String keywords;

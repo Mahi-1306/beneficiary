@@ -50,7 +50,7 @@ export default function NeedInput() {
         <div className="text-center mb-10">
           <div className="inline-flex items-center gap-2 bg-[var(--primary)]/8 rounded-full px-3 py-1 mb-5">
             <span className="w-2 h-2 rounded-full bg-[var(--accent)]" />
-            <span className="text-[var(--primary)] text-xs font-medium">Step 1 of 8 — Describe your need</span>
+            <span className="text-[var(--primary)] text-xs font-medium">Step 1 of 6 — Describe your need</span>
           </div>
           <h1 className="font-display text-4xl text-[var(--primary)] mb-3">What do you need help with?</h1>
           <p className="text-[var(--muted-foreground)]">

@@ -18,6 +18,11 @@ public record BeneficiaryData(
         Boolean farmer,
         String category,
         String availableDocuments,
-        String panNumber
+        String panNumber,
+        String accountHolderName,
+        String accountNumber,
+        String ifscCode,
+        String bankName,
+        String branch
 ) {
 }

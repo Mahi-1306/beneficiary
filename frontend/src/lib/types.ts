@@ -21,6 +21,8 @@ export type DocumentClassification =
   | 'DISABILITY_CERTIFICATE'
   | 'BANK_PASSBOOK'
   | 'FARMER_LAND_RECORD'
+  | 'MARKSHEET_12TH'
+  | 'PREVIOUS_YEAR_MARKSHEET'
   | 'UNKNOWN'
 
 export type EligibilityStatus =
@@ -32,26 +34,37 @@ export type EligibilityStatus =
 export interface GovernmentScheme {
   id: number
   schemeName: string
-  slug: string
+  slug?: string | null
   category: string
-  level: string | null
+  level?: string | null
   description: string
   benefits: string
   eligibility: string
   documentsRequired: string
-  application: string | null
-  officialLink: string
-  applicationLink: string
-  state: string
-  department: string
-  keywords: string
-  status: 'OPEN' | 'CLOSED'
-  launchDate: string
-  eligibilityScore: number
+  application?: string | null
+  officialLink?: string | null
+  applicationLink?: string | null
+  applicationUrl?: string | null
+  state?: string | null
+  department?: string | null
+  ministry?: string | null
+  beneficiaryType?: string | null
+  ageMin?: number | null
+  ageMax?: number | null
+  incomeMax?: number | null
+  genderCriteria?: string | null
+  casteCriteria?: string | null
+  bplRequired?: boolean | null
+  disabilityRequired?: boolean | null
+  residenceCriteria?: string | null
+  keywords?: string | null
+  status: 'OPEN' | 'CLOSED' | 'ACTIVE' | string
+  launchDate?: string | null
+  eligibilityScore?: number | null
   active: boolean
-  recommendationCount: number
-  lastUpdated: string
-  source: 'MANUAL' | 'IMPORTED'
+  recommendationCount?: number | null
+  lastUpdated?: string | null
+  source: 'MANUAL' | 'IMPORTED' | string
   verified: boolean
 }
 
@@ -70,6 +83,7 @@ export interface Workflow {
 export interface WorkflowDetailsResponse {
   workflow: Workflow
   recommendedSchemes: GovernmentScheme[]
+  selectedScheme?: GovernmentScheme | null
 }
 
 export interface Document {
@@ -123,6 +137,9 @@ export interface EligibilityResult {
 export interface DocumentRequirement {
   documentType: DocumentClassification
   mandatory: boolean
+  requirementType?: 'MANDATORY' | 'CONDITIONAL' | 'OPTIONAL'
+  conditionDescription?: string
+  label?: string
 }
 
 export interface ApplicationGuidance {
@@ -144,8 +161,19 @@ export interface SchemeRequest {
   documentsRequired?: string
   officialLink?: string
   applicationLink?: string
+  applicationUrl?: string
   state?: string
   department?: string
+  ministry?: string
+  beneficiaryType?: string
+  ageMin?: number
+  ageMax?: number
+  incomeMax?: number
+  genderCriteria?: string
+  casteCriteria?: string
+  bplRequired?: boolean
+  disabilityRequired?: boolean
+  residenceCriteria?: string
   keywords?: string
   status?: 'OPEN' | 'CLOSED'
   launchDate?: string

@@ -10,6 +10,8 @@ import com.fasterxml.jackson.core.JsonProcessingException;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import net.sourceforge.tess4j.TesseractException;
 import org.springframework.http.HttpStatus;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.springframework.stereotype.Service;
 import org.springframework.util.StringUtils;
 import org.springframework.web.multipart.MultipartFile;
@@ -23,6 +25,7 @@ import java.util.Map;
 @Service
 public class DocumentService {
 
+    private static final Logger log = LoggerFactory.getLogger(DocumentService.class);
     private final DocumentRepository documentRepository;
     private final BeneficiaryWorkflowRepository beneficiaryWorkflowRepository;
     private final WorkflowSchemeRepository workflowSchemeRepository;
@@ -81,8 +84,10 @@ public class DocumentService {
         try {
             Path storedFile = localFileStorageService.store(file, document.getId());
             String extractedText = ocrService.extractText(storedFile, document.getFileType());
+            log.info("[OCR RAW TEXT] {}", extractedText);
             document.setProcessedDocumentsJson(writeProcessedText(extractedText));
             DocumentClassification classification = documentClassificationService.classify(extractedText);
+            log.info("[DOCUMENT TYPE] {}", classification);
             if (classification == DocumentClassification.UNKNOWN) {
                 document.setStatus(DocumentStatus.OCR_FAILED);
                 documentRepository.save(document);
@@ -91,9 +96,9 @@ public class DocumentService {
                         "Document " + document.getId() + " could not be classified as an unrecognised document type."
                 );
             }
-            document.setBeneficiaryJson(writeBeneficiaryData(
-                    beneficiaryExtractionService.extract(extractedText, classification)
-            ));
+                var beneficiaryData = beneficiaryExtractionService.extract(extractedText, classification);
+                log.info("[EXTRACTED BENEFICIARY DATA] {}", beneficiaryData);
+                document.setBeneficiaryJson(writeBeneficiaryData(beneficiaryData));
             document.setStatus(DocumentStatus.CLASSIFIED_AND_EXTRACTED);
             document = documentRepository.save(document);
 

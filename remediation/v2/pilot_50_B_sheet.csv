@@ -1,0 +1,970 @@
+pair_id,scenario_id,query_text,citizen_state,citizen_age,citizen_income,citizen_persona,citizen_held_docs,scheme_id,scheme_name,scheme_category,scheme_state,scheme_level,scheme_beneficiary_role,scheme_description,scheme_benefits,scheme_eligibility,documents_required,relevance_grade,jurisdiction_status,insufficient_information_flag,reasoning_note,uncertainty_note
+BENCH_Q06_SCH_1684,BENCH_Q06,Heavy rain and drought damaged my standing soybean crop need crop insurance compensation,Maharashtra,48,"Rs. 72,000",Farmer (FARMER),"AADHAAR,FARMER_LAND_RECORD,BANK_PASSBOOK",1684,Group Insurance Scheme for Powerloom Weavers,"Banking,Financial Services and Insurance",All India,Central,Individual,"The basic objective of this scheme is to provide insurance cover to the powerloom weavers in the case of natural death, accidental death as well as partial and permanent disability due to accident.","1. In the event of the natural death of the member, Sum assured of ₹60,000/- will become payable to the nominee.
+2. In the event of death by accident or Partial/Total Permanent Disability due to accident, the following benefit shall be payable:
+- On death due to accident: ₹1,50,000/-
+- Permanent total disability due to accident: ₹1,50,000/-
+- Permanent partial disability due to accident: ₹75,000/-
+**Educational Benefits:**
+- An educational grant of ₹600/- per child per half year for two children studying from Class IX to Class XII for a maximum of 4 years under the Shiksha Sahayog Yojana (SSY).
+**Premium:**
+The total annual premium ₹470/- per member, will be shared as follows:
+- Government of India Contribution: ₹290/-
+- Workers/Weavers Contribution: ₹80/-
+- Contribution from Social Security Fund: ₹100/-","1. The Powerloom weavers who are between 18 to 59 years of age.
+1. The scheme will be universally applicable for powerloom workers/weavers irrespective of their status with reference to BPL/APL categories.
+1. The scheme is applicable to the families of powerloom workers engaged in the activity of weaving on powerlooms and in allied pre-weaving/preparatory activities like twisting, winding, warping and sizing.
+1. Self-employed weaver families owning not more than 4 looms will also be eligible.
+1. Family for the purpose of the scheme shall be the beneficiary and his/her spouse and only one of them shall be eligible for coverage.
+1. The scheme is operational on yearly basis i.e. the premium paid will cover the applicant under this insurance scheme for one year. He can continue the insurance every year during 12th Plan period by paying premium up to the age of 59 years.","Photo-Identity card
+Any Documentary Proof of Age
+Death Certificate
+Police Complaint (FIR) (for accidents, if applicable)
+Post-Mortem Report, if applicable
+Medical Certificate, if applicable
+Discharge Certificate (in case of injury)
+Self-Certification
+Other Related Documents as required",,,,,
+BENCH_Q06_SCH_3450,BENCH_Q06,Heavy rain and drought damaged my standing soybean crop need crop insurance compensation,Maharashtra,48,"Rs. 72,000",Farmer (FARMER),"AADHAAR,FARMER_LAND_RECORD,BANK_PASSBOOK",3450,Rainfed Area Development,"Agriculture,Rural & Environment",All India,Central,Family,"Rainfed Area Development (RAD) scheme was launched in 2014-15 to mainstream development of rainfed areas in a sustainable manner. It adopts an area-based approach, focuses on Integrated Farming System (IFS) for enhancing productivity and minimizing risks associated with climatic variability.","The scheme targets to provide following benefits:
+1) Enhanced agriculture productivity and overall remuneration in the rainfed areas.
+2) Risk mitigation against climatic stress such as droughts and heat stress and crop failure.
+3) Conservation of natural resources by soil fertility conservation, rainwater management, increased, etc.
+4) Capacity building of farmers in the domain of improved agronomic practices & climate change mitigation.
+5) Extensive support for Extensive Livestock Systems (health care, breeding, drinking water, fodder in commons, etc.)
+6) Integrated value chain support systems to realize growth potential in pulses, millets and oilseeds-based farming production systems including infrastructure and processing facilities – focus on local markets.
+7) Monetary support of ₹30,000/- per family for adoption of integrated farming systems.",All farmers are eligible under the scheme.,"1) Aadhar Number
+2) Land Documents
+3) Bank Details
+4) Photographs
+The specific documents for availing the benefits of the program may vary depending on the type of intervention and the state. It is recommended to consult with the relevant authorities for detailed information on documents to be submitted.",,,,,
+BENCH_Q08_SCH_4278,BENCH_Q08,Government capital subsidy scheme for purchasing agriculture tractor and farm machinery,Uttar Pradesh,52,"Rs. 120,000",Farmer (FARMER),"AADHAAR,FARMER_LAND_RECORD,BANK_PASSBOOK",4278,Supply of Agriculture Machineries Scheme,"Agriculture,Rural & Environment",Meghalaya,State,Individual,"The objective of the scheme is to distribute and sale of agricultural machinery such as Power Tillers, etc. to farmers at subsidized rates.","> **Pattern of Assistance:**
+- Subsidy on Power tillers, Reapers, Harvesters, etc.
+> **Type of Assistance and Entitlement (If Any):**
+- 50% subsidy sale.","1. The applicant should be a permanent resident of Meghalaya.
+1. The applicant should be a bonafide farmer engaged in agriculture.","Passport-size photograph
+Identity Proof
+Bank passbook/account details
+Documents proof of being a farmer
+Any other document as required",,,,,
+BENCH_Q08_SCH_2173,BENCH_Q08,Government capital subsidy scheme for purchasing agriculture tractor and farm machinery,Uttar Pradesh,52,"Rs. 120,000",Farmer (FARMER),"AADHAAR,FARMER_LAND_RECORD,BANK_PASSBOOK",2173,Krishak Durghatna Kalyan Yojana,"Agriculture,Rural & Environment",Uttar Pradesh,State,Family,The government will provide compensation to the farmers after any accident.,"In this scheme, the Uttar Pradesh government will provide the following amount / financial assistance or compensation amount to the farmers if they are victims of the accident –
+1. Compensation for loss of both hands and legs of the farmer – Rs 5 lakh.
+1. In case of loss of 1 hand and 1 foot – Rs.5 lakh.
+1. In case of disability of one leg and one hand – financial assistance ranges from 2 to 3 lakhs.
+1. In case of the death of a farmer in an accident – ​​a compensation amount of up to Rs.5 lakh will be given.
+1. In the case of disability which is more than 25% but less than 50% – assistance is between 1 to 2 lakhs.
+1. In case of loss of an eye due to the accident – ​​assistance up to Rs.5 lakh.
+**Assistance will be given to the victims of these accidents :** Farmers have to apply to get profit compensation under the scheme. Under the scheme, the government will provide benefits to the victims of these accidents –
+1. On damage and/or death due to falling tree
+1. due to landslide.
+1. travel incident.
+1. struck by lightning.
+1. being swept away by a flood.
+1. animal bite.
+1. due to electrocution.
+1. burning in fire.
+1. house collapse.
+1. terrorist attack.
+1. accident in a fight.
+1. falling into the chamber.
+1. murder in robbery.","1. After September 14, 2019, the families of the farmers who were victims of the accident can also get the benefit of the scheme.
+1. The age of the applicant farmer should be between 18 to 70 years.
+1. After the death of the applicant farmer in the accident, the parents, wife, daughter-in-law, son, daughter, grandson and granddaughter of his family will be provided financial assistance by the government.
+1. Those farmers of the state who do not have their own agricultural land and do the work of farming on share or rent.
+1. The benefit of UP Chief Minister Farmer Accident Welfare Scheme will be given to the farmer suffering from 60 percent or more disability.","(a )Attested copy of Khatauni, OR
+(b) Attested copy of the registered lease for the registered private lessee
+(c) Any one of the following certificates for Bataidar:-
+(i)- A certificate will be taken from the land owner or his heir/legal heir to the effect that agricultural work has been done by the person who died in the accident or has become disabled on his land in the crop year. Or
+(ii)- If the land owner is not available, the certificate is given by the village head and regional accountant with his signature and seal that the said affected person was a sharecropper on the land of the landowner.
+Age certificate.
+Address proof.
+Family member details.",,,,,
+BENCH_Q10_SCH_2179,BENCH_Q10,Financial grant for purchasing organic bio fertilizer and subsidized seeds for kharif season,Odisha,46,"Rs. 50,000",Farmer (FARMER),"AADHAAR,FARMER_LAND_RECORD",2179,Krushak Assistance For Livelihood And Income Augmentation,"Agriculture,Rural & Environment",Odisha,State,Individual,"Through the implementation of Krushak Assistance for Livelihood and Income Augmentation - KALIA Scheme , the State Government aims to lend farmers with an all inclusive and flexible support system, ensuring accelerated agricultural prosperity.","Financial Assistance of Rs.12,500/-will be provided to each landless Agricultural Household for Agricultural allied activities like for small goat rearing unit, mini-layer unit, duckery units, fishery kits for fisherman, mushroom cultivation and bee-keeping, etc. This will particularly benefit to SC & ST population of our State.
+Vulnerable cultivators/landless agricultural laborers will get financial assistance of Rs. 10,000/- per family per year to enable them to take care of their sustenance. The vulnerable cultivator/landless Agricultural Laborers who are in old age, having disability/ disease and are vulnerable for any other reason
+Life insurance cover of Rs. 2.00 lakh at a very nominal premium of Rs.330/- will be provided to all savings bank account holder of age between 18-50 years. Government of Odisha will bear farmers’ share of annual premium of Rs.165/-. Personal accident cover of Rs.2.00 lakh at a very nominal annual premium of Rs.12/- for all savings bank account holder aged between 18-50 years. Out of Rs.12/- towards premium, Rs.6/- is the farmers’ share, which will be borne by the Govt. of Odisha. In respect of the above beneficiary whose age is between 51-70 years, the entire amount of Rs.12/- towards annual premium will be borne by Govt. of Odisha.
+Vulnerable landless laborers, cultivators, share croppers and agricultural families identified by Gram Panchayats will be provided with cop loans up to Rs 50,000 made available at 0% interest. A direct attack at poverty, this all-inclusive efficient scheme passionately believes in responsibly lending relevant borrowers ensuring development and growth in agriculture.","1. Residency: The applicant must be a permanent resident of Odisha.
+1. Agricultural activities: The applicant must be engaged in agricultural activities, such as farming, cultivation, horticulture, or animal husbandry, either as a landowner, tenant farmer or sharecropper.
+1. Household status: The applicant's household should be categorized as ""deprived"" or ""vulnerable"" under the Socio-Economic Caste Census (SECC) 2011 or any other state government survey.
+1. Landownership: The applicant must either own cultivable land or be a sharecropper/tenant farmer cultivating someone else's land.
+1. Age: There is no age limit for applying for the KALIA Scheme.
+1. Income: The applicant's annual income should be less than Rs. 2.00 lakhs per annum.
+1. Bank account: The applicant must have a bank account in his/her name and a valid Aadhaar number linked to the account.
+1. Criminal record: The applicant must not have any criminal record or involvement in any illegal activities.","Aadhaar Card: A copy of your Aadhaar card is mandatory to apply for the KALIA Scheme. The Aadhaar number must be linked to your bank account.
+Bank Account Details: You need to provide your bank account details, including the bank name, branch name, account number, and IFSC code.
+Land Documents: If you own cultivable land, you need to submit the land documents, such as the land passbook or land tax receipt. If you are a sharecropper, you need to submit the sharecropping agreement.
+Income Certificate: You need to provide an income certificate issued by a competent authority to prove that your annual income is less than Rs. 2.00 lakhs per annum.
+Identity Proof: You need to submit a copy of your identity proof, such as a Voter ID card, PAN card, or Driving License.
+Photograph: You need to submit a recent passport-size photograph.",,,,,
+BENCH_Q10_SCH_0314,BENCH_Q10,Financial grant for purchasing organic bio fertilizer and subsidized seeds for kharif season,Odisha,46,"Rs. 50,000",Farmer (FARMER),"AADHAAR,FARMER_LAND_RECORD",314,Artificial Intelligence,"Science, IT & Communications",Uttarakhand,State,Individual,"The scheme aims to promote awareness, understanding, and practical learning of Artificial Intelligence among school students from classes 9 to 12 and provide them with opportunities to participate in AI coding camps and hands-on experiments.","UCOST, Regional Science Center, Dehradun, in collaboration with Intel, has established an AI Skills Lab under the AI for Youth program. Students from classes 9 to 12 across the state can participate in AI coding camps and perform hands-on experiments.",- The applicant must be a student of class 9 to 12 studying in a government or private school in Uttarakhand.,No additional documents are required apart from the registration form.,,,,,
+BENCH_Q25_SCH_3678,BENCH_Q25,Credit guarantee and margin money capital subsidy scheme for setting up new MSME manufacturing unit,Gujarat,35,"Rs. 180,000",ENTREPRENEUR,"AADHAAR,BANK_PASSBOOK,PAN_CARD",3678,Scheme for Additional Interest Subsidy over and above RIPS 2024 and Reimbursement of Annual Credit Guarantee Fee,Business & Entrepreneurship,Rajasthan,State,"Business Entity, Industries","As per the MSME Policy 2024, it supports the establishment of new MSMEs and the expansion, diversification, or modernization of existing ones by offering interest subsidies and reimbursement of guarantee fees to ease access to finance and reduce the cost of credit.","**Additional Interest Subsidy support over and above RIPS 2024 will be provided to eligible projects for establishment of new MSMEs or for expansion/ diversification/ modernization of existing MSMEs as per below:**
+**Loan Amount for plant and machinery/equipment or apparatus****Interest Subvention as per RIPS 2024****Additional Interest Subvention under the scheme**Up to INR 5 crores6%2%INR 5 crores-10 crores4%1%INR 10 crores-50 crores3%0.5%**Note 1:** The duration of the additional interest subsidy will be the same as prescribed under RIPS’2024 for MSMEs.
+**Note 2:** Enterprises availing collateral free term loan for plant and machinery/ equipment or apparatus (for loan amount below INR 5 Cr. only) from Member Lending Institutions (MLIs) under CGTMSE will be eligible to avail assistance as reimbursement of 100% Annual Guarantee Fees paid to MLIs for the period of seven (7) years.","**Following type of beneficiaries would be eligible for additional interest subsidy as per the scheme:**
+1. Interest subvention subsidy should have been approved for the applicant under RIPS 2024; and
+1. Beneficiary enterprise should fall under any of the following categories:
+- One District One Product (ODOP) enterprises in respective districts.
+- Enterprises owned by Scheduled Caste (SC)/Scheduled Tribe (ST) or women entrepreneurs.
+- Young entrepreneurs in the state in the age group of 18 to 45 years for starting their new enterprise for a maximum loan amount of up to ₹10 crore.
+- Establishment of new MSMEs or expansion/ diversification/ modernization of existing MSMEs in Area Category 3 as defined in RIPS 2024.","Board Resolution/Power of attorney in the name of Authorized Signatory
+Udyam Registration Certificate (URC)
+Application made under RIPS 2024 along with the Project Report submitted
+Loan sanction letter, repayment schedule(s), and disbursal schedule (till date of production) from lending institution/bank(s)
+Certification confirming utilization of loan for purchase of plant and machinery/equipment or apparatus
+Copy of first bill of sale/supply
+Copy of Sanction/Approval Letter/EC issued for Interest Subvention under RIPS 2024
+Relevant certificates/documents confirming adherence to the eligibility criteria
+Undertaking/Declaration on non-judicial stamp paper as per Annexure 1.3",,,,,
+BENCH_Q25_SCH_3697,BENCH_Q25,Credit guarantee and margin money capital subsidy scheme for setting up new MSME manufacturing unit,Gujarat,35,"Rs. 180,000",ENTREPRENEUR,"AADHAAR,BANK_PASSBOOK,PAN_CARD",3697,"Scheme for Assistance to Micro, Small and Medium Enterprises (MSME):  Assistance for Reimbursement of CGTMSE Fees",Business & Entrepreneurship,Gujarat,State,"Business Entity, Industries","The ""Scheme for Assistance to Micro, Small and Medium Enterprises (MSME)"" launched by the Industries and Mines Department aims to position Gujarat as a global business hub, promoting sustainable manufacturing, MSME growth, and export competitiveness.","> **Collateral-Free Loans:**
+- Government of India has instructed financial institutions to sanction collateral-free loans up to ₹2,00,00,000/-.
+> **Support for MSEs:**
+- Assistance is provided to Micro and Small Enterprises (MSEs) under this scheme.
+- Service fees charged by banks/financial institutions are eligible for reimbursement.
+> **Annual Service Fees:**
+- 1st Year: 1.8% + Risk Premium.
+- 2nd Year Onwards: 0.85% or as amended by CGTMSE/RBI.
+> **Reimbursement Assistance:**
+- 100% reimbursement of the annual service fees paid by entrepreneurs for up to 5 years.","- The firm must be a Micro/Small/Medium enterprise.
+- The enterprise must have availed of a collateral-free term loan under CGTMSE.
+- The application must be submitted within within one year from the date of first disbursement of Term loan, or on or before the date of commencement of commercial production, whichever is later.","Printed copy of the application along with declaration and undertaking in the application form signed by an authorized person, including their designation and name with the enterprise's stamp.
+Copy of acknowledgment of Udyog Aadhaar / Udyam Registration.
+Copy of term loan sanction letter.
+Copy of term loan account statement / bank certification of first disbursement certificate.
+Copy of the constitution of the enterprise (registered partnership deed for partnerships).
+Copy of DPR of the enterprise (for projects up to ₹5 crores); for projects above ₹5 crores, DIC will ask for a bank appraisal report.
+Shop & Establishment Certificate (for service sector enterprises in municipal corporations).
+Copy of GST registration (if applicable).
+Copy of PAN card of the enterprise.
+Copy of ITR for the last financial year showing plant & machinery value (new enterprises must submit a self-declaration for the first time).
+Copy of birth certificate/school leaving certificate (for entrepreneurs under 35 years as of the bank loan sanction date).
+Copy of caste certificate from a competent authority.
+Copy of certificate for differently abled persons from a competent authority.
+Copy of CTE issued by the GPCB (if applicable).
+Self-certified/certified copy of documents such as 7/12 Utara, Namuna 6, copy of index, property card, etc. (any one).
+NA permission (if applicable).
+Copy of notarized rent deed (agreement) with the owner's proof/affidavit for ownership of land/property.
+Copy of lease deed (agreement) with the owner's proof of ownership of land/property.
+Copy of the property tax receipt (for service activities).
+Board resolution for signing authority (in case of partnerships, LLPs, Pvt. Ltd., or Limited Companies).
+Declaration and undertaking regarding other investments in Gujarat.
+Annexure of the balance sheet showing the gross fixed capital investment of the previous financial year.
+CA certificate showing the gross fixed capital investment before initiating expansion/diversification/forward or backward integration.",,,,,
+BENCH_Q16_SCH_2997,BENCH_Q16,Financial subsidy grant for constructing rural pucca concrete house under housing scheme,Uttar Pradesh,44,"Rs. 55,000",FAMILY,"AADHAAR,INCOME_CERTIFICATE,BANK_PASSBOOK",2997,Orientation Courses in Dramatics,"Education & Learning, Sports & Culture",Goa,State,Individual,"The ""Orientation Courses in Dramatics"" scheme by the Tiatr Academy of Goa aims to improve the quality of tiatr performances. It offers preliminary training and workshops in various aspects of dramatics, such as script writing and acting, to individuals and existing tiatr artistes.","• **Training and Skill Enhancement:** The scheme provides orientation courses and workshops in various aspects of dramatics, including script writing, lyrics composition, direction, acting, stage setting, stage craft, background music, light effects, costumes, make-up, and the history of tiatr. These courses and workshops are intended to help tiatr artistes improve the standard and quality of tiatr performances.
+• **Expert Instruction:** Workshops are conducted by graduates of the National School of Drama or Kala Academy School of Drama, with tiatr-specific aspects handled by personnel involved in the field of tiatr, to ensure high-quality and relevant training for participants.","- The applicant must be an individual.
+- The applicant must be interested in getting trained in various aspects of tiatr, including its song and music performances.",Self-Attested Copy of Aadhaar Card,,,,,
+BENCH_Q16_SCH_3224,BENCH_Q16,Financial subsidy grant for constructing rural pucca concrete house under housing scheme,Uttar Pradesh,44,"Rs. 55,000",FAMILY,"AADHAAR,INCOME_CERTIFICATE,BANK_PASSBOOK",3224,Pradhan Mantri Awas Yojana - Urban,"Housing & Shelter, Utility & Sanitation",All India,Central,Individual,Pradhan Mantri Awas Yojana - Urban (PMAY-U) Scheme was launched on 25th June 2015 by the Hon’ble Prime Minister to provide all-weather pucca houses to all eligible urban households across the nation with the vision of ‘Housing for All’.,"**States/UTs****BLC & AHP****ARH****ISS**Assam, Arunachal Pradesh, Meghalaya, Manipur, Mizoram, Nagaland, Tripura, Sikkim, Himachal Pradesh, Uttarakhand, UTs of Jammu and Kashmir, Puducherry, and DelhiCentral Govt. - ₹2.25 lakh/Unit; State Govt. - Min. ₹0.25 lakh/UnitTechnology Innovation Grant Central Govt. - ₹3,000/sqm per unit State Govt.- ₹2,000/sqm per unit Home Loan Subsidy – up to ₹1.80 lakh (Actual Release) per unit by the Government of India as a Central Sector SchemeAll other UTsCentral Govt. - ₹2.50 lakh/UnitDoDoAll other StatesCentral Govt. - ₹1.5 lakh/Unit; State Govt. - Min. ₹1.00 lakh/UnitDoDo","1. The family identifies as one of the following -
+a) Economically Weaker Section (EWS): households with annual income up to ₹3,00,000.
+b) Low Income Group (LIG): households with annual income between ₹3,00,001 and ₹6,00,000.
+c) Middle Income Group-1 (MIG-1): households with annual income between ₹6,00,001 and ₹12,00,000.
+d) Middle Income Group-2 (MIG-2): households with annual income between ₹12,00,001 and ₹18,00,000.
+2. The applicant or his/her family members must not own a pucca house in any part of the country.
+3. The family must comprise of husband/wife and unmarried children.
+4. The town/city in which the family resides must be covered under the scheme.
+5. The family MUST NOT have previously availed the benefits of any housing-related schemes set up by the Government of India.","Aadhaar Number (or Aadhaar/ Aadhaar Enrolment ID)
+Self-Certificate / Affidavit as Proof of Income.
+Identity and Residential Proof (PAN card, Voter ID, Driving License)
+Proof of Minority Community (if the applicant belongs to a Minority Community)
+Proof of Nationality
+EWS Certificate / LIG Certificate / MIG Certificate (as applicable)
+Salary Slips
+IT Return Statements
+Property Valuation Certificate
+Bank Details and Account Statement
+Affidavit / Proof that the applicant does not own a ‘pucca’ house
+Affidavit / Proof that the applicant is constructing a home under the scheme",,,,,
+BENCH_Q11_SCH_4398,BENCH_Q11,Maternity financial assistance and cash incentive for first delivery of pregnant mother,Tamil Nadu,26,"Rs. 60,000",INDIVIDUAL,"AADHAAR,BANK_PASSBOOK,INCOME_CERTIFICATE",4398,Theatre Workshop,"Sports & Culture, Skills & Employment",Goa,State,"Individual, University / Institution",The objective of the scheme is to provide scientific knowledge of theatre to upcoming theatre artistes through an expert theatre personality. The workshops are organised on the written request of institutions working in the field of theatre and educational institutions for their students.,"- Honorarium T.A./D.A. is paid to the conductor of the workshop and the person assisting the conductor.
+- Certificates are given to the trainees.",Institutions working in the field of theatre and educational institutions are eligible.,Documents supporting that the Institution is either an educational institution or is working in the field of theatre.,,,,,
+BENCH_Q11_SCH_2046,BENCH_Q11,Maternity financial assistance and cash incentive for first delivery of pregnant mother,Tamil Nadu,26,"Rs. 60,000",INDIVIDUAL,"AADHAAR,BANK_PASSBOOK,INCOME_CERTIFICATE",2046,Janani Suraksha Yojana (JSY),"Health & Wellness, Women and Child",All India,Central,Individual,"The scheme aims to reduce maternal and neonatal mortality by promoting institutional deliveries among poor pregnant women. It offers cash assistance for institutional and home deliveries, along with antenatal and postnatal care support, primarily benefiting poor pregnant women across India.","> **One-Time Cash Assistance for Institutional Delivery (Mother's Package):**
+- **In Low Performing States (LPS):** ₹1,400/- for rural areas and ₹1,000/- for urban areas.- **In High Performing States (HPS):** ₹700/- for rural areas and ₹600/- for urban areas.- **For North-Eastern States (except Assam) and Rural areas of tribal districts of other states:** ₹700/- (Mother's package).
+> ***Notes:***
+- _For pregnant women delivering in a public health institution, the entire cash entitlement should be disbursed to her in one installment at the health institution._
+- _For women accessing an accredited private institution, at least three-fourths of the cash assistance should be paid to the beneficiary in one installment at the time of delivery._
+- _The money must be paid only to the beneficiary and not to any other person or relative._
+- _Disbursement should preferably be done at the institution._
+- _All payments made before or after seven days of delivery are considered illegitimate and subject to audit objection._
+> **Cash Assistance for Accredited Social Health Activist (ASHA) Package:**
+- **Referral Transport Assistance:** ₹250/- (approx.) for transport to the nearest health facility; the exact amount may be decided by the state.- **Institutional Delivery Support:** Minimum ₹200/- per delivery for facilitating institutional delivery.- **Boarding and Lodging Cost:** The remaining amount from the total package is used for boarding and lodging during stay at the health centre.- **Total Benefit For Rural Areas:** ₹600/- per case, including ₹300/- for antenatal care and ₹300/- for institutional delivery.- **Total Benefit For Urban Areas:** ₹400/- per case, including ₹200/- for antenatal care and ₹200/- for institutional delivery.
+> **Notes:**
+- _The first payment, covering transactional costs, should be made at the health center upon arrival with the expectant mother._
+- _The second payment, the cash incentive, should be paid after the ASHA has completed her postnatal visit and the child has been immunized for Bacillus Calmette–Guérin (BCG), and this payment should be made within 7 days of delivery._
+- _All payments to ASHA are made by the Auxiliary Nurse Midwife (ANM)._
+- _If the ASHA fails to organize transport for the pregnant woman, the transport assistance money is paid directly to the pregnant woman at the institution upon arrival and registration for delivery._
+- _An ASHA receives cash benefits only if she accompanies the pregnant woman to the health center. Her work is assessed based on the number of pregnant women she has motivated and escorted to deliver in a health institution._
+> **Cash Assistance for Home Delivery**
+- ₹500/- per delivery for the Below Poverty Line pregnant women, regardless of age and number of children.
+- For the beneficiary's care during delivery or to cover incidental expenses.
+_*The disbursement is done at the time of delivery or approximately 7 days before delivery by an Auxiliary Nurse Midwife, Accredited Social Health Activist, or any other link worker. All payments made before or after seven days of delivery are considered illegitimate._
+> **Assistance for Caesarean Section or Management of Obstetric Complications**
+- Up to ₹1,500/- per delivery (case), utilized by the health institution to hire services of specialists from the private sector or to pay an honorarium or transport cost to bring specialists from other government setups if they are not available in the government health institution.
+_*This assistance is provided to the government health institution, not directly to the beneficiary. A panel of such doctors must be prepared in advance by the health institutions providing this facility, and pregnant women should be informed during micro-birth planning._
+> **Comprehensive Maternal and Newborn Care (aligned with Janani Shishu Suraksha Karyakram - JSSK objectives)**
+- Free and Cashless Delivery: Includes normal deliveries and Caesarean sections.
+- Free Drugs: Provision of necessary medicines.
+- Free Diagnostics: Essential diagnostic tests.
+- Free Provision of Blood: Availability of blood transfusions if needed.
+- Free Diet: Hot cooked meals in Government Hospitals and Tertiary Care Centers; two dry packs of biscuits and a milk packet in Primary Health Centres/Community Health Centres.
+- Free Transport: To and from the health facility, including referral transport to higher centers and drop-back home, for obstetric women and sick infants up to 30 days of age.
+> **Compensation for Sterilization**
+- If the mother or her husband voluntarily undergoes sterilization immediately after delivery, the compensation money available under the existing Family Welfare scheme should be disbursed to the mother at the hospital itself.
+> **Antenatal Care (ANC) Services**
+- Includes identification and registration of pregnant women, provision of at least three ANC check-ups, Tetanus Toxoid (TT) injections, and Iron Folic Acid (IFA) tablets.
+> **Postnatal Care (PNC) Services**
+- Includes a postnatal visit within 7 days of delivery to track the mother’s health and facilitate care, counseling for the initiation of breastfeeding within one hour of delivery and its continuance for 3-6 months, and promotion of family planning.
+> **Newborn Immunization**
+- Arrangement to immunize the newborn, initially specified until 14 weeks of age (some sources refer to 10 weeks).","> **For Institutional Delivery (General):**
+- The applicant must deliver in a government health centre, such as a Sub-centre (specifically approved for institutional delivery by the state), Primary Health Centre, Community Health Centre, First Referral Unit, or the general wards of District and State Hospitals.
+- The applicant may deliver in an accredited private health institution.
+> **Eligibility Specific to Low Performing States (LPS):**
+- The applicant must be a pregnant woman.
+- The applicant does not need any marriage or Below Poverty Line (BPL) certification if delivering in a Government or accredited private health institution.
+- For Above Poverty Line (APL) women in LPS: The applicant is extended benefits if availing institutional delivery care in government health centres (Sub-centre, Primary Health Centre, Community Health Centre, First Referral Unit, and general wards of District and State Hospitals).
+> **Eligibility Specific to High Performing States (HPS):**
+- The applicant must be from a Below Poverty Line (BPL) household.
+- The applicant must be a Scheduled Caste (SC)/Scheduled Tribe (ST) woman.
+> **For Accredited Private Institutions (LPS & HPS):**
+The applicant must be from a Below Poverty Line (BPL) household.
+- The applicant must be a Scheduled Caste (SC)/Scheduled Tribe (ST) woman.
+- The applicant must produce a proper Below Poverty Line or a Scheduled Caste/Scheduled Tribe certificate.
+- The applicant should carry a referral slip from the Accredited Social Health Activist/Auxiliary Nurse Midwife/Medical Officer and the Maternal and Child Health - Janani Suraksha Yojana (JSY) card.
+> **For Home Delivery (All States/Union Territories):**
+- The applicant must be from a Below Poverty Line (BPL) household.
+- The applicant must have a Below Poverty Line certificate to access benefits.","During ApplicationBelow Poverty Line Certificate (Required in all High Performing States, and for home deliveries in all states).
+Scheduled Caste Certificate (For women in accredited private institutions).
+Scheduled Tribe Certificate (For women in accredited private institutions).
+Maternal And Child Health Card (Required for all beneficiaries, forms part of Janani Suraksha Yojana Registration Card).
+During Benefit DisbursementJanani Suraksha Yojana Card (Required for all beneficiaries along with Maternal and Child Health Card).
+Referral Slip (From the Accredited Social Health Activist/Auxiliary Nurse Midwife/Medical Officer, to be carried by the beneficiary for accredited private institutions and for determining cash benefit based on residency).
+Admission Slip For Delivery (To be presented with a voucher for encashment of mother's package plus transport assistance at hospital cash counter).
+Voucher (Amounting to mother’s package plus transport assistance money, for encashment at the hospital's cash counter at discharge).
+Vouchers (Issued by the Auxiliary Nurse Midwife to Accredited Social Health Activist for encashment upon certification).
+Monitoring and Reporting Stage:
+Expenditure Statement (Required from the Accredited Social Health Activist/Anganwadi Worker for money advanced, to be provided monthly to the Auxiliary Nurse Midwife).
+Statement Of Janani Suraksha Yojana Delivery / Antenatal Care / Obstetric Complication Cases (Accredited private health centers must prepare and send monthly to the Medical Officer).
+Referral Slips (To be sent along with the monthly statement from accredited private health centers for sample verification).",,,,,
+BENCH_Q04_SCH_1064,BENCH_Q04,Hostel mess allowance and boarding fee subsidy for low income college students,Bihar,18,"Rs. 35,000",Student (STUDENT),"AADHAAR,STUDENT_CERTIFICATE,CASTE_CERTIFICATE",1064,Dr. Panjabrao Deshmukh Hostel Maintenance Allowance,Education & Learning,Maharashtra,State,Individual,This scheme is for the Students whose parent's annual Income is below 800000 and Students whose parents are Marginal Land Holder and registered laborers.,"1. Hostel maintenance allowance for students with annual income less than 8,00,000: Rs.3000 per year for Mumbai, Pune, Nagpur, and Aurangabad and Rs.2000 per year for other locations. (for 10 months in an academic year).
+2. Hostel maintenance allowance for students whose parents are Aplabhudharak shetkari/Registered Labourers: Rs.30,000 per year for Mumbai, Pune, Nagpur, and Aurangabad and Rs.20,000 per year for other locations(for 10 months in an academic year).","Eligibility Criteria: (As per the GR Dated 07th Oct 2017, 22nd Feb 2018 , 01st March 2018, 18th June 2018 )
+a) Applicant should have Nationality of India.
+b) Candidate should be Domicile of Maharashtra State.
+c) Applicant should be ”Bonafide Student of Institute” and admitted for Professional and Technical course (Diploma / Graduation / Post Graduation Degree) as mentioned in GR
+d) Deemed University and Private university is not applicable
+e) Candidate should be admitted through Centralized Admission Process (CAP).
+f) Applicant should not avail any other scholarship/stipend.
+g) For current Academic Year, Only 2 child from family are allowed for benefit of scheme.
+h) The Total Annual Income of Family / Guardian should not be more than 8 Lakhs.
+i) Minimum 50 % attendance in previous semester (Exception for fresh admitted in College). j) During course duration, candidate should not have a gap of 2 or more than 2 years.","1. Domicile Certificate
+2. New applicants need to submit HSC and SSC mark sheet
+3. Income certificate of Parents.
+4. Previous year's mark sheet.
+5. Affidavit
+6. Registered Labourers/aplabhudarak shetkari need to submit a proof letter approved from the tahsildar /Income certificate of Parents.
+7. Aadhaar card
+8. Student's PAN card (optional)
+9. Father's PAN card
+10.Mother's PAN card (optional)",,,,,
+BENCH_Q04_SCH_0579,BENCH_Q04,Hostel mess allowance and boarding fee subsidy for low income college students,Bihar,18,"Rs. 35,000",Student (STUDENT),"AADHAAR,STUDENT_CERTIFICATE,CASTE_CERTIFICATE",579,Bihar Student Credit Card Scheme,"Education & Learning, Social welfare & Empowerment",Bihar,State,Individual,The Bihar Government launched the Bihar Student Credit Card (BSCC) scheme to provide financial aid to applicants to complete their higher education.,"The eligible students will get the following benefits under this scheme:-
+1. A maximum loan amount of ₹4 lakh.
+1. Loan can be availed for polytechnic, technical and general courses.
+1. This assistance may be utilized for purchasing of books and laptops or pay any kind of fees.
+1. Repayment of the loan starts once the course has been completed and student have secured a job.
+1. The interest rate of the loan is 1% for Divyang, transgender, and girl students.
+1. The recovery procedures are flexible since the loan is government-owned.","1. The applicant must be a resident of Bihar state and should be at least 25 years.
+1. The applicant must have passed the class 12th.
+1. The applicant must get admission to a course in an authorized institute.
+1. The applicant must complete the entire course.","Filled common application form
+Aadhar card
+Pan card
+Xth and XIIth mark sheet and certificate
+Copies of the letter conferring scholarship (If available)
+Approved course structure
+Proof of admission
+Fee schedule
+Photographs
+Previous year’s income certificate
+Previous two year’s income tax return
+Previous six months’ bank statement
+Proof of residence (Passport, ID, driving license, Voter ID)
+Tax receipt",,,,,
+BENCH_Q19_SCH_1065,BENCH_Q19,Disability pension and motorized tricycle assistive aid grant for physically handicapped divyang,Tamil Nadu,34,"Rs. 38,000",INDIVIDUAL,"AADHAAR,BANK_PASSBOOK,DISABILITY_CERTIFICATE",1065,Dr. S. Radhakrishnan UGC Post-Doctoral Fellowship,Education & Learning,All India,Central,Individual,"The scheme ""Dr. S. Radhakrishnan UGC Post-Doctoral Fellowship"" is a fellowship scheme by the University Grants Commission (UGC), Department of Higher Education (DoHE). Post-doctoral research is an important enabling step in grooming young researchers for launching an academic/research career.","**No. of Slots:** 900
+The slots will be allocated as per Govt. of India reservation policy. However, 30% of slots will be reserved for women candidates.
+**Nature of Assistance:**
+***Fellowship*** @ ₹ 50,000/- p.m.
+***Contingency*** @ ₹ 50,000/- p.a.
+***Escorts/Reader Assistance*** @ ₹ 3000/-p.m.(fixed) in cases of PWD (Person with disability)
+**Norms for Utilizing Contingency Grant:**
+The Contingency grant may be utilized for minor equipment useful for research such as laboratory equipment or laptop costing less than ₹ 50,000/-, chemicals, and other research-specific items within the ceiling of ₹ 1,00,000 p.a. with the approval of the host university/institution. The items purchased from the contingency grant are assets of the university/institution and at the end of the fellowship are to be handed over to the host university/institution. The contingency grant cannot be used for international travel or the purchase of furniture.
+**HRA**
+Hostel accommodation may be provided to the scholars by their institutions. In such cases, the scholar is eligible to draw only hostel fees excluding mess, electricity, water charges, etc. If the scholar makes his/her own arrangements for accommodation, he/she shall be entitled to draw HRA as per the ceiling and categorization of cities by the Govt. of India. In case, the scholar wishes to draw HRA, he/she is required to submit a certificate, in the prescribed format, to his institution.
+**Medical Assistance**
+No separate/fixed medical assistance is provided. However, the scholars may avail the medical facilities available in their Institutions concerned.
+**Leave**
+(i) Earned Leave for a maximum period of 30 days in a year in addition to public holidays may be taken by a scholar. However, they are not entitled to any other vacation, such as summer, winter, and pooja vacations, etc.
+(ii) Maternity/paternity leave as per the Govt. of India norms issued from time to time shall be available for scholars at full rates of the fellowship once during the tenure of the fellowship.
+(iii) An ‘Intermittent Break’ for a maximum total period of 1 year shall be permissible to the women scholars. The break can be availed a maximum of 3 times during the entire period of the fellowship. However, the total duration of the break shall not exceed one year. No fellowship shall be available for the period of such break(s). This period of intermittent breaks shall not be counted towards the tenure of the fellowship, and thus effectively the total period of fellowship shall remain the same.
+(iv) ‘Academic leave’ shall be permissible only for one year throughout the tenure for any kind of academic/teaching assignment/foreign visit in connection with research work. However, during the period of academic leave no fellowship, contingency, etc will be paid by the UGC. The period of academic leave will be counted towards the tenure. Expenditure on foreign visits in connection to research work cannot be claimed from UGC.
+(v) All kinds of leave shall be availed by the scholar only with due approval of the institution concerned.","**(A) Eligibility Criteria for Candidate**
+a. Only the unemployed candidates who have been awarded the Ph.D. degree in the relevant subject/discipline of Sciences, Engineering and Technology, Humanities, and Social Sciences including languages are eligible to apply. (Provisional Certificate may be accepted in case the degree is not awarded). Persons already in regular service are not eligible to apply.
+b. Candidates should be below 35 years of age (as of the date/last date of application). There shall be age relaxation for SC/ST/OBC (Non-Creamy Layer)/Women/PWD (Persons with Disabilities) and Transgender for 5 years.
+c. If the selected candidate is availing of any other fellowship/remuneration, he/she will have to resign from the same before accepting the UGC Post-Doctoral Fellowship.
+d. Those candidates who have already availed of any kind of Post-Doctoral Fellowship from UGC need not apply under the scheme.
+e. General category candidates having a minimum of 55% of marks or equivalent percentage converted from CGPA score at the Postgraduate level are eligible to apply. A relaxation of 5% of marks is allowed for reserved categories (SC/ST/OBC (Non-Creamy Layer)/ PWD (Persons with Disabilities) and Transgender).
+f. It is necessary that the candidate identifies a Mentor/Supervisor (affiliated with University/Institute wherein Post-Doctoral Fellowship is tenable) for his/her post-doctoral research work and obtain his/her consent for the mentorship. Candidates applying for PDF must upload the No Objection Certificate from the proposed research center duly signed by the Mentor/Supervisor, HOD, and Registrar/Director of the University/Institute in the online application. (Please check the eligibility of the proposed research place at point (C) below.
+**(B) Eligibility of Mentor/ Supervisor**
+a. The mentor should be the regular faculty at the level of Associate Professor or above at University/Institution.
+b. The mentor must have been awarded the Ph.D. degree.
+c. The mentor should have supervised at least 3 Ph.D. theses.
+**(C) Eligibility of Proposed Research Center**
+The fellowship under these schemes will be available for pursuing research work in the following types of institutions only:
+1. Universities (including constituent and affiliated institutions) included under section 2(f) of UGC Act, 1956 and having valid accreditation from NAAC.
+2. Deemed to be Universities under section 3 of the UGC Act 1956 and having valid accreditation from NAAC.
+3. Institutions fully funded by Central or State Governments and empowered to award Degrees.
+4. Institutions of National Importance.","Scanned copy of your passport-size photograph and signature (size upto 1 MB, format: jpg).
+Complete Research proposal (size upto 5 MB) and an abstract (size upto 1 MB)
+After filling out the application form, an auto-generated form will be displayed on your screen. Please take the print out of the same, get it signed by the HoD/Registrar, and upload the same before the submission of the application form.",,,,,
+BENCH_Q19_SCH_1022,BENCH_Q19,Disability pension and motorized tricycle assistive aid grant for physically handicapped divyang,Tamil Nadu,34,"Rs. 38,000",INDIVIDUAL,"AADHAAR,BANK_PASSBOOK,DISABILITY_CERTIFICATE",1022,Divyangjan Kaushal Yojana,"Skills & Employment, Education & Learning",All India,Central,Individual,"The scheme aims to ensure dignified livelihood opportunities for Persons with Disabilities (PwDs) by providing industry-relevant and customized training specific to each group. The scheme provides skill development in high-growth sectors such as Information Technology, Animation, Visual Effect, etc.","- Customized and industry-relevant training specific to the needs of each 'divyang' group.
+- Skill development in high-growth sectors, including Information Technology, Animation, Visual Effects, Gaming and Comics (AVGC), Hospitality, and Food and Beverages.
+- Access to task-oriented and process-driven job roles suitable for Persons with Disabilities.
+- Support for securing dignified livelihood opportunities.
+- A budgetary allocation of ₹2,00,00,00,000/- for the fiscal year 2026-27 to support the training initiatives.","- The applicant must be a Person with Disability (Divyangjan).
+- The applicant must be eligible for skill training aimed at livelihood opportunities.","Disability Certificate (Proof of being a Person with Disability).
+Identity Proof (e.g., Aadhaar Card).
+Address Proof.
+Educational Qualification Documents (To determine suitability for specific training).
+Passport Size Photographs.",,,,,
+BENCH_Q15_SCH_4072,BENCH_Q15,Free sewing machine distribution and skill tool kit for rural women self employment,Madhya Pradesh,32,Not Declared / Missing,INDIVIDUAL,"AADHAAR,BANK_PASSBOOK",4072,Skill Development and Training of Candidates in Technical Textiles,"Business & Entrepreneurship, Education & Learning",All India,Central,Business Entity,"The scheme aims to train skilled professionals for the technical textiles industry, develop transferable skills, create a strong knowledge ecosystem, integrate trained individuals into various roles, and promote continuous learning and innovation.","1. **Joint Funding:** Training cost is shared between the Ministry of Textiles and the trainee.1. **Financial Support:** Reduces the training cost burden for trainees.1. **Standardised Programs:** Ensures quality training following the Common Norms for Skill Development Schemes.1. Ministry Contribution: Covers expenses like:
+- Mobilisation of candidates
+- Curriculum development
+- Trainers’ training
+- Equipment and teaching aids
+- Raw materials
+- Assessment costs
+- Salary of trainers
+- Other components as per standard skill development norms","1. The applicant must be an Indian citizen and at least 17 years of age.
+1. The applicant can be an unskilled worker or a professional seeking upskilling or reskilling.
+1. The applicant can be an undergraduate student or a personnel working in technical textile fields.
+1. (Exact age and qualification requirements for the applicant may vary depending on the specific training program.)
+**Eligibility for Implementing Agencies:**
+1. The agency can be a Training and Research Agency (TRA), Center of Excellence, Ministry of Textiles body, or public academic institution.
+1. The agency can also be an industry association, textile company, export council, or other related eligible organization.","Proof of Identity (Aadhaar/Pan)
+Educational Certificates & mark sheets
+Age proof (Birth Certificate/School Certificate)
+Category certificate (if applicable)
+Experience proof (for professionals)
+Income certificate (if eligibility depends on family income)",,,,,
+BENCH_Q15_SCH_2522,BENCH_Q15,Free sewing machine distribution and skill tool kit for rural women self employment,Madhya Pradesh,32,Not Declared / Missing,INDIVIDUAL,"AADHAAR,BANK_PASSBOOK",2522,Modified Market Development Assistance Scheme,Business & Entrepreneurship,All India,Central,Business Entity,"The scheme aims to enhance the production and sales of Khadi and Polyvastra products by supporting technology upgradation, market promotion, and providing direct incentives to artisans and Karyakartas. It targets Khadi Institutions and their associated artisans and workers.","> **Financial Assistance on Prime Cost:**
+**Rate:** The Modified Market Development Assistance (MMDA) is calculated at 35% on Prime Cost for Khadi (Cotton, Muslin, Wool) and Polyvastra. For Silk Khadi, the MMDA is calculated at 20% on Prime Cost.
+_*Definition of Prime Cost: Prime Cost includes the cost of raw material plus conversion charges up to grey cloth plus processing charges, explicitly excluding establishment margin, trade margin, insurance, and bank interest._
+> **Distribution of MMDA (for Cotton, Woolen, and Polyvastra Khadi)**
+**Producing Institutions:**
+- 34% of the total MMDA amount.
+- These funds are to be utilized for procuring tools and equipment, upgrading technology, engaging designers and consultants for new designs, value addition to post-fabric processes, and engaging technicians for maintenance of Charkhas, looms, and other equipment.
+> **Selling Institutions:**
+- 17% of the total MMDA amount.
+- These funds are for sales promotional activities such as computerization, bar-coding, billing, debit/credit card swiping machines, accounts, renovation of sales outlets, introduction of mobile sales vans, participation in domestic and international exhibitions, extension of sales discounts, and capacity building of sales personnel.
+> **Artisans (Spinners & Weavers):**
+35% of the total MMDA amount, passed on as an incentive or bonus through their Aadhaar-seeded bank or post office accounts.
+> **Karyakartas:**
+- 14% of the total MMDA amount, passed on as an incentive or bonus through their Aadhaar-seeded bank or post office accounts.
+- Karyakartas include persons involved in production and post-production activities such as salesmen, saleswomen, cashiers, accountants, marketing executives, helpers, tailoring staff, store-keepers, and godown-keepers.
+- It also covers artisans engaged in pre-processing activities of spinning and weaving, and processing of Khadi and Polyvastra such as dyeing, who are workers of Khadi Institutions working in production centers.
+> **Composite Institutions:**
+Khadi institutions involved in both production and selling activities receive 51% of the MMDA amount, to be utilized for both product development and market development purposes.
+> **Distribution of MMDA (for Silk Khadi)**
+- **Producing Institutions:** 40% of the total MMDA amount.- **Selling Institutions:** 20% of the total MMDA amount.- **Artisans (Reelers, Twisters, Winders & Weavers):** 30% of the total MMDA amount, passed on as an incentive or bonus through their Aadhaar-seeded bank or post office accounts.- **Karyakartas:** 10% of the total MMDA amount, passed on as an incentive or bonus, with a maximum ceiling of ₹10,000/- per quarter per Karyakartha, whichever is less.- **Composite Institutions:** Khadi institutions involved in both production and selling activities receive 60% of the MMDA amount.
+> **Government Supplies (Rate Contract):**
+- Production of Khadi and Polyvastra products for Government supplies under Rate Contract (RC) of DGS&D is not eligible for the full MMDA.
+- However, only artisans and Karyakartas of Khadi Institutions engaged in production and supply for Government supply/Rate Contract will be eligible for an MMDA incentive at 17.15% on prime cost (calculated as 35 ÷ 100 × 49).
+> **Disbursement Conditions:**
+- MMDA is disbursed through an online portal via Direct Benefit Transfer (DBT). KVIC disburses the amount for artisans (spinners, weavers, and Karyakartas) directly to their Aadhaar-linked bank or post office accounts.
+- Funds are released on a quarterly basis based on actual claims settled in the previous quarter.
+- Directorate of Khadi scrutinizes claims and recommends them to the Directorate of Accounts within 7 working days, which then processes and releases funds to the respective institution and artisans' bank accounts within 5 working days.
+- Utilization of MMDA for specific purposes such as modernization, renovation, and research and development may be allowed up to two years from the date of actual receipt, with specific sanction from KVIC.
+> **Conditions for Availing the Benefits:**
+- **Separate Bank Account:** Institutions must maintain a separate bank account for MMDA funds, which will be subject to verification by KVIC.- **Utilization Certificates:** Khadi Institutions availing MMDA are bound to furnish utilization certificates annually as rendered by a registered Chartered Accountant (CA). Quarterly utilization certificates must also be furnished by KIs.- **Artisan Payments:** The portion of the total MMDA amount earmarked for artisans must be passed on to them in the form of incentive or 'bonus' through their bank or post office accounts, in addition to their normal earnings. Such additional incentives/bonus out of the MMDA grant should not be included in the cost of Khadi.- **Transfer to Selling Institutions:** Producing institutions transferring Khadi wholesale must pass on the relevant percentage (e.g., 17% for Cotton/Wool/Polyvastra or 20% for Silk Khadi) of the MMDA amount to purchasing/selling institutions through wholesale invoices.- **Timely Claims:** Claims not submitted within 15 days of the quarter's completion will be forfeited and returned to the institutions.- **Aadhaar Linkage:** KVIC must ensure that 100% Aadhaar-linked bank/post office accounts are opened for all artisans and that MMDA funds are routed through these accounts only.- **Target Achievement:** KVIC ensures that institution-wise specified targets fixed for increasing production and sales have been achieved and stock holding has been reduced.- **Recovery of Dues:** Recovery of dues out of MMDA claims shall not exceed 75% of the eligible amount for institutions having a combined production target (Khadi + Polyvastra) up to ₹1,00,00,000/- per annum.","- The applicant must be a Khadi Institution.
+- The applicant must be affiliated or registered with Khadi and Village Industries Commission (KVIC), State/Union Territory Khadi and Village Industries Boards (KVIBs), or State/Union Territory Khadi and Village Industries Board units.
+- The applicant must hold a valid Khadi/Polyvastra Certificate.
+- The applicant must hold a valid Khadi Mark Certificate.
+- The applicant's annual budget must be duly approved by Khadi and Village Industries Commission (KVIC).
+- The applicant must be engaged in the activity of production of Khadi to be considered a ""Producing Institution"" for the purpose of Market Development Assistance.
+- The applicant must be engaged in the activity of selling Khadi purchased from producing institutions to be considered a ""Selling Institution"" for the purpose of Market Development Assistance.
+- The applicant must be engaged in both production and selling of Khadi to be considered a ""Composite Institution"".","At Application StageDetailed Claims as per the Prescribed Format (The MMDA guidelines specifically reference Annexure-III and Annexure-IV for utilization statements, which are part of the claim submission).
+Quarterly Claims of Modified Market Development Assistance on Prime Cost for the Production Achieved during the Preceding Quarter.
+At Benefit Disbursal / Post-Disbursal / Monitoring StageQuarterly Utilization Statement of Modified Market Development Assistance Grant (in Annexure-III format).
+Annual Utilization Certificate rendered by a Registered Chartered Accountant (CA), clearly indicating registration number and address of the CA (in Annexure-IV format).
+Receipt of Remittance of Fund to the State Level Artisans Welfare Fund (This was required under previous MDA guidelines to ensure artisan welfare measures).
+Certificate from the Producing Institution confirming release of the Modified Market Development Assistance portion to spinners, weavers, and selling institutions for the previous quarter.
+Records for Verification of Payments Made to Each Artisan, preferably through bank or post office account (for KVIC verification).
+Annual Stock Taking Statement (center-wise) duly signed by authorized stock-taking persons and authorized office bearers of the institution (to be furnished immediately after completion of the financial year).
+Audited Balance Sheet duly certified by the Chartered Accountant (for authentication of closing stock position).",,,,,
+BENCH_Q02_SCH_2854,BENCH_Q02,Post matric scholarship after class 10 for higher secondary school studies and books,Madhya Pradesh,16,"Rs. 45,000",Student (STUDENT),"AADHAAR,STUDENT_CERTIFICATE,INCOME_CERTIFICATE",2854,National Post Doctoral Fellowship,"Science, IT & Communications",All India,Central,Individual,"The “National Post Doctoral Fellowship (N-PDF)” was launched by the Science and Engineering Research Board, Government of India to identify motivated young researchers and provide them support for doing research in frontier areas of science and engineering.","**The fellows will be entitled to receive the grants as given below:**
+**Sl. No.****Budget Head****Amount**1Fellowship₹55,000/- per month (consolidated) and ₹35,000/- per month for candidates who have submitted the thesis but degree not awarded2Research Grant₹2,00,000/- per annum3Overheads₹1,00,000/- per annum**Note 01:** Research grants can be used for minor equipment, consumables, contingencies, and domestic travel. There is no provision for providing research personnel support under this scheme. The Fellow is expected to undertake the research objectives by himself/herself during the entire duration of the fellowship.
+**Note 02:** The fellows are not eligible to receive any other fellowship from any Government or Non-Governmental source during the tenure of the fellowship.
+**Note 03:** The fellows must seek the consent of SERB if he/she intends to be away from the implementing institute (except for field work related to the project) continuously for a period of more than eight weeks.
+> **Leave:**
+SERB PDFs are entitled to leave as per the rules of the host institution. Participation in scientific workshops held in India or abroad will be treated as on duty. Maternity leave as per the Govt. of India instructions issued from time to time would be available to female candidates in all categories.","1. The applicant should be an Indian citizen.
+1. The applicant must have obtained PhD/M.D/M.S degree from a recognized University. Those who have submitted their PhD/M.D/M.S. thesis and are awaiting the award of the degree are also eligible to apply. However, such candidates, if selected, will be offered a lower fellowship amount till they qualify for the eligible degree.
+1. The upper age limit for the fellowship is 35 years at the time of the submission of the application, age will be calculated by taking the date of closure of the respective call. Age relaxation of 5 (five) years will be given to candidates belonging to SC/ST/OBC/Physically Challenged & Women candidates.
+1. NPDF can be availed only once by a candidate in his/her career.
+1. The mentor must hold a regular academic/research position in a recognized institution in India. Should hold a Ph.D. degree in Science or Engineering.
+1. A mentor shall not have more than two SERB NPDF fellows at any given time.
+**Note 01:** The fellowship is tenable only in India and can be implemented in any of the recognized academic institutions, national laboratories, and other recognized R&D institutions. The host institution should provide the necessary administrative and infrastructural support.
+**Note 02:** The fellows will not be allowed to work with the Ph.D. guide/co-guide. It is also normally not availed at the same Department/institution where the candidates have earned their PhD/M.S./M.D degree.","Bio-data (under user profile section) (Download Template)
+Age Proof Certificate
+Qualification Certificate
+Category Certificate (in case of Age Relaxation)
+Undertaking Certificate by the applicant (Download Template)
+Endorsement Certificate from the Mentor & Host Institute (Download Template)
+Short CV of the mentor (see online portal for its format)
+CV of Mentor (Download Template)
+Plagiarism undertaking (Download Template)
+Documentary evidence indicating the Ph.D. viva-voce date (viva intimation letter, letter issued by Dean / Director (R&D), provisional degree indicating date of viva-voce etc.)",,,,,
+BENCH_Q02_SCH_1035,BENCH_Q02,Post matric scholarship after class 10 for higher secondary school studies and books,Madhya Pradesh,16,"Rs. 45,000",Student (STUDENT),"AADHAAR,STUDENT_CERTIFICATE,INCOME_CERTIFICATE",1035,Dr. Ambedakar Centrally Sponsored Scheme of Post-Matric Scholarships for the Economically Backward Class (EBC) Students,"Education & Learning, Social welfare & Empowerment",All India,Central,Individual,The objective of the scheme is to provide financial assistance to the Economically Backward Class (EBC) students studying at the post-matriculation or post-secondary stage to enable them to complete their education. These scholarships shall be available for studies in India only.,"**Maintenance Allowance**
+> **Group A**
+1. Degree and Post Graduate level courses including M.Phil., PhD and Post Doctoral research in Medicine (Allopathic, Indian and other recognized systems of medicines), Engineering, Technology, Planning, Architecture, Design, Fashion Technology, Agriculture, Veterinary and Allied Sciences, Management, Business Finance/Administration, Computer Science/Applications.
+1. Post Graduate Diploma courses in various branches of management & medicine.
+1. C.A./ I.C.W.A./ C.S./ I.C.F.A. etc.
+1. M. Phil., Ph.D. and Post-Doctoral Programmes (D.Litt., D.Sc. etc.).
+1. L.L.M
+**Rate of Maintenance Allowance (₹ per month):** Hostellers: 750; Day Scholars: 350.
+> **Group B**
+1. Graduate/Post/Graduate courses leading to Degree, Diploma, Certificate in areas like Pharmacy (B. Pharma), Nursing (B Nursing), LLB, BFS, other para-medial branches like rehabilitation diagnostics etc., Mass Communication, Hotel Management & Catering, Travel/Tourism/Hospitality Management, Interior Decoration, Nutrition & Dietetics, Commercial Art, Financial Services (e.g. Banking, Insurance, Taxation etc.) for which entrance qualification is minimum Sr. Secondary (10+2), except aviation related courses.
+1. Post Graduate courses not covered under Group A e.g. MA/M.Sc./M.Com/ M.Ed./M.Pharma etc.
+**Rate of Maintenance Allowance (₹ per month):** Hostellers: 510; Day Scholars: 335.
+> **Group C**
+All other courses leading to a graduate degree not covered under Group A & B e.g. BA/B.Sc./B.Com etc.
+**Rate of Maintenance Allowance (₹ per month):** Hostellers: 400; Day Scholars: 210.
+> **Group D**
+All post-matriculation level non-degree courses for which entrance qualification is High School (Class X), e.g. senior secondary certificate (class XI and XII); both general and vocational stream, ITI courses, 3-year diploma courses in Polytechnics, etc.
+**Rate of Maintenance Allowance (₹ per month):** Hostellers: 260; Day Scholars: 160.
+**NOTE:** Scholars who are entitled to free boarding and/or lodging will be paid maintenance chargers at 1/3rd of the hostellers' rate.
+**Reader Charges for Blind Students (Blind Scholars)**
+The blind scholars will be given an additional amount as 'Readers Charges' as mentioned below:
+**Group: A & B;** Reader Allowance (₹ per month): 175
+**Group: C;** Reader Allowance (₹ per month): 130
+**Group: D;** Reader Allowance (₹ per month): 90
+**Fees**
+Scholars will be paid enrolment/registration, tuition, games, union, library, magazine, medical examination and such other fees compulsorily payable by the scholar to the institution or University/Board. Refundable deposit-like caution money and security deposit will, however, be excluded.
+**Study Tours**
+Study tour charges upto a maximum of ₹ 900/- per annum limited to the actual expenditure incurred by the student on transportation charges etc., will be paid to the scholars studying professional and technical courses, provided that the head of the institution certifies that the study tour is essential for the scholar for completion of his/her course of study.
+**Thesis Typing/ Printing Charges**
+Thesis typing/printing charges upto a maximum of ₹ 1000/- will be paid to research scholars on the recommendation of the Head of the Institution.
+**Mode of Disbursal**
+In order to ensure timely payment of scholarship amount to the beneficiaries, the State Government/UT administrations are requested to avoid cash payment of scholarship amount and are required to issue instructions to all concerned that payment of scholarship should be made directly to beneficiaries through their accounts in post offices/banks with phased transition to Smart Cards.
+**Duration of Awards**
+The award once made will be tenable from the stage at which it is given to the completion of the course subject to good conduct and regularity in attendance.
+**Renewal of Awards**
+It will be renewed from year to year provided that within a course, which is continuous for a number of years, the scholar secures promotion to the next higher class irrespective of the fact whether such examinations are conducted by a University or the Institution.","1. The scholarships will be open to Indian nationals belonging to the General Category (Other than Schedule Caste, Schedule Tribe and Other Backward Classes).
+1. These scholarships will be given for the study of all recognized post-matriculation or post-secondary courses pursued in Government institutions.
+1. Students pursuing Post-graduate courses in medicine will be eligible if they are not allowed to practice during the period of their course.
+1. Students who after failing or passing the undergraduate/Post-Graduate examinations in Arts/Science/Commerce join any recognized professional or Technical certificate/diploma/degree courses will be awarded scholarships if otherwise eligible. No subsequent failure will be condoned except for courses in Group 'A' and no further change in the course will be allowed.
+1. Students who pursue their studies through correspondence courses will be eligible towards reimbursement of a non-refundable fee. The term correspondence includes distant and continuing education. Besides reimbursement of non-refundable fees, such students will also be eligible for an annual allowance of Rs. 900/- for essential/prescribed books, as applicable.
+1. Only two boys of the same parents/guardians will be entitled to receive scholarships. This restriction will, however, not apply to girls. Accordingly, scholarships availed by girls of the same parents/guardian will not adversely affect the admissibility of availing scholarships upto two boys of the same parents/guardian.
+1. A scholarship holder under this Scheme will not hold any other scholarship/stipend. If awarded any other scholarship/stipend, the student can exercise his/her option for either of the two scholarships/stipends, whichever is more beneficial to him/her and should inform the awarding authority through the Head of the Institution about the option made. No scholarship will be paid to the students under this Scheme from the date he/she accepts any other scholarships/stipend. The student can, however, accept free lodging or a grant or ad-hoc monetary help from the State Government or any other source for the purchase of books, and equipment or for meeting the expenses on board and lodging, in addition to the scholarship amount paid under this Scheme.
+1. Scholarship holders who are receiving coaching in any of the pre-examination training centres with financial assistance from the Central Government/State Government will not be eligible for a stipend under the coaching schemes for the duration of the coaching programme.
+1. Employed students whose income combined with the income of their parents/guardians does not exceed ₹ 1,00,000 per annum shall be eligible for post-matric scholarships to the extent of reimbursement of all compulsorily payable non-refundable fees.
+1. In the case of unemployed students whose parents/guardians income from all sources does not exceed ₹ 1,00,000 per annum will be entitled to the scholarship under the Scheme.","One copy of the application for the scholarship in the prescribed form (a separate application form may be prescribed by the concerned State Government/UT for a 'fresh' and 'renewal' scholarship).
+One copy of the passport-size photograph with signatures of the student thereon (for fresh scholarship)
+One attested copy of each of the certificates/diplomas/degrees etc., with respect of all examinations passed
+A certificate (in original) of income issued by an authorized Revenue Officer, not below the rank of Tehsildar.
+A receipt in acknowledgement of the scholarship in the previous year on the form attached to the application only duly countersigned by the Head of the Institution concerned, if the applicant was in receipt of a scholarship under this Scheme in the preceding year.",,,,,
+BENCH_Q14_SCH_1878,BENCH_Q14,Marriage financial assistance grant for adult daughter of poor family,Bihar,48,"Rs. 65,000",FAMILY,"AADHAAR,INCOME_CERTIFICATE",1878,Indira Gandhi National Widow Pension Scheme- Bihar,"Social welfare & Empowerment, Women and Child",Bihar,State,Individual,"Under this scheme, a monthly pension of ₹400/- is provided to widows in the age group of 40 to 79 years who belong to Below Poverty Line (BPL) families to support them financially. This scheme is centrally sponsored.","- Under this scheme, eligible widows will receive a monthly pension of ₹400/-.
+**Note:** The pension amount is being paid to the beneficiaries under the Direct Benefit Transfer (DBT) process. In this process, the pension amount is paid directly into the accounts of the beneficiaries through PFMS from the state level on the basis of the account number provided by the beneficiaries.","1. The applicant should be a resident of Bihar.
+1. The applicant should be a widow.
+1. The widow's age should be between 40 and 79 years.
+1. The widow should belong to a Below Poverty Line (BPL) family.
+1. The widow should not be receiving pension benefits under any social security scheme.","Aadhaar card of the applicant
+Passport-size photograph
+Identity proof i.e. Voter ID Card, Driving License
+Death certificate of husband
+Residence Proof
+Proof of age
+Below Poverty Line (BPL) Card/related documents
+Caste certificate, if applicable
+Address proof
+Bank Passbook/Bank account details
+Any other documents as required",,,,,
+BENCH_Q14_SCH_4391,BENCH_Q14,Marriage financial assistance grant for adult daughter of poor family,Bihar,48,"Rs. 65,000",FAMILY,"AADHAAR,INCOME_CERTIFICATE",4391,The Operation of Production Linked Incentive Scheme (PLI) for Large Scale Electronics Manufacturing,"Science, IT & Communications",All India,Central,Individual,"The scheme aims to provide financial incentives to boost domestic manufacturing and attract large investments in the electronics value chain, including electronic components and semiconductor packaging.","1. The scheme provides financial incentives linked to incremental production and sales of manufactured goods in India, encouraging actual performance-based growth.
+1. It promotes large-scale manufacturing investment in India, helping companies expand capacity and strengthen production facilities in targeted sectors.
+1. The scheme helps in increasing domestic manufacturing output and value addition, thereby strengthening India’s industrial base.
+1. It reduces dependence on imports by encouraging domestic production of goods within the target segments.
+1. The scheme supports the development of a globally competitive manufacturing ecosystem in India, improving global integration.
+1. It attracts domestic and foreign investment into identified manufacturing sectors, boosting economic growth.
+1. It ensures a performance-based incentive structure, where benefits are provided only after actual achievement of production and sales targets.","1. The applicant should be a company engaged in manufacturing under the specified target segments and must meet the defined qualification criteria for eligibility under the scheme.
+1. The applicant should have a consolidated global manufacturing revenue in the relevant target segment exceeding the prescribed threshold in the base year, including revenue of group companies as applicable.
+1. The applicant should satisfy the minimum eligibility thresholds of incremental investment and incremental sales of manufactured goods over the base year as specified in the scheme guidelines.
+1. The applicant should ensure that eligibility for incentive in any year is subject to meeting the required threshold criteria for that particular year under the scheme.
+1. The applicant should acknowledge that failure to meet the threshold criteria in any given year will result in non-eligibility for incentive for that year, without affecting eligibility in subsequent years.
+1. The applicant should ensure that incremental sales of manufactured goods over the base year are considered for determining eligibility, irrespective of invoice value thresholds.
+1. The applicant should comply with the condition that only sales of manufactured goods under the target segments are considered for evaluation of eligibility.
+1. The applicant should understand that eligibility under this scheme shall not impact eligibility under any other scheme, and vice versa.","Certificate of Incorporation
+CIN details of company
+Audited financial statements
+Global manufacturing revenue proof (base year)
+Incremental investment details
+Incremental sales details
+Project report (DPR)
+Board resolution / authorization letter
+Eligibility declaration
+Any other supporting documents as required",,,,,
+BENCH_Q13_SCH_3556,BENCH_Q13,Monthly maintenance pension and ration support for destitute widow with school going children,Rajasthan,41,"Rs. 30,000",INDIVIDUAL,"AADHAAR,INCOME_CERTIFICATE,BANK_PASSBOOK",3556,RMEWF-Financial Assistance For Ex-Servicemen In Penury,Social welfare & Empowerment,All India,Central,Individual,"The scheme aims to provide financial relief to destitute non-pensioner Ex-Servicemen and their widows. Through this scheme, financial assistance per month (paid annually) is provided for lifetime support.","1. Financial Assistance
+- ₹4,000/- per month per beneficiary.
+- Paid annually.
+- Provided for a lifetime.
+1. Historical Benefit Structure (For Context)
+- ₹100/- per month for 2 years (introduced in 1981).
+- ₹500/- per month for 2 years (revised in 2007).
+- One-time grant of ₹30,000/- at age 70/75 years (2007 revision).
+- ₹1,000/- per month for lifetime (October 2011 revision).
+1. Conditions Associated with Benefits
+- Applicable only to non-pensioner ESM up to the rank of Havildar/equivalent.
+- Continued for the widow after the death of the ESM (subject to a fresh application in some cases).
+- Non-transferable.
+- Ceases upon the death of the beneficiary (ESM or widow).","1. Must be a non-pensioner ESM or his widow.
+1. Should be of rank Havildar/equivalent from the Navy/AF and below.
+1. The ESM/widow should be 65 years of age on 01 Apr of the Financial Year in which applying.
+1. After the demise of ESM who was already availing the Penury Grant, his widow is eligible for Penury grant irrespective of her age at the time of the death of ESM. Therefore, in such cases, the condition of a widow attaining the age of 65 years is not applicable.","Log in to the web portal of KSB, and apply for the Penury Initial application. Scanned image of the following documents must be uploaded on the system (The size of the image in terms of MB has been mentioned online):Service Document/Discharge Book of ESM (Mandatory to upload all pages of Discharge Book in a sequential manner without missing any pages and without any alterations). The pages uploaded must be in a legible condition. Any cutting/overwriting in discharge book must be authenticated by the DSWO. Signatures and Stamp marks of any other authority except DSWO will render the entry null and void.
+Age proof, if date of birth not given in the Service Document / Discharge Book.
+Identity Card of ESM / Widows issued by ZSB.
+First page of Bank Pass book and a cancelled cheque in case details of Bank A/c Number, IFS Code and account holder’s personal particulars are not given in first page of Bank Pass book.
+Certificate of Penury (Format attached below).
+Certificate To Be Rendered By ZSWO While Recommending Online Application:The uploaded original documents by ESM/ Widow are to be personally checked and verified by ZSWO before recommending the application:-
+Service Document/Discharge Book of ESM (Mandatory to upload all pages of Discharge Book in a sequential manner without missing any pages and without any alterations). The pages uploaded must be in a legible condition. Any cutting/overwriting in the discharge book must be authenticated by the DSWO. Signatures and Stamp marks of any other authority except DSWO will render the entry null and void.
+Age Proof of the applicant.
+Attested copy of ESM/ Widow Identity Card.
+Bank documents.
+Certificate of Penury (Format attached below).
+ZSWO should confirm that the information furnished by the applicant online is correct as per the original documents uploaded with the application. Hence, the case is recommended.",,,,,
+BENCH_Q13_SCH_4530,BENCH_Q13,Monthly maintenance pension and ration support for destitute widow with school going children,Rajasthan,41,"Rs. 30,000",INDIVIDUAL,"AADHAAR,INCOME_CERTIFICATE,BANK_PASSBOOK",4530,Uttarakhand State Science & Technology Congress (USSTC),"Science, IT & Communications",Uttarakhand,State,"NGO, Individual, Business Entity, University / Institution",The Science & Technology Congress aims to foster scientific talent and encourage emerging scientists and researchers in the state. The congress is organized annually by UCOST and attracts significant participation from young researchers and scientists.,The Uttarakhand State Science and Technology Congress (USSTC) is organized annually by UCOST. The USSTC specifically aims to foster scientific talent and provide encouragement to emerging scientists and researchers in the state. The Science Congress attracts considerable attention from young researchers and scientists and has been a great success.,"1. Individual researchers from research institutes, startup innovators, farmers, and NGOs from Uttarakhand are eligible to participate in the Science & Technology Congress.",Documents are required as per the guidelines prescribed by the Uttarakhand State Council for Science and Technology for the award.,,,,,
+BENCH_Q12_SCH_0290,BENCH_Q12,Revolving fund and subsidized bank credit loan for rural women self help group SHG,West Bengal,36,"Rs. 75,000",INDIVIDUAL,"AADHAAR,BANK_PASSBOOK",290,Annapurna Yojana,Social welfare & Empowerment,West Bengal,State,Individual,"The scheme “Annapurna Yojana” implemented by the Women and Child Development and Social Welfare Department, Government of West Bengal aims to provide assured monthly financial assistance to eligible women residing in the state for their empowerment and socio-economic upliftment. Under the scheme, el","- **Monthly Financial Assistance:** Eligible women receive ₹3,000/- per month.
+> **Note:**
+- **Mode of Disbursement:** The financial assistance is transferred through Direct Benefit Transfer (DBT). - **Bank Account Requirement:** The amount is credited to the Aadhaar-linked bank account of the beneficiary.","- The applicant must be a woman.
+- The applicant must be aged between 25 to 60 years,
+- The applicant must not be in any permanent government employment getting regular salary/ pension under the union or this state government, any statutory body, government undertaking, panchayat, municipal body, local body; teaching or non-teaching employment under this state government's aided educational institution, etc.
+- The applicant must not be paying any Income Tax.
+> **Notes:**
+- All the existing beneficiaries of the ""Lakshmir Bhandar"" Scheme shall be migrated to the ""Annapurna Yojana"" except dead, shifted, deleted, and absentee electors identified during SIR-2026, deletion in the 2™ list after publication of draft list, deleted after adjudication, ASDD found during voter slip distribution.
+- Beneficiaries who have filed an appeal before the SIR Tribunal/applications under the Citizenship (Amendment) Act shall get financial assistance under the New Scheme till disposal of their applications. Likewise, names of dead and shifted beneficiaries will be deleted in the future on a regular basis.","Aadhaar Card (File Type: JPG/JPEG/PDF/PNG; File Size: 50KB - 200KB)
+EPIC Card/Voter ID Card (File Type: JPG/JPEG/PDF/PNG; File Size: 50KB - 200KB)
+Ration Card Details (If available)
+PAN Card of family members (If available)
+Land Details (If available)
+Swathya Sathi Card Number (If available)",,,,,
+BENCH_Q12_SCH_0018,BENCH_Q12,Revolving fund and subsidized bank credit loan for rural women self help group SHG,West Bengal,36,"Rs. 75,000",INDIVIDUAL,"AADHAAR,BANK_PASSBOOK",18,"Self-Employment loan scheme for Minority Widows, Divorcees / Abandoned Women","Social welfare & Empowerment, Banking,Financial Services and Insurance, Skills & Employment",Kerala,State,Individual,"The scheme aims to provide self-employment loans to women from minority communities. Financial assistance with a 20% subsidy is provided to widows, divorced women, and abandoned women from minority communities. The scheme is implemented by the KSMDFC.","- Financial assistance of up to ₹1,00,000/- as a government subsidy.
+- Maximum loan amount of ₹5,00,000/-.
+- The interest rate on the loan amount (excluding subsidy) is 6%.
+> **Conditions/Criteria Associated with Benefits:**
+A 20% subsidy (maximum ₹1,00,000/-) is provided on the loan amount.
+- For a loan amount of ₹1,00,000/-, the subsidy is ₹20,000/-.
+- For a loan amount of ₹2,00,000/-, the subsidy is ₹40,000/-.
+- For a loan amount of ₹3,00,000/-, the subsidy is ₹60,000/-.
+- For a loan amount of ₹4,00,000/-, the subsidy is ₹80,000.
+- For a loan amount of ₹5,00,000/-, the subsidy is ₹1,00,000/-.
+_*At each stage of disbursement, photos and bills must be submitted._
+_*Direct inspection will be conducted at each stage of disbursement._
+_*An additional interest of 6% will be charged for misuse of funds._","- The applicant must belong to a minority community (Muslim, Christian, Buddhist, Sikh, Parsi, Jain).
+- The applicant should be a widow, divorced woman, or abandoned woman.
+- The applicant's age should be between 20 and 60 years.
+- The applicant's family's annual income should not exceed ₹2,50,000/-.
+> **Preference/Priority**
+- Priority will be given to mothers of children below 18 years of age.
+- Priority will be given to widows from families identified through the extreme poverty identification survey.","1. For Initial Application (Copies to be submitted with the application):
+Income Certificate from the Village/Tahsildar.
+Caste/Age Certificate (Copy of School Certificate).
+Certificate proving the applicant is a widow, divorced, or abandoned woman.
+2. For Interview (Originals to be presented):
+Ration Card.
+Aadhaar Card.
+Caste/Age Certificate (Copy of School Certificate).
+Income Certificate.
+Certificate proving the applicant is a widow, divorced, or abandoned woman.
+Permanent Residency Certificate.
+Copies of the above documents (if not submitted previously).
+Documents required after the loan amount is decided during the interview:
+1. For Officer Guarantee (if applicable):
+Salary Certificate of employees (working in government, quasi-government/public sector undertakings/panchayats/municipalities/universities/co-operative banks/aided schools/colleges).
+Non-objection certificate (for employees on deputation, from the parent department).
+Employment certificate (salary certificate) (only for those providing a guarantee).
+2. For property guarantee (if applicable):
+Original deed of the property.
+Adiadharam/Pattayam.
+Property tax receipt for the current financial year.
+Possession certificate (from village office).
+Non-attachment certificate (from village office).
+Property valuation certificate (from village office).
+Property location map.
+Location certificate (from village office).
+Kudikkadam certificate for 14 years (from sub-registrar office).
+Other required documents (if advised by the advocate).
+Latest Kudikkadam certificate (after signing the agreement, up to the agreement date).",,,,,
+BENCH_Q20_SCH_2712,BENCH_Q20,Subsidized food grain distribution and free ration card scheme for Antyodaya poorest families,Odisha,45,"Rs. 28,000",FAMILY,"AADHAAR,RATION_CARD",2712,Mukhyamantri Sampoorna Pushti Yojana: Nutrition for Severely Underweight and Moderately Acute Malnourished Children (3 years - 6 years),"Health & Wellness, Women and Child",Odisha,State,Individual,"The scheme aims to improve child nutrition outcomes, with a specific focus on providing nutritional support to Severely Underweight (SUW) and Moderately Acute Malnourished (MAM) children aged between 3 years and 6 years.","- **The monthly entitlements for SUW children in the 3 years to 6 years & MAM children in the 6 months to 5 years category for a period of 75 days will be as follows:**
+**Sl. No.****Type of Take Home Ration (THR)****Quantity**1Hot Cooked Meals under regular SNP25 days2Besan-Atta Premix750 gram3Banana16 pieces4Eggs5 pieces
+- **Date of delivery:** Hot cooked meals under regular SNP at Anganwadi Centres (AWCs), Besan Atta Premix to be delivered to the beneficiaries at the Anganwadi Centre (AWC) on the 1st of every month, Eggs and Banana to be given weekly by the Anganwadi Workers (AWW). - After 75 days, if the child graduates to normal category, the child would will be continue getting Hot Cooked Meals as children under normal category under SNP programme.
+- Regular growth monitoring and medical examination of all SUW & MAM children will be undertaken monthly during the VHSND by Auxiliary Nurse Midwife (ANM) and on the event of any medical complications child needs to be referred to the Community Health Centre (CHC).
+- If the child has not graduated to normal category or cured even after 75 days of enrolment, the child may be referred to the nearest Community Health Centre and based on the suggestion from the doctor, the child can be again enrolled under MSPY for one more cycle only.","1. The beneficiary must be a resident of Odisha.
+1. The beneficiary must be a child aged between 3 years and 6 years.
+1. The child must be identified as Severely Underweight (SUW) or Moderately Acute Malnourished (MAM) by the Anganwadi Worker or ICDS functionary.","Identity proof
+Birth Certificate or Age Proof of child
+Any Other Documents (as per the requirement)",,,,,
+BENCH_Q20_SCH_2713,BENCH_Q20,Subsidized food grain distribution and free ration card scheme for Antyodaya poorest families,Odisha,45,"Rs. 28,000",FAMILY,"AADHAAR,RATION_CARD",2713,Mukhyamantri Sampoorna Pushti Yojana: Nutrition for Severely Underweight and Moderately Acute Malnourished Children (6 months - 3 years),"Health & Wellness, Women and Child",Odisha,State,Individual,"The scheme aims to improve child nutrition outcomes, with a specific focus on providing nutritional support to Severely Underweight (SUW) and Moderately Acute Malnourished (MAM) children aged between 6 months and 3 years.","- **Monthly entitlements for SUW & MAM children in the 6 months to 3 years category for a period of 75 days will be as follows:**
+**Sl. No.****Type of Take Home Ration (THR)****Quantity**1Type of Chhatua to be decidedQuantity to be finalised2Besan-Atta Premix500 gram3Banana10 pieces4Eggs16 pieces
+- **Date of delivery:** Modified Chhatua & Besan Atta Premix will be provided to the beneficiaries at the Anganwadi Centre (AWC) on the 1st of every month. - **Other services:** Growth monitoring at AWCs, home visits of Anganwadi Workers (AWWs) counselling sessions will also be provided. - **Duration of coverage:** 75 days from the date of enrollment. After graduating to normal category, the child will continue to get Take Home Ration under the Supplementary Nutrition Programme (SNP) programme. - During this period (i.e.) from the day of enrolment, regular SNP entitlements will be discontinued.
+- Regular growth monitoring and medical examination of all SUW & MAM children will be undertaken monthly during the VHSND by Auxiliary Nurse Midwife (ANM) and on the event of any medical complications child needs to be referred to the Community Health Centre (CHС).
+- If the child has not graduated to normal category or cured even after 75 days of enrolment, the child may be referred to the nearest CHC and based on the suggestion from the doctor, the child can be again enrolled under MSPY for one more cycle only.","1. The beneficiary must be a resident of Odisha.
+1. The beneficiary must be a child aged between 6 months and 3 years.
+1. The child must be identified as Severely Underweight (SUW) or Moderately Acute Malnourished (MAM) by the Anganwadi Worker or ICDS functionary.","Identity proof
+Birth Certificate or Age Proof of child
+Any Other Documents (as per the requirement)",,,,,
+BENCH_Q07_SCH_1220,BENCH_Q07,Water conservation subsidy for installing micro drip irrigation system and sprinkler in farm,Rajasthan,42,"Rs. 95,000",Farmer (FARMER),"AADHAAR,FARMER_LAND_RECORD",1220,Farm Pond (Khet Talai) Nirman Karyakram,"Agriculture,Rural & Environment",Rajasthan,State,Individual,Under the Farm Pond (Khet Talaee) Nirmaan Kaaryakram scheme provied to help the farmers of Rajasthan to collect rain water and use it for irrigation purposes so that the farmers can get sufficient water for irrigation in their fields.,"- Subsidy breakdown:
+1. Raw farm pond: 50% of the construction cost (capped at ₹52,500)
+1. Plastic lined farm pond: 50% of the construction cost with lining (capped at ₹75,000)
+- Additional subsidy:
+1. Raw farm pond: Up to 60% of the total cost (capped at ₹63,000)
+1. Plastic lined farm pond: Up to 60% of the total cost (capped at ₹90,000)","1. The applicant should be a native of Rajasthan.
+1. All categories of farmers are eligible.
+1. The applicant farmer should have a minimum cultivable land of 0.5 hectares at one place on his name.","Aadhar Card.
+Bank Passbook.
+Land Proof.",,,,,
+BENCH_Q07_SCH_1090,BENCH_Q07,Water conservation subsidy for installing micro drip irrigation system and sprinkler in farm,Rajasthan,42,"Rs. 95,000",Farmer (FARMER),"AADHAAR,FARMER_LAND_RECORD",1090,Drip Irrigation Sprinkler,"Agriculture,Rural & Environment",Uttarakhand,State,Individual,The scheme aims to promote efficient and sustainable irrigation for horticultural crops by providing farmers with modern irrigation systems and financial subsidies to enhance productivity and water conservation.,"Irrigation systems are established to provide irrigation facilities through drip irrigation, portable sprinklers, micro sprinklers, mini sprinklers, or rain guns, as per the requirements of new plants.
+Under this scheme, a 45 to 55% subsidy is payable for areas ranging from 4 hectares up to a maximum of 5 hectares. An additional 25% subsidy is provided to state farmers as a top-up.","1. The applicant must be a resident of Uttarakhand.
+1. The applicant must be a farmer and hold a Udhyan Card.
+1. The farmer must either own agricultural land or have land on lease.","Land-related documents, such as Khasra and Khatauni,
+Lease certificate (for leased land)
+Aadhaar card
+PAN card
+Udhyan Card
+Bank account details
+Mobile number
+Other supporting documents as required",,,,,
+BENCH_Q18_SCH_3179,BENCH_Q18,Monthly old age pension financial assistance for senior citizens aged above 60 years,Gujarat,68,"Rs. 25,000",INDIVIDUAL,"AADHAAR,BANK_PASSBOOK",3179,Post Doctoral Fellowship To Women Candidates,Education & Learning,All India,Central,Individual,"The UGC has initiated a scheme of “Post Doctoral Fellowship for Women” to those candidates, who are unemployed holding Ph.D. degree in their respective subject areas with an aim to accelerate the talented instincts of the women candidates to carry out the advanced studies and research.","> **The financial assistance available under the scheme is as follows:**
+1. The fellowship under the scheme is @ ₹38,800/- per month for fresh candidates.
+1. The fellowship under the scheme is @ ₹46,500/- per month after two years.
+1. An annual contingency of ₹50,000/- will be given to the eligible student for five years.
+1. Escorts/Reader assistance will be paid @ ₹2000/- per month (fixed) in cases of PWD (Person with disability).
+> **House Rent Allowance:**
+1. Suitable single-seated hostel accommodation may be provided to the candidates in the institutions. In such cases, the fellow is eligible to draw only hostel fees excluding mess, electricity, water charges, etc. A certificate to this effect is to be furnished through the Registrar/Director/Principal. HRA is not permissible for those candidates who are staying in Hostel accommodation.
+1. In case of non-availability of hostel accommodation, the fellow may be provided with single accommodation by the host institution. In such cases, the rent paid by the fellow on an actual basis may be reimbursed subject to the ceiling of HRA as per Govt. of India norms.
+1. If the fellow makes her own arrangements of accommodation, she may be entitled to draw HRA as per the categorization of cities by the Govt. of India.
+> **Medical:**
+- No separate/fixed medical assistance is provided. However, the Post Doctoral Fellow may avail of the medical facilities available in the University/Institution/ College.
+> **Leave:**
+Leave for a maximum period of 30 days in a year in addition to public holidays may be taken by the Post Doctoral Fellow with the approval of the Head of Department. However, they are not entitled to any other vacations, such as summer, winter, and pooja vacations. Women candidates are eligible for maternity leave at full rates of the fellowship for 6th pay, 180 days as per the Government of India rules once during the tenure of their award. The fellow in special cases may be allowed by the Commission leave without fellowship and contingency for a period not exceeding three months during the tenure of the award on the recommendation of the Head of department of the institution concerned. The period of leave without fellowship will be counted towards the tenure.
+> **Duration of Fellowship:**
+• The tenure of the award is five years with no provision for further extension.","1. The candidate should be unemployed.
+1. The candidates must have been awarded the Ph.D. degree to be eligible to apply (Provisional Certificate may be accepted in case the degree is not awarded).
+1. The candidate should be 55 years of age as of the last date of submission of the online application. There shall be age relaxation for SC/ST/OBC/PWD (Persons with Disabilities for 5 years.
+1. In the case of the general category minimum of 55% of marks at the UG level and a minimum of 60% of marks at the PG level. For reserved categories (SC/ST/OBC/PWD), a minimum of 50% of marks at the UG level and a minimum of 55% of marks at the PG level.
+1. Candidates applying for PDF must upload the No Objection Certificate from the proposed research centre duly signed by the HOD and Registrar/Principal/Director of the University/College/Institute.
+1. Transgender candidates are eligible to apply under the scheme. The reservation shall be followed as per the Govt. of India norms.","1. Copy of Aadhaar Card
+2. Passport-size Photograph
+3. Proof of age
+4. Mark Sheets/Grade Cards & Degrees
+5. Caste certificate, if applicable
+6. Disability certificate, if applicable
+7. Income Certificate, if applicable
+8. Bank account details.
+9. NOC/Undertaking
+10. Any other document, if required.",,,,,
+BENCH_Q18_SCH_0436,BENCH_Q18,Monthly old age pension financial assistance for senior citizens aged above 60 years,Gujarat,68,"Rs. 25,000",INDIVIDUAL,"AADHAAR,BANK_PASSBOOK",436,Atal Pension Yojana,"Banking,Financial Services and Insurance",All India,Central,Individual,"Atal Pension Yojana (APY) is an old age income security scheme for a savings account holder in the age group of 18-40 years, who is not an income tax-payee. It helps to address longevity risks among workers in unorganized sector and encourages the workers to voluntarily save for retirement.","#### Upon exit on attaining 60 years
+The subscriber shall receive the following three benefits on attaining the age of 60:
+**(i) Guaranteed minimum pension amount:** Each subscriber under APY shall receive a guaranteed minimum pension of Rs. 1000/- per month or Rs. 2000/- per month or Rs. 3000/- per month or Rs. 4000/- per month or Rs. 5000/- per month, after the age of 60 years until death.
+**(ii) Guaranteed minimum pension amount to the spouse:** After the subscriber’s demise, the spouse of the subscriber shall be entitled to receive the same pension amount as that of the subscriber,until death.
+**(iii) Return of the pension wealth to the nominee of the subscriber:** After the demise of both the subscriber and the spouse, the nominee of the subscriber shall be entitled to receive the pension wealth, as accumulated till the subscriber's age of 60 years.
+Contributions to the Atal Pension Yojana (APY) are eligible for tax benefits similar to the National Pension System (NPS) under section 80CCD(1).
+#### Voluntary exit (Exit before 60 Years of age):
+The subscriber shall be refunded only the contributions made by him to APY alongwith the net actual accrued income earned on his contributions (after deducting the account maintenance charges).
+However, in case of subscribers who joined the scheme before 31st March 2016 and have received the Government Co-Contribution, shall not receive the same including the accrued income earned thereon.
+#### For death before 60 years
+**Option 1:** In case of death of the subscriber before 60 years, option will be available to the spouse of the subscriber to continue contribution in the APY account of the subscriber, which can be maintained in the spouse’s name, for the remaining vesting period, till the original subscriber would have attained the age of 60 years. The spouse of the subscriber shall be entitled to receive the same pension amount as the subscriber until death of the spouse. Such APY account and pension amount would be in addition even if the spouse has his/her APY account and pension amount in own name.
+**Option 2:** The entire accumulated pension corpus till date under APY will be returned to the spouse / nominee.","#### Age of joining and contribution period
+1. The minimum age of joining APY is 18 years and maximum is 40 years.
+1. The age of exit and start of pension is 60 years.
+1. Subscriber contribution to APY shall be made through the facility of ‘auto-debit’ of the prescribed contribution amount from the savings bank account of the subscriber on monthly, quarterly or half-yearly basis.
+1. The subscribers are required to contribute the prescribed contribution amount from the age of joining APY till the age of 60 years.",KYC details are fetched from active Bank/Post Office Savings account.,,,,,
+BENCH_Q09_SCH_0844,BENCH_Q09,Solar irrigation pump installation subsidy under PM Kusum scheme for agricultural borewell,Gujarat,39,"Rs. 80,000",Farmer (FARMER),"AADHAAR,FARMER_LAND_RECORD,ELECTRICITY_BILL",844,Creation of Modern Facilities in Market Committee: Scheme to provide assistance foe setting up modern facilities in Market Committee,"Agriculture,Rural & Environment, Business & Entrepreneurship",Gujarat,State,Registered Societies,"This scheme has been introduced by the Agriculture, Farmers Welfare and Cooperation Dept., Gujarat. It aims to provide financial assistance to Market Committees for setting up modern facilities, improving agricultural infrastructure, and enhancing the competitiveness of agricultural markets.","**Name of the Component****Standard of Assistance**1) Sales cum exhibition centre; 2) Shed/platform for farmers; 3) Demonstration farm for drip irrigation; 4) Information kiosk in vegetable market100% of project cost to all types of market committees up to a limit of ₹50,00,000/-5) Soil testing laboratory; 6) Water system like borewell, tube well, water cooler, water cooler with RO plant, overhead tank, underground tank etc.; 7) Solar light system25% of the project cost to ""A'' and ""B"" class market committees and 50% of the project cost to Class ""C"" and ""D"" Market Committees (Within a limit of ₹50,00,000/-)",- All Market Committees of Gujarat State shall be eligible for this scheme.,"Development work maps and cost estimates
+Engineer’s certification from the approved panel
+Proposal submission letter
+Any other documents required by the authorities",,,,,
+BENCH_Q09_SCH_0011,BENCH_Q09,Solar irrigation pump installation subsidy under PM Kusum scheme for agricultural borewell,Gujarat,39,"Rs. 80,000",Farmer (FARMER),"AADHAAR,FARMER_LAND_RECORD,ELECTRICITY_BILL",11,Khadi Gramodyog Vikas Yojana: Khadi Vikas Yojana,Business & Entrepreneurship,All India,Central,Business Entity,"The scheme aims to increase productivity and wages of Khadi artisans, improve production infrastructure, boost employment and sales, revive traditional rural skills, modernize sales outlets, and promote marketing and exports.","***Assistance provided under different components of Scheme:***
+***Modified Market Development Assistance (MMDA):***
+- Subsidy @ 35% on Prime Cost for Cotton/Muslin, Wool and Polyvastra and @ 20% on Prime Cost for Silk Khadi
+***Interest Subsidy Eligibility Certificate Scheme (ISEC):***
+- Khadi Institution is required to pay only 4% interest rate. The difference between the actual Interest charged by the Bank and 4% is borne by the KVIC as “Interest Subsidy”.
+***Work-shed Scheme for Khadi Artisans:***
+- Individual workshed (20 Sq. mtrs): ₹1,20,000/- or 75% of the cost of workshed including toilet (90% for NER), whichever is less.
+- Group workshed (10 Sq. mtrs per artisans): ₹80,000 or 75% of the cost of the workshed including toilet (90% for NER), whichever is less.
+***Strengthening Infrastructure of Existing Weak Khadi Institutions and Assistance for Marketing Infrastructure:***
+- Financial assistance for revival of khadi institution with ceiling limit of ₹15.00 lakh(Capital Expenditure +working fund).
+- Financial assistance under Marketing Infrastructure for renovation of departmental sales outlets of KVIC /KVIB and institutional sales with the ceiling limit of ₹25.00 lakh.
+**Other Components:**
+- Centre of Excellence for Khadi
+- Khadi Quality Assurance
+- Marketing(Exhibition)
+- Science & Technology (S&T)","1. The applicant must be a Khadi artisan or Khadi Institution registered with KVIC or KVIB.
+1. The applicant must be between 18 to 55 years of age.
+1. The applicant must have a valid Aadhaar card or government-issued ID.
+1. One person per family is eligible under the scheme.
+1. The applicant should not have availed benefits from any other government scheme for the same purpose.
+1. Preference is given to SC/ST, women, unemployed youth, and BPL category applicants.
+1. The beneficiaries may be identified by KVIC, KVIBs, NGOs, DICs, FPOs, or Khadi Institutions.","Aadhaar Card or other government-issued identity proof
+Age proof document
+Khadi artisan card or Khadi Institution registration certificate
+Bank account details
+Caste certificate (if applicable)
+BPL certificate (if applicable)
+Project proposal or work-shed details (if required)",,,,,
+BENCH_Q23_SCH_2256,BENCH_Q23,Working capital micro loan and digital cashback subsidy for urban street vendors under PM SVANidhi,Uttar Pradesh,29,"Rs. 60,000",ENTREPRENEUR,"AADHAAR,BANK_PASSBOOK",2256,Loan Based Schemes For Safai Karamchari - Sanitary Marts Scheme,"Business & Entrepreneurship, Banking,Financial Services and Insurance, Social welfare & Empowerment, Utility & Sanitation",All India,Central,"Individual, Self Help Groups (SHGS)",A sanitary mart is a one-stop-shop for all things for sanitation and hygiene. It is a shopping place where the sanitary needs of the common man could be met. It serves both as a shop and as a service centre.,"> **Financial Assistance**
+- **Quantum of loan:** 90% of the total cost with a maximum of ₹15,00,000/-.- **Promoters’ Contribution:** 10% of the total cost of a Sanitary Mart will be brought in by the beneficiaries- **Interest:** Interest payable by the beneficiaries shall not exceed 7% p.a. (1% p.a. rebate for women beneficiaries and 0.50% rebate for timely repayments.)- **Repayment:** Term loans drawn from NSKFDC will be required to be repaid upto 10 years in quarterly installments.- **Moratorium:** A moratorium period of 6 months in addition to the implementation period of 4 months will be allowed.","1. Safai Karamcharis (including Wastepickers), identified Manual Scavengers and their dependents.
+1. Registered co-operative societies of Safai Karamcharis.
+1. Legally constituted association/firm promoted by the target group, and
+1. All those who produce a certificate from local Revenue Officer/local Municipal Officer/Cantonment Executive Officer/Railway Officer, Head of the Govt. Departments (i.e. Schools, Colleges, Forest, Health, Education, Animal Husbandry) having rank not less than Gazetted Officer, Elected Members of Municipal Body & Pradhan of Gram Panchayats, Regional Managers of Regional Rural Banks(RRBs)/Nationalised Banks.
+1. However, under the MS Act, 2013, a person identified as a manual scavenger in a survey, need not to provide any certificate once his/her name appeared in the final list of Manual Scavengers prepared by State Governments/Union Territory Administration.
+1. No income limit is fixed for availing financial assistance. However, other things being equal, NSKFDC accords priority to economic development and rehabilitation of –
+- Scavengers and amongst scavengers those scavengers whose income is below double the poverty line;
+- Women from among the target group and
+- Disabled persons among the target group.","Aadhaar Card
+Occupation Certificate
+Certificate (issued by local Revenue Officers, Municipal Officers, Cantonment Executive Officers, Railway Officers, Gazetted Officers, elected municipal members, Gram Panchayat Pradhans, or Regional Managers of RRBs/Nationalised Banks)
+Any other documents as required",,,,,
+BENCH_Q23_SCH_2828,BENCH_Q23,Working capital micro loan and digital cashback subsidy for urban street vendors under PM SVANidhi,Uttar Pradesh,29,"Rs. 60,000",ENTREPRENEUR,"AADHAAR,BANK_PASSBOOK",2828,National Handloom Development Programme: Concessional Credit/Weaver MUDRA Scheme,"Banking,Financial Services and Insurance",All India,Central,Not specified in source record,The scheme aims to provide adequate and timely assistance from the banks to the handloom sector to meet their credit requirements for term loan & working capital in a flexible and cost effective manner across the country.,"> **Margin Money Assistance:**
+1. Individual Handloom Weaver/Weaver Entrepreneur- Margin Money assistance @20% of the loan amount, subject to a maximum of ₹25,000/-.
+1. Handloom organization - Margin money assistance @20% of the loan amount, subject to a maximum of ₹20.00 lakh (margin money @₹2.00 lakhs for every 100 weaver/worker). Additional margin money requirement, if any as per banking norms will be borne by the beneficiary Agency.
+1. Margin money assistance to Primary Handloom Weavers’ Co-operative Societies/Apex Handloom Weavers’ Co-operative Societies/State Handloom Corporations will be provided on the recommendation of the State Director of Handlooms.
+> **Interest Subvention:**
+1. Subsidized loans at a concessional interest rate of 6% for a period of three years will be available to eligible handloom organizations only. However, this is subject to interest subvention cap only upto 7% by the GoI.
+1. Interest subvention as applicable will be provided a maximum of 3 years from the date of the first disbursal.
+> **Credit Guarantee:**
+1. The loans extended to the eligible handloom organizations will be guaranteed by the National Credit Guarantee Trustee Company (NCGTC)/Credit Guarantee Fund Trust for Micro & Small Enterprises (CGTMSE), as per the decision of the Bank/Financial Institution concerned. Guarantee cover will be effective from the date of disbursement of the loan for 3 years.
+1. If the loan amount sanctioned is ₹1.00 crore, the handloom organization is eligible for getting maximum margin money assistance of ₹20.00 lakhs (margin money @₹2.00 lakhs for every handloom weaver/worker). Therefore, a credit guarantee would be covered on the loan amount disbursed upto ₹1.00 Crore.
+1. The credit guarantee fee on the loan amount disbursed would be borne by GoI for a period of 3 years.
+**Note 01:** Under the scheme, the loans will be provided to all eligible handloom beneficiaries for 3 years.
+**Note 02:** Individual handloom weavers who have availed loans upto the issuance date of guidelines will be eligible for getting benefits of interest subsidy and credit guarantee fee upto 3 years from the date of first disbursal of the loan amount. These benefits will be discontinued thereafter for sanctioning fresh loans to individual weavers.
+**Note 03:** Loans extended by banks up to ₹10.00 lakhs will be covered under MUDRA and loans above ₹10.00 lakhs will be covered under Concessional Credit.
+**Note 04:** Margin money assistance to Handloom Organization will be provided on a pro-rata basis. The lower side of margin money assistance i.e. @₹2.00 lakhs for every 100 weavers/workers or @20% of the loan amount sanctioned subject to a maximum of ₹20.00 lakhs, whichever is less will be considered.
+**Note 05:** Margin money assistance will be transferred directly to the loan account of Handloom Organization while interest subsidy and credit guarantee fee will be transferred to the concerned bank.","The following agencies are eligible to avail loans from Banks/Financial Institutions:
+1. Handloom Weavers involved in weaving activity,
+1. Weaver Entrepreneur,
+1. Self Help Groups,
+1. Joint Liability Groups,
+1. Handloom organizations, including Primary Handloom Weavers’ Co-operative Societies,
+1. Apex Handloom Weavers’ Co-operative Societies, State Handloom Corporations and
+1. Producers’ Companies/Consortia promoted by handloom weavers including those promoted under Cluster/Mega Cluster/Handloom Parks under SITP or other schemes of the Ministry of Textiles
+**Note 01:** Individual weavers who have already availed of margin money assistance will not be eligible for financial assistance in terms of margin money assistance, interest subvention, and credit guarantee fee under the strength of Handloom Organization, SHGs, etc.
+**Note 02:** Fresh loan may be sanctioned after one year of re-payment of previous mudra loan to the handloom beneficiaries who availed loan in the past and have re-paid. Margin money will be available to all the beneficiaries, while interest subsidy and credit guarantee fees will be available to only Handloom Organizations.","Identity card issued by the O/o DC(Handlooms)
+Yarn passbook
+Identity card issued by the State Government
+Handloom Organization– Registration Certificate, Balance Sheet, Profit & Loss Account, name of the weavers registered with the Organization, etc.",,,,,
+BENCH_Q21_SCH_1644,BENCH_Q21,Free vocational skill training course with monthly stipend and industrial job placement,Karnataka,21,"Rs. 50,000",Student (STUDENT),"AADHAAR,STUDENT_CERTIFICATE",1644,Grant of Stipend to the Differently Abled Trainees of the Vocational Training Institutes,"Education & Learning, Skills & Employment, Social welfare & Empowerment",Puducherry,State,Individual,"Through this scheme, the differently abled persons undergoing any technical or professional training through Institutes are paid a fixed monthly stipend which will enable them to secure the training successfully in order to make their own earnings and become useful members of the society.","₹1,000/- per month.","- The applicant should be a Native/Resident of the Union Territory of Puducherry for at least 5 years.
+- The applicant should be differently abled.
+- The applicant should have undertaken a full time vocational training course in any vocational training centre/ workshop/ ITI/ any other centre run by the Central / State Government/ Local body or any voluntary organization or institution recognized by Central / State Government.","Aadhaar Card.
+Residence-cum-nativity Certificate, Issued by the Competent Authority.
+Recent Passport-size Photograph.
+Disability Certificate/ Medical Certificate.
+Study Certificate.
+Financial Assistance Identity Card.
+Attendance of the Trainee along with Completed Certificate.",,,,,
+BENCH_Q21_SCH_4082,BENCH_Q21,Free vocational skill training course with monthly stipend and industrial job placement,Karnataka,21,"Rs. 50,000",Student (STUDENT),"AADHAAR,STUDENT_CERTIFICATE",4082,Skill Development Training Karnataka,Skills & Employment,Karnataka,State,Individual,The Skill Development Training program aims to equip artisans with the skills necessary for the manufacture of footwear and leather goods. The project promotes the leather industry while enhancing the livelihoods of artisans.,"> **Post-Training Support:**
+- Provide leather stitching machines and toolkits
+- Stipend of ₹6,000/-","1. The applicant should be leather artisans.
+1. The applicant should belongs to sub-castes Arundathiyar, Chammadiya, Chamar, Chambar, Chamagar, Madar, Madig, Madiga, Mini Madig, Jambavalu, Haralayya, Machigar, Mochigar, Mochi, muchi, Telugu Mochi, kamaati mocha, Rohidas, Dhor, kakkayya, Kankayya, Samagara, Samagar, Aadhi Anddra, Aadhi Dravida, Aadhi Karnataka among schedule castes.
+1. The age of the applicant should be 18 years.
+1. The applicant's annual family income should not exceed ₹30,000/- in rural areas and ₹25,000/- in urban areas.
+1. The applicant or their family members must not have received benefits from other schemes, except training programs.
+1. The applicant's family members should not be employed in government or semi-government organizations.","Aadhaar Card.
+Caste Certificate (with RD number).
+Valid Income Certificate.
+Ration Card.
+Passport-size photographs (of applicant and spouse).
+E-Shram Card (for Profession-cobbler/shoemaker).
+Bank Passbook.
+Profession Certificate/Skill Test Certificate.",,,,,
+BENCH_Q24_SCH_2823,BENCH_Q24,Tool kit subsidy grant and exhibition market exposure financial assistance for traditional handicraft artisan,Rajasthan,47,"Rs. 70,000",ARTISAN,"AADHAAR,BANK_PASSBOOK",2823,National Handicrafts Development Programme: Direct Benefit to Artisans - Supports to Artisans in Indigent Circumstances,"Sports & Culture, Social welfare & Empowerment",All India,Central,Individual,"The scheme ""Direct Benefit to Artisans - Supports to Artisans in Indigent Circumstances"" is designed to give a boost to the handicraft sector in India. Assistance of upto ₹8,000/- per month is granted to the Artisans in Indigent Circumstances in the form of monthly allowance/lump sum grant/ both.","Assistance of upto ₹8,000/- per month is granted in the form of a monthly allowance or lump sum grant or both, disbursed via the Public Financial Management System (PFMS)/ Direct Benefit Transfer (DBT).","- The applicant should be a master craftsperson who is the recipient of the Shilp Guru Award/ National Award/ Merit Certificate/ State Award/ any other bigger award.
+- The annual income of the artisan should not exceed ₹1,00,000/- in the preceding financial year.
+- The applicant should not be a recipient of similar financial assistance from any other source.
+- The artisan should not be less than 60 years of age on the date of application. Age may be relaxed in the case of artisans with disabilities, subject to submission of the Certificate issued by the appropriate authority.","1. Photograph.
+2. Self-Attested Copy of the Certificate of Handicrafts Award bestowed by the Central/State Government.
+3. Income Certificate.
+4. Document for Proof of Age.
+5. Disability Certificate, in case of Physically Handicapped Artisan.
+6. Affidavit Duly Attested by the First-Class Magistrate in the Prescribed Format.
+*Upon selection, every financial year, the master craftsperson has to submit an income certificate and an affidavit in the prescribed format duly countersigned by the 1st Class Magistrate for seeking financial support.",,,,,
+BENCH_Q24_SCH_1915,BENCH_Q24,Tool kit subsidy grant and exhibition market exposure financial assistance for traditional handicraft artisan,Rajasthan,47,"Rs. 70,000",ARTISAN,"AADHAAR,BANK_PASSBOOK",1915,Institutional Support for Development and Marketing of Tribal Products/Produce,"Social welfare & Empowerment, Skills & Employment",All India,Central,Registered Societies,"The scheme “Institutional Support for development and Marketing of Tribal Products/Produce” was introduced in 2014-15 by the Ministry of Tribal Affairs, Government of India.","**Activities to be undertaken under the Scheme:**
+> **Market Intervention:** The various aspects of marketing intervention which will be supported under this scheme are:-
+1. fixation of equitable prices for existing products both manmade and natural;
+1. Actual procurement by State agencies as a safety net program and not monopoly/nationalization.
+1. Support during seasons of harvest when prices tend to get depressed;
+1. Sharing of information on prices so that people can make informed and conscious decisions and thereby markets become efficient;
+1. Selling of products by the State Agencies in urban areas and areas away from where they are produced to increase the demand for the products.
+1. Grading of products,
+1. Standardization,
+1. Source certification/Patent etc.
+1. Other promotional activities,
+> **Training and Skill upgradation:**
+1. Training for improved production and higher-grade products
+1. Training related to manmade products to improve quality
+1. Diversion to high-value products
+1. Development of improved quality and design.
+1. Linkage with other departments such as agriculture, horticulture, khadi and village industries, handlooms, and handicrafts, etc. for augmentation of training, skill upgradation, and technological support.
+> **R&D/IPR Activity**
+1. New product development through new usage
+1. Development of new products per se
+1. Development of new cost-effective processes for product development
+1. Expansion of the market of the tribal products through R&D measures
+1. The IPR regime would be to document traditional knowledge and craft for seeking benefits of royalty and protection against piracy
+1. New technologies of harvesting, scientific harvesting practices, etc. are other measures of R&D
+1. Documentation and preservation of tangible and intangible heritage for promoting tourism etc.
+> **Supply Chain Infrastructure Development:**
+1. Setting up of efficient warehousing facilities, godowns, cold storages, etc. wherever necessary
+1. Establishing processing industries for value addition.
+1. Sharing of information on inputs with the producers/gatherers
+1. Develop product-specific efficient warehousing both at the IA level and also at the village level
+1. Training related to product-specific warehousing.
+> **Trade Information System:**
+1. Capturing information about different tribal products related to the sources, types, potential, production, collection, etc.
+1. Collection and dissemination of trade information about various aspects of tribal products/web-enabled service SMS etc.
+> **In addition to the above, the following activities:**
+1. Creating brands or brands for tribal produce/products,
+1. Developing product designs keeping in view the export market and support for exports.","**Support under the scheme will be made available to:**
+1. Tribal Cooperative Marketing Development Federation (TRIFED),
+1. State Tribal Development Cooperative Corporations,
+1. State Forest Development Corporations (SDCs),
+1. Minor Forest produce (Trading and Development) Federations (MFPTDFs),
+1. Other institutions identified for product design, development, export processing, training of tribal producers, patenting and trademark, research, GI certification, and activities ancillary to the above.","Registration certificate of corporation/institution/organization
+Details of the authorized share capital of the corporation
+Paid up share capital of the corporation
+Details of the turnover of the corporation during the last three years
+Details of the turnover expected for the current year
+Profit/loss during the last three years
+Year-wise details of grants received from the Central Government so far under this scheme and UC pending
+Copies of annual reports/Balance sheets for the last three years
+Any other document, as required",,,,,
+BENCH_Q22_SCH_1347,BENCH_Q22,Collateral free business loan under Mudra scheme for working capital of small retail shop,Maharashtra,33,"Rs. 150,000",ENTREPRENEUR,"AADHAAR,BANK_PASSBOOK",1347,Financial Assistance To Disabled For Self Employment,"Skills & Employment, Social welfare & Empowerment, Business & Entrepreneurship",Maharashtra,State,Individual,"The objective of this scheme is to facilitate the self-employment of unemployed disabled persons. Under this scheme, financial assistance is provided to persons with disabilities for self-employment, small-scale business, and agro-based project. This scheme is 100% funded by Govt. of Maharashtra.","Financial Assistance of up to ₹1,50,000/- is provided. 80% loan amount is provided by the Nationalized Bank.
+20% subsidy of up to ₹30,000/- is provided by the Department of Social Justice & Special Assistance.","1. The applicant should be a citizen of India.
+1. The applicant should be a permanent resident of Maharashtra State.
+1. The applicant should be a Person with Disability (Visually Handicapped, Low Vision, Hearing Impaired, Orthopedically Handicapped, etc).
+1. The percentage of the disability should be 40% or above.
+1. The applicant should be in the 18 to 50 years age group.
+1. The annual income of the applicant should be less than ₹1,00,000/-.","Aadhaar Card.
+Proof of Age (Birth Certificate, Marksheet of Class 10th/12th, etc).
+2-Passport Sized Photograph (Signed Across).
+Residential Certificate / Domicile Certificate of the State of Maharashtra.
+Disability Certificate.
+Income Certificate.
+Details of the Bank Account (Bank Name, Branch Name, Address, IFSC, etc).
+Any other document required by the District Social Welfare Office.",,,,,
+BENCH_Q22_SCH_4530,BENCH_Q22,Collateral free business loan under Mudra scheme for working capital of small retail shop,Maharashtra,33,"Rs. 150,000",ENTREPRENEUR,"AADHAAR,BANK_PASSBOOK",4530,Uttarakhand State Science & Technology Congress (USSTC),"Science, IT & Communications",Uttarakhand,State,"NGO, Individual, Business Entity, University / Institution",The Science & Technology Congress aims to foster scientific talent and encourage emerging scientists and researchers in the state. The congress is organized annually by UCOST and attracts significant participation from young researchers and scientists.,The Uttarakhand State Science and Technology Congress (USSTC) is organized annually by UCOST. The USSTC specifically aims to foster scientific talent and provide encouragement to emerging scientists and researchers in the state. The Science Congress attracts considerable attention from young researchers and scientists and has been a great success.,"1. Individual researchers from research institutes, startup innovators, farmers, and NGOs from Uttarakhand are eligible to participate in the Science & Technology Congress.",Documents are required as per the guidelines prescribed by the Uttarakhand State Council for Science and Technology for the award.,,,,,
+BENCH_Q05_SCH_3218,BENCH_Q05,Merit fellowship and research stipend for post graduate science students,Karnataka,24,"Rs. 160,000",Student (STUDENT),"AADHAAR,STUDENT_CERTIFICATE",3218,Prabhuddha Overseas Scholarship,Education & Learning,Karnataka,State,Not specified in source record,"The PRABHUDDHA OVERSEAS SCHOLARSHIP scheme selects around 250 undergraduate and 150 postgraduate and PhD students from the SC/ST communities, providing them with financial assistance. The initiative aims to support deserving students in pursuing their academic aspirations.","Financial assistance: The scheme provides financial assistance to students from SC/ST communities to pursue their undergraduate, postgraduate, and doctoral programs in various fields of study.
+Field of study: The scholarship covers a wide range of fields of study, including Engineering and Management, Pure Sciences and applied sciences, Agriculture sciences and medicine, International Commerce, Economics, Accounting Finance, Humanities, Social science, fine arts, and law.
+Merit-based: The scholarship is granted based on merit, and the selection process is highly competitive.
+Income-based: The scholarship is available to students from families with an annual income of up to Rs 15 lakh.
+Reservation: The scheme provides reservation for women and physically handicapped candidates, ensuring equal opportunities.
+Eligibility criteria: The scheme has specific eligibility criteria, such as age limit, residency, qualifying marks, and scores in standardized tests.
+Overseas education: The scholarship allows students to pursue full-time degree programs at overseas universities/colleges, providing exposure to diverse cultures and learning environments.
+Support for academic aspirations: The PRABHUDDHA OVERSEAS SCHOLARSHIP scheme aims to support deserving students from SC/ST communities in pursuing their academic aspirations and reaching their potential.","1. Residency: The applicant should be a permanent resident of Karnataka state in India.
+1. Age Limit: The age limit to apply for this scheme is 21 years for undergraduate courses, and 35 years for postgraduate and doctoral programs.
+1. Qualifying Marks: Candidates applying for the scholarship must have scored at least 55% marks or equivalent grade in their qualifying degree exams for postgraduate and doctoral courses, and 80% marks or equivalent grade in qualifying exams (PUC/12th class) for undergraduate courses.
+1. Standardized Test Scores: The candidates should have cleared standardized tests like GRE/GMAT/TOEFL/IELTS exams with minimum score marks before applying for the scholarship.
+1. Admission: Applicants should have secured admission into a full-time degree program at an overseas university/college.
+1. Documents: The candidates must have the necessary documents like Aadhaar Card, Caste Certificate, Latest Income Certificate, Last 2 years IT Returns, Degree/Master Degree Convocation Certificate, Degree/Master Degree All Semester Marks Card, Offer letter from the university obtained, Copy of the Passport, and Tuition fee and maintenance fee as sent by the university.
+1. Field of Study: The scholarship covers various fields of study, including Engineering and Management, Pure Sciences and applied sciences, Agriculture sciences and medicine, International Commerce, Economics, Accounting Finance, Humanities, Social science, fine arts, and law.","Aadhaar card
+Caste certificate
+Latest income certificate (including details of both mother and father's income)
+Last 2 years IT returns
+Degree/master degree convocation certificate
+Degree/master degree all semester marks card
+Offer letter from the university obtained
+Copy of the passport
+Tuition fee and maintenance fee details as sent by the university",,,,,
+BENCH_Q05_SCH_0594,BENCH_Q05,Merit fellowship and research stipend for post graduate science students,Karnataka,24,"Rs. 160,000",Student (STUDENT),"AADHAAR,STUDENT_CERTIFICATE",594,Biotechnology Post-Doctoral Fellowship,Education & Learning,Kerala,State,Individual,Young researchers with Ph.D. in relevant areas of Biotechnology are promoted for independent research mentored by eminent scientists/faculty in reputed institutions by providing fellowship.,"1. The Post-Doctoral Fellowship carries an amount of ₹32,000/- per month + HRA (10%) with an annual contingent grant of ₹50,000/-.
+1. Candidates who have submitted a thesis for a PhD and are awaiting the award of a PhD, will be paid only ₹22,000/- per month + 10% HRA.","1. The applicant should be a native of Kerala State.
+1. The applicant should possess a first-class Master’s Degree in Life Sciences including Veterinary Science, Agriculture, Forestry, Fisheries or a Master’s Degree in Medicine followed by PhD in biotechnologically relevant aspects with quality publications in indexed (SCI) journals.
+1. The candidates with the above qualifications who have submitted their PhD thesis and with quality publications in indexed (SCI) journals.
+1. The Fellowship is open to candidates below 35 years, but relaxable up to a maximum of 5 years for SC/ST/Women and Physically handicapped candidates.
+1. Applicant should not be receiving any fellowship or grant from any other source.
+1. Those who have already availed of one Post-Doctoral Fellowship from KSCSTE or elsewhere are not eligible to apply for a second Post-Doctoral Fellowship.
+**Note:** Post-Doctoral fellows availing any other source of financial assistance/stipend from other state/central funding agencies will not be simultaneously eligible for the Kerala Biotechnology Commission (KBC) Post-Doctoral fellowship.","1. Identity proof of applicant
+2. Proof of age
+3. PhD Certificate
+4. Educational certificates/P.G. Mark list and Certificate
+5. Residence proof /Proof of Kerala nativity
+6. Best 3 reprints
+7. Experience certificate
+8. Details of the R&D Project
+9. Declaration by the Applicant
+10. The applicant should furnish an undertaking to the effect that he/she is not availing financial assistance stipend from any other source.
+11. Consent from Scientist Mentor
+12. Endorsement from the Head of Host Institution
+13. Any other document, if required",,,,,
+BENCH_Q17_SCH_4542,BENCH_Q17,Interest subsidy on home loan for affordable urban housing for low income group LIG,Maharashtra,38,"Rs. 140,000",INDIVIDUAL,"AADHAAR,INCOME_CERTIFICATE",4542,Vanchit Ikai Samooh aur Vargon ki Aarthik Sahayata Yojana (VISVAS) for Self-Help Groups,Social welfare & Empowerment,All India,Central,"Self Help Groups (SHGS), Individual","The scheme aims to provide the benefit of a lower rate of interest to eligible Self-Help Groups (SHGs) and individual beneficiaries belonging to Scheduled Castes (SCs), Other Backward Classes (OBCs), and Safai Karamcharis (including identified Manual Scavengers, Waste Pickers, and their dependents).","> **Interest Subvention**
+- Interest subvention of up to 5% per annum on eligible loans.
+> **Loan Limits**
+- Self-Help Groups (SHGs): Loans/Cash Credit Limits up to ₹10,00,000.
+> **Mode of Payment**
+- The interest subvention amount is transferred directly into the beneficiary's bank account through Direct Benefit Transfer (DBT).","1. The SHG must have at least 70% members belonging to SCs, OBCs, or Safai Karamcharis (including identified Manual Scavengers, Waste Pickers, and their dependents).
+1. The SHG must have a standard loan account.
+1. The SHG must not have received interest subvention on the same loan under any other scheme.
+1. The annual family income of SC/OBC members should generally be up to ₹3,00,000/-.
+> **NOTE:** No income ceiling for Safai Karamcharis, including identified Manual Scavengers, Waste Pickers, and their dependents.","Aadhaar details of members (as applicable).
+SHG Registration Certificate.
+Declaration regarding 70% eligible membership.
+Declaration regarding annual family income of members.
+Loan/Cash Credit Account Details.
+Bank Account Details of SHG.
+Standard Loan Account Proof.",,,,,
+BENCH_Q17_SCH_0845,BENCH_Q17,Interest subsidy on home loan for affordable urban housing for low income group LIG,Maharashtra,38,"Rs. 140,000",INDIVIDUAL,"AADHAAR,INCOME_CERTIFICATE",845,Credit Based Schemes For SC - Term Loan (TL),"Business & Entrepreneurship, Banking,Financial Services and Insurance, Social welfare & Empowerment",All India,Central,"Individual, Registered Societies, Business Entity","The scheme aims to provide financial assistance for viable income-generating activities of Scheduled Caste beneficiaries. Through this scheme, term loans of up to 95% of the project cost are provided for projects costing up to ₹50,00,000/-.","1. Financial assistance of up to 95% of the project cost for income-generating activities, subject to a maximum project cost of ₹50,00,000/-.
+1. The beneficiary is required to contribute:
+- 2% of the project cost for projects up to ₹5,00,000/-;
+- 3% for projects above ₹5,00,000/- and up to ₹10,00,000/-;
+- 5% for projects above ₹10,00,000/-.
+1. Beneficiaries living below the poverty line may receive a subsidy of ₹10,000/- or 50% of the unit cost, whichever is less.
+1. Interest rates payable by beneficiaries are:
+- 6% per annum for loans up to ₹5,00,000/-;
+- 8% per annum for loans above ₹5,00,000/- and up to ₹10,00,000/-;
+- 9% per annum for loans above ₹10,00,000/- and up to ₹50,00,000/-.
+> **Mode of Disbursement:** Through State Channelizing Agencies, Regional Rural Banks, Public Sector Banks, and other channelizing agencies associated with NSFDC.","1. The applicant should be an entrepreneur of the Scheduled Caste Category.
+1. The applicant should submit a viable project proposal for an income-generating activity.
+1. The applicant should apply through a State Channelising Agency, Regional Rural Bank, Public Sector Bank, or other channelising agency associated with NSFDC.
+1. The project proposal should be appraised and found viable by the concerned channelising agency.","Aadhaar Card
+Income certificate
+Caste certificate
+Bank account statement",,,,,
+BENCH_Q03_SCH_4432,BENCH_Q03,Higher education grant and laptop assistance scheme for girl college students,West Bengal,20,"Rs. 110,000",Student (STUDENT),"AADHAAR,STUDENT_CERTIFICATE,BANK_PASSBOOK",4432,Top Class Education For Students With Disabilities,"Education & Learning, Social welfare & Empowerment",All India,Central,Individual,A scholarship scheme by DoEPwDs for Students with Disabilities (SwDs) pursuing studies beyond class 12th admitted in a full-time course in one of the 'notified institutions'.,"1. Payment of **Full tuition fee** and non-refundable charges (Ceiling of ₹ 2.00 LPA per student for private sector institutions)1. **Living expenses**: ₹ 3000/- per month per student.1. **Books and stationery**: ₹ 5000/- per annum per student.1. A **computer/laptop** with accessories (UPS and printer) is limited to ₹ 30,000/- per student (one-time assistance).1. Reimbursement of expenses for the purchase of **Aids and Assistive Devices** including necessary software related to the particular disability of the selected candidate: ₹ 30,000/- per student (one-time assistance).1. **Special Allowance** (related to types of disabilities like Reader Allowance, Escort Allowance, Helper Allowance etc.): ₹ 2000/- per month.
+> **The aids and assistive devices may include:**
+> **For the blind I low vision:**
+- Braille / Brailer Typewriter
+- Laptop with screen-reading software
+- Laptop with Screen Magnification software
+- Talk software for mobile phone accessibility
+- DAISY Recorder and player
+> **For the hearing impaired:**
+- Binaural digital programmable hearing aid with provision for button cells.
+- Cell phone with SMS SIM Card
+- Laptop with WiFi (Bluetooth) facility.","1. The applicant should be a Student admitted in a full-time course in one of the ""notified institutions"".
+1. The Percentage of Disability should be 40% or above.
+1. The applicant should be Pursuing a Graduate or Post Graduate Degree or Diploma.
+1. The Total Annual Income of the Parent / Guardian should be less than or equal to ₹ 6.00 Lakh per Annum.
+1. The applicant MUST NOT be the third sibling in his/her family who is availing of this scholarship.","Income Certificate.
+Domicile Certificate.
+Self-attested Degree/Mark Sheet of the last qualifying exam.
+Fee Receipt of ‘Current Course Year’.
+Bank Details of the applicant or of the Parent/Guardian.
+Aadhaar Number.
+Bonafide Student Certificate from the school/institute.
+Recent colour photograph of the candidate.
+Certificate of Disability (issued by a competent authority).
+Declaration Certificate (issued by HoD or competent authority of the university or institute).",,,,,
+BENCH_Q03_SCH_1435,BENCH_Q03,Higher education grant and laptop assistance scheme for girl college students,West Bengal,20,"Rs. 110,000",Student (STUDENT),"AADHAAR,STUDENT_CERTIFICATE,BANK_PASSBOOK",1435,Fishermen Accident Relief Scheme,"Agriculture,Rural & Environment, Banking,Financial Services and Insurance",Gujarat,State,Individual,"The ""Fishermen Accident Relief Scheme"" introduced by the Agriculture, Farmers Welfare and Cooperation Department, Gujarat, aims to support the families of Gujarat's active fishermen by offering monetary compensation in case of accidental fatalities.","**Name of Component****Standard of Assistance****Minimum Time Limit (in Years) for Reclaiming Benefits**Death in Pakistan Jail ₹4,00,000/-Only once, after dead or lost declared as per rules.Lost in Sea₹2,00,000/-Only once, after dead or lost declared as per rules.Accidental death while fishing at sea₹2,00,000/-Only once, after dead or lost declared as per rules.","- The applicant must be a legal heir of the deceased fisherman.
+- The deceased must have been an active fisherman from Gujarat.","Identity of resident of Gujarat State.
+Legal Heir Affidavit.
+Copy of Boat Call, License, and Movement Book.
+Inquest Panchnama & FIR.
+Copy of Post-Mortem Report.
+Copy of Death Certificate.
+Copy of Bank Passbook of Legal Heir.",,,,,
+BENCH_Q01_SCH_1729,BENCH_Q01,Need freeship and financial scholarship for undergraduate degree college tuition fees,Tamil Nadu,19,"Rs. 85,000",Student (STUDENT),"AADHAAR,STUDENT_CERTIFICATE,INCOME_CERTIFICATE",1729,Haryana Provision of Sports Equipment Scheme,"Sports & Culture, Business & Entrepreneurship",Haryana,State,"Registered Societies, Government Organisation","""Haryana Provision of Sports Equipment Scheme"" by the Sports Dept, Government of Haryana provides sports equipment to Gram Panchayats and Municipal bodies to encourage youngsters in the state towards sports such as Volleyball, Football, Basketball, Handball, Boxing, Wrestling, Judo, Cricket, etc.","**Name of the Sport** **Eligible Equipment**VolleyballUp to 06 Balls and Net (if poles are installed)FootballUp to 06 Balls and Net (if poles are installed)BasketballUp to 06 Balls (if poles are installed)Handball Up to 06 Balls and Net (if poles are installed)
+BoxingUp to 06 Punching Bags and 12 pairs of gloves.WrestlingMats size length 1 meter x width 2 meters & thickness 5 cm. (18-piece Mats) with cover.JudoMats size length 1 meter x width 2 meters & thickness 5 cm. (18-piece Mats) with cover.CricketOne kit includes 02 bats, 02 sets of wickets with stumps, 06 balls, two pairs of batting pads and gloves and one pair of wicket-keeping pads and gloves.","1. The applicant should be a Municipal Body/Gram Panchayat of Haryana.
+1. Field of Play (FOP) should be available in the town/village for the expected play.","Latest photographs of the Field of Play, mentioning the date & location on the photograph.",,,,,
+BENCH_Q01_SCH_2864,BENCH_Q01,Need freeship and financial scholarship for undergraduate degree college tuition fees,Tamil Nadu,19,"Rs. 85,000",Student (STUDENT),"AADHAAR,STUDENT_CERTIFICATE,INCOME_CERTIFICATE",2864,National Scholarship For Post Graduate Studies,Education & Learning,All India,Central,Individual,A scheme started by Ministry of Education for the student Higher education.,"- Scholarships of Rs.15,000/- per month for 10 months in a year.","1. Applicant must be pursuing first postgraduate degree.
+1. Applicant who have already completed a postgraduate degree are not eligible to apply.
+1. Applicant must be enrolled in first year of postgraduate program.
+1. Applicant must be under 30 years old.
+1. Applicant must be enrolled in full-time program.
+1. Applicant must be pursuing recognized postgraduate degree program.","Attested copies of mark sheets and certificates from class IX onwards.
+Attested copy of the provisional or final admission letter to the PG course.
+Proof of identity (Aadhaar card, Voter ID card, Passport, PAN Card, Driving License).
+Bank details.
+Two recent passport size photographs.",,,,,

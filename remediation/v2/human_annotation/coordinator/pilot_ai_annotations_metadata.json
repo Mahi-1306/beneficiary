@@ -1,0 +1,40 @@
+{
+  "annotation_provenance": "AI_GENERATED",
+  "is_independent_human_gold": false,
+  "warning": "AI-generated scheme-query judgments ONLY. NOT independent human annotations and NOT gold ground truth.",
+  "source_workbook": "C:\\Users\\kmahi\\OneDrive\\Desktop\\new project\\remediation\\v2\\human_annotation\\coordinator\\Pilot_AI_Annotated.xlsx",
+  "source_workbook_sha256": "114ed728f6ebc2066ed1918d07201ca2805deb745211f9ed0c867e7f57b0ba40",
+  "exported_csv": "C:\\Users\\kmahi\\OneDrive\\Desktop\\new project\\remediation\\v2\\human_annotation\\coordinator\\pilot_ai_annotations.csv",
+  "exported_csv_sha256": "4f7ceec5c5633d7ee88480cb912292acb71f472944a5d12ede48fe2bda8e635d",
+  "benchmark_version": "benchmark_v2.0.0",
+  "schema_version": "2.0.0",
+  "exported_at_utc": "2026-12-10T16:37:29.395759+00:00",
+  "validation": {
+    "reviewer": "AI_GENERATED_PILOT",
+    "file": "C:\\Users\\kmahi\\OneDrive\\Desktop\\new project\\remediation\\v2\\human_annotation\\coordinator\\Pilot_AI_Annotated.xlsx",
+    "passed": true,
+    "row_count": 50,
+    "completed_rows": 50,
+    "prefilled_rows": 50,
+    "errors": [],
+    "jurisdiction_vs_reference_mismatches": 0
+  },
+  "distributions": {
+    "relevance_grade": {
+      "0": 15,
+      "1": 14,
+      "2": 12,
+      "3": 9
+    },
+    "jurisdiction_status": {
+      "CENTRAL_ALL_INDIA": 23,
+      "OUT_OF_STATE": 14,
+      "IN_STATE_MATCH": 13
+    },
+    "insufficient_information_flag": {
+      "0": 50
+    },
+    "reasoning_note_non_empty": 50,
+    "uncertainty_note_non_empty": 0
+  }
+}

@@ -9,6 +9,8 @@ public interface WorkflowSchemeRepository extends JpaRepository<WorkflowScheme, 
 
     List<WorkflowScheme> findByWorkflowIdAndRecommendedTrue(Long workflowId);
 
+    List<WorkflowScheme> findByWorkflowIdAndRecommendedTrueOrderByIdAsc(Long workflowId);
+
     List<WorkflowScheme> findByWorkflowId(Long workflowId);
 
     Optional<WorkflowScheme> findByWorkflowIdAndSchemeIdAndRecommendedTrue(Long workflowId, Long schemeId);

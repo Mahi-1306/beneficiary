@@ -32,8 +32,19 @@ public class GovernmentSchemeService {
                 .documentsRequired(req.documentsRequired())
                 .officialLink(req.officialLink())
                 .applicationLink(req.applicationLink())
+                .applicationUrl(req.applicationUrl())
                 .state(req.state())
                 .department(req.department())
+                .ministry(req.ministry())
+                .beneficiaryType(req.beneficiaryType())
+                .ageMin(req.ageMin())
+                .ageMax(req.ageMax())
+                .incomeMax(req.incomeMax())
+                .genderCriteria(req.genderCriteria())
+                .casteCriteria(req.casteCriteria())
+                .bplRequired(req.bplRequired())
+                .disabilityRequired(req.disabilityRequired())
+                .residenceCriteria(req.residenceCriteria())
                 .keywords(req.keywords())
                 .status(req.status() != null ? req.status() : "OPEN")
                 .launchDate(req.launchDate())
@@ -62,8 +73,19 @@ public class GovernmentSchemeService {
         scheme.setDocumentsRequired(req.documentsRequired());
         scheme.setOfficialLink(req.officialLink());
         scheme.setApplicationLink(req.applicationLink());
+        scheme.setApplicationUrl(req.applicationUrl());
         scheme.setState(req.state());
         scheme.setDepartment(req.department());
+        scheme.setMinistry(req.ministry());
+        scheme.setBeneficiaryType(req.beneficiaryType());
+        scheme.setAgeMin(req.ageMin());
+        scheme.setAgeMax(req.ageMax());
+        scheme.setIncomeMax(req.incomeMax());
+        scheme.setGenderCriteria(req.genderCriteria());
+        scheme.setCasteCriteria(req.casteCriteria());
+        scheme.setBplRequired(req.bplRequired());
+        scheme.setDisabilityRequired(req.disabilityRequired());
+        scheme.setResidenceCriteria(req.residenceCriteria());
         scheme.setKeywords(req.keywords());
         scheme.setStatus(req.status());
         scheme.setLaunchDate(req.launchDate());
@@ -108,6 +130,6 @@ public class GovernmentSchemeService {
     private GovernmentScheme findOrThrow(Long id) {
         return repository.findById(id)
                 .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND,
-                        "Scheme " + id + " not found."));
+                        "Scheme not found with ID: " + id));
     }
 }

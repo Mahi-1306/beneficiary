@@ -1,0 +1,234 @@
+{
+  "model_name": "SmartBenefit_Model2_SchemeRecommender",
+  "provenance_statement": "SYNTHETIC TEACHER-DISTILLATION RESULTS. DO NOT CLAIM REAL-WORLD ACCURACY.",
+  "dataset_name": "beneficiary_scheme_training_set.csv",
+  "total_records": 1200,
+  "feature_count": 8,
+  "features_in_order": [
+    "semantic_similarity",
+    "state_match_level",
+    "sector_match_flag",
+    "adjacent_sector_flag",
+    "persona_match_flag",
+    "is_central_scheme",
+    "scheme_verified_prior",
+    "log_scheme_recommendations"
+  ],
+  "split_configuration": {
+    "group_column": "scenario_family_id",
+    "train_families": [
+      "FAM_DISABILITY_PENSION",
+      "FAM_ARTISAN_HANDICRAFT",
+      "FAM_HOUSING_PMAY",
+      "FAM_EDU_UG_SCHOLARSHIP",
+      "FAM_EDU_POST_MATRIC",
+      "FAM_WOMEN_WIDOW_SUPPORT",
+      "FAM_AGRI_TRACTOR_MACHINERY",
+      "FAM_EDU_MERIT_FELLOWSHIP",
+      "FAM_OLD_AGE_PENSION"
+    ],
+    "val_families": [
+      "FAM_WOMEN_SELF_HELP_LOAN",
+      "FAM_WOMEN_MATERNITY_BENEFIT",
+      "FAM_AGRI_DRIP_IRRIGATION"
+    ],
+    "test_families": [
+      "FAM_MUDRA_MICRO_LOAN",
+      "FAM_SKILL_APPRENTICESHIP",
+      "FAM_AGRI_CROP_INSURANCE"
+    ],
+    "train_row_count": 720,
+    "val_row_count": 240,
+    "test_row_count": 240
+  },
+  "models_trained": {
+    "random_forest_baseline": {
+      "artifact": "random_forest_recommender.joblib",
+      "hyperparameters": {
+        "n_estimators": 150,
+        "max_depth": 6,
+        "min_samples_split": 5,
+        "min_samples_leaf": 3,
+        "class_weight": "balanced",
+        "random_state": 42,
+        "n_jobs": -1
+      },
+      "validation_metrics": {
+        "macro_f1": 0.9966,
+        "ranking": {
+          "mean_ndcg_at_3": 1.0,
+          "mean_ndcg_at_5": 1.0,
+          "mean_precision_at_1": 1.0,
+          "mean_precision_at_3": 0.9722,
+          "mean_mrr": 1.0,
+          "evaluated_queries_count": 12
+        },
+        "confusion_matrix": [
+          [
+            169,
+            0,
+            0
+          ],
+          [
+            1,
+            69,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "test_metrics": {
+        "macro_f1": 1.0,
+        "ranking": {
+          "mean_ndcg_at_3": 1.0,
+          "mean_ndcg_at_5": 1.0,
+          "mean_precision_at_1": 1.0,
+          "mean_precision_at_3": 0.9167,
+          "mean_mrr": 1.0,
+          "evaluated_queries_count": 12
+        },
+        "confusion_matrix": [
+          [
+            186,
+            0,
+            0
+          ],
+          [
+            0,
+            53,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    "xgboost_comparison": {
+      "artifact": "xgboost_recommender.joblib",
+      "hyperparameters": {
+        "n_estimators": 150,
+        "max_depth": 4,
+        "learning_rate": 0.05,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "eval_metric": "mlogloss",
+        "random_state": 42,
+        "n_jobs": -1
+      },
+      "validation_metrics": {
+        "macro_f1": 1.0,
+        "ranking": {
+          "mean_ndcg_at_3": 1.0,
+          "mean_ndcg_at_5": 1.0,
+          "mean_precision_at_1": 1.0,
+          "mean_precision_at_3": 0.9722,
+          "mean_mrr": 1.0,
+          "evaluated_queries_count": 12
+        },
+        "confusion_matrix": [
+          [
+            169,
+            0,
+            0
+          ],
+          [
+            0,
+            70,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "test_metrics": {
+        "macro_f1": 0.992,
+        "ranking": {
+          "mean_ndcg_at_3": 0.9933,
+          "mean_ndcg_at_5": 0.9933,
+          "mean_precision_at_1": 1.0,
+          "mean_precision_at_3": 0.9167,
+          "mean_mrr": 1.0,
+          "evaluated_queries_count": 12
+        },
+        "confusion_matrix": [
+          [
+            184,
+            2,
+            0
+          ],
+          [
+            0,
+            53,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  "selected_champion_model": "XGBClassifier",
+  "selected_model_held_out_test_results": {
+    "macro_f1": 0.992,
+    "ranking": {
+      "mean_ndcg_at_3": 0.9933,
+      "mean_ndcg_at_5": 0.9933,
+      "mean_precision_at_1": 1.0,
+      "mean_precision_at_3": 0.9167,
+      "mean_mrr": 1.0,
+      "evaluated_queries_count": 12
+    },
+    "confusion_matrix": [
+      [
+        184,
+        2,
+        0
+      ],
+      [
+        0,
+        53,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "per_class_metrics": {
+      "Grade_0": {
+        "precision": 1.0,
+        "recall": 0.9892,
+        "f1": 0.9946,
+        "support": 186.0
+      },
+      "Grade_1": {
+        "precision": 0.9636,
+        "recall": 1.0,
+        "f1": 0.9815,
+        "support": 53.0
+      },
+      "Grade_2": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1.0
+      }
+    }
+  },
+  "fairness_guarantee": "ZERO demographic protected classes (caste, gender, religion, disability) or PII utilized in feature matrix.",
+  "statutory_boundary_guarantee": "Eligibility decisions belong 100% deterministically to AIBERA. Model 2 performs relevance ranking only."
+}

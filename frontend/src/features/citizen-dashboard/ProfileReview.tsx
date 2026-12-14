@@ -4,9 +4,9 @@ import { workflowsApi } from '@/api/workflows'
 import WorkflowShell from './WorkflowShell'
 import Button from '@/components/Button'
 import { Skeleton } from '@/components/Skeleton'
-import type { Workflow } from '@/lib/types'
+import type { ConflictField, Workflow } from '@/lib/types'
 
-function ConflictPanel({ conflicts }: { conflicts: Array<{ field: string; values: Array<{ source: string; value: string }> }> }) {
+function ConflictPanel({ conflicts }: { conflicts: ConflictField[] }) {
   return (
     <div className="bg-amber-50 border border-amber-200 rounded-[var(--radius)] p-4 mb-6">
       <div className="flex items-center gap-2 mb-3">
@@ -21,9 +21,9 @@ function ConflictPanel({ conflicts }: { conflicts: Array<{ field: string; values
           <div key={conflict.field} className="bg-white rounded-md p-3 border border-amber-200">
             <p className="text-xs font-semibold text-amber-900 mb-2">{conflict.field.replace(/_/g, ' ').toUpperCase()}</p>
             <div className="space-y-1">
-              {conflict.values.map((v) => (
-                <div key={v.source} className="flex justify-between text-xs">
-                  <span className="text-amber-700">{v.source}</span>
+              {conflict.values.map((v, i) => (
+                <div key={v.source ?? v.documentType ?? i} className="flex justify-between text-xs">
+                  <span className="text-amber-700">{v.source ?? v.documentType ?? 'Unknown'}</span>
                   <span className="font-medium text-amber-900">{v.value}</span>
                 </div>
               ))}

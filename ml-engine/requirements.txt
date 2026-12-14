@@ -1,0 +1,10 @@
+# Smart Benefit AI - Offline ML Recommendation Engine
+# Phase 2 Dependencies
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.2.0
+lightgbm>=4.0.0
+joblib>=1.3.0
+sentence-transformers>=2.2.0
+mysql-connector-python>=8.0.0
+tqdm>=4.65.0

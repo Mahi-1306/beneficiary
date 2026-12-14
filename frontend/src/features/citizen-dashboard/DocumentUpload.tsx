@@ -10,6 +10,7 @@ import WorkflowShell from './WorkflowShell'
 import Badge from '@/components/Badge'
 import Button from '@/components/Button'
 import ErrorMessage from '@/components/ErrorMessage'
+import { Skeleton } from '@/components/Skeleton'
 import type { Workflow, DocumentRequirement, DocumentStatus } from '@/lib/types'
 
 interface UploadedFile {
@@ -66,6 +67,12 @@ const normalizeDocumentName = (value: string): string => {
     'bank passbook': 'Bank Passbook',
     'pass book': 'Bank Passbook',
     'bank account certificate': 'Bank Account Certificate',
+    '12th mark sheet': 'Class 12 Marksheet',
+    '12th marksheet': 'Class 12 Marksheet',
+    'class 12': 'Class 12 Marksheet',
+    'marksheet 12th': 'Class 12 Marksheet',
+    'previous year mark': 'Previous Year Marksheet',
+    'previous year marksheet': 'Previous Year Marksheet',
     'bonafide certificate': 'Student / Bonafide Certificate',
     'student certificate': 'Student / Bonafide Certificate',
     'matriculation certificate': 'Matriculation Certificate',
@@ -158,8 +165,30 @@ export default function DocumentUpload({ workflow }: { workflow: Workflow }) {
     enabled: !!workflow.id && requirementsQuery.isError,
   })
 
+  const isLikelyConditionalDoc = (docType: string): boolean => {
+    const lower = String(docType).toLowerCase()
+    return (
+      lower.includes('disability') ||
+      lower.includes('caste') ||
+      lower.includes('category') ||
+      lower.includes('previous') ||
+      lower.includes('renewal') ||
+      lower.includes('domicile') ||
+      lower.includes('residence') ||
+      lower.includes('applicable')
+    )
+  }
+
   const requirements: DocumentRequirement[] = requirementsQuery.data
-    ?? (applicationQuery.data?.requiredDocuments ?? []).map((documentType) => ({ documentType: documentType as DocumentRequirement['documentType'], mandatory: true }))
+    ?? (applicationQuery.data?.requiredDocuments ?? []).map((documentType) => {
+      const isCond = isLikelyConditionalDoc(documentType)
+      return {
+        documentType: documentType as DocumentRequirement['documentType'],
+        mandatory: !isCond,
+        requirementType: isCond ? 'CONDITIONAL' : 'MANDATORY',
+        conditionDescription: isCond ? 'If applicable' : undefined,
+      }
+    })
 
   console.info('[FRONTEND REQUIRED DOCUMENTS]', { workflowId: workflow.id, requirements })
 
@@ -210,27 +239,38 @@ export default function DocumentUpload({ workflow }: { workflow: Workflow }) {
     (u) => u.status === 'CLASSIFIED_AND_EXTRACTED' || u.status === 'OCR_PROCESSED',
   )
 
-  const rawRequirementList = parseDocumentRequirements(
-    (requirements ?? []).map((req) => req.documentType ?? req.label ?? ''),
-  )
+  const normalizedRequirements = (requirements ?? []).map((req) => {
+    const canonicalLabel =
+      req.label ||
+      DOCUMENT_CLASSIFICATION_LABELS[req.documentType as keyof typeof DOCUMENT_CLASSIFICATION_LABELS] ||
+      normalizeDocumentName(req.documentType)
+    const isConditional = req.requirementType === 'CONDITIONAL' || (!req.mandatory && req.requirementType !== 'MANDATORY')
+    const isOptional = req.requirementType === 'OPTIONAL'
+    const requirementType: 'MANDATORY' | 'CONDITIONAL' | 'OPTIONAL' = isOptional
+      ? 'OPTIONAL'
+      : isConditional
+        ? 'CONDITIONAL'
+        : 'MANDATORY'
+    const isMandatory = requirementType === 'MANDATORY'
 
-  const normalizedRequirements = rawRequirementList.map((label) => {
     const uploaded = successUploads.some((upload) => {
       if (!upload.documentType) return false
+      if (upload.documentType === req.documentType) return true
       const uploadKey = matchingUploadKey(upload.documentType)
-      const labelKey = matchingUploadKey(label)
-      return uploadKey === labelKey || uploadKey.includes(labelKey) || labelKey.includes(uploadKey)
+      const typeKey = matchingUploadKey(req.documentType)
+      const labelKey = matchingUploadKey(canonicalLabel)
+      return uploadKey === typeKey || uploadKey === labelKey || uploadKey.includes(labelKey) || labelKey.includes(uploadKey)
     })
 
     return {
-      documentType: label,
-      label,
-      mandatory: true,
+      documentType: req.documentType,
+      label: canonicalLabel,
+      mandatory: isMandatory,
+      requirementType,
+      conditionDescription: req.conditionDescription,
       uploaded,
     }
   })
-
-  const hasAnySuccessfulUpload = successUploads.length > 0
 
   const statusVariant = (status: UploadedFile['status']): 'success' | 'warning' | 'danger' | 'muted' => {
     if (status === 'CLASSIFIED_AND_EXTRACTED') return 'success'
@@ -246,7 +286,16 @@ export default function DocumentUpload({ workflow }: { workflow: Workflow }) {
       subtitle="Upload your documents for automated data extraction"
     >
       {/* Required documents list */}
-      {normalizedRequirements.length > 0 && (
+      {requirementsQuery.isLoading ? (
+        <div className="mb-6 rounded-[var(--radius-lg)] border border-[var(--border)] bg-[var(--secondary)] p-4 space-y-3">
+          <div className="flex items-center justify-between">
+            <Skeleton className="h-4 w-32" />
+            <Skeleton className="h-4 w-12" />
+          </div>
+          <Skeleton className="h-12 w-full rounded-[var(--radius)]" />
+          <Skeleton className="h-12 w-full rounded-[var(--radius)]" />
+        </div>
+      ) : normalizedRequirements.length > 0 ? (
         <div className="mb-6 rounded-[var(--radius-lg)] border border-[var(--border)] bg-[var(--secondary)] p-4">
           <div className="mb-3 flex items-center justify-between gap-3">
             <h3 className="text-sm font-semibold text-[var(--primary)]">Required documents</h3>
@@ -254,8 +303,14 @@ export default function DocumentUpload({ workflow }: { workflow: Workflow }) {
           </div>
           <div className="space-y-2">
             {normalizedRequirements.map((req) => {
-              const uploaded = hasAnySuccessfulUpload ? (req.uploaded || req.mandatory === false) : false
-              const statusText = uploaded ? 'Uploaded' : 'Missing'
+              const uploaded = req.uploaded
+              const statusText = uploaded
+                ? 'Uploaded'
+                : req.requirementType === 'CONDITIONAL'
+                  ? 'If applicable (Optional)'
+                  : req.requirementType === 'OPTIONAL'
+                    ? 'Optional'
+                    : 'Missing'
               const icon = uploaded ? '✓' : '○'
               return (
                 <div
@@ -263,11 +318,36 @@ export default function DocumentUpload({ workflow }: { workflow: Workflow }) {
                   className="flex items-center justify-between gap-3 rounded-[var(--radius)] border border-[var(--border)] bg-white px-3 py-2.5"
                 >
                   <div className="min-w-0">
-                    <p className="text-sm font-medium text-[var(--foreground)]">{req.label}</p>
-                    {req.mandatory && <p className="text-[10px] uppercase tracking-wide text-[var(--muted-foreground)]">Mandatory</p>}
+                    <div className="flex items-center gap-2">
+                      <p className="text-sm font-medium text-[var(--foreground)]">{req.label}</p>
+                      {req.requirementType === 'MANDATORY' ? (
+                        <span className="text-[10px] font-semibold uppercase tracking-wider text-amber-700 bg-amber-50 border border-amber-200 px-1.5 py-0.5 rounded">
+                          Mandatory
+                        </span>
+                      ) : req.requirementType === 'CONDITIONAL' ? (
+                        <span className="text-[10px] font-semibold uppercase tracking-wider text-blue-700 bg-blue-50 border border-blue-200 px-1.5 py-0.5 rounded">
+                          Conditional
+                        </span>
+                      ) : (
+                        <span className="text-[10px] font-semibold uppercase tracking-wider text-gray-600 bg-gray-50 border border-gray-200 px-1.5 py-0.5 rounded">
+                          Optional
+                        </span>
+                      )}
+                    </div>
+                    {req.conditionDescription && (
+                      <p className="text-xs text-[var(--muted-foreground)] mt-0.5">
+                        {req.conditionDescription}
+                      </p>
+                    )}
                   </div>
-                  <div className="flex items-center gap-2">
-                    <span className={`text-sm font-medium ${uploaded ? 'text-green-600' : 'text-[var(--muted-foreground)]'}`}>
+                  <div className="flex items-center gap-2 flex-shrink-0">
+                    <span className={`text-sm font-medium ${
+                      uploaded
+                        ? 'text-green-600'
+                        : req.mandatory
+                          ? 'text-amber-600'
+                          : 'text-[var(--muted-foreground)]'
+                    }`}>
                       {icon} {statusText}
                     </span>
                   </div>
@@ -276,7 +356,7 @@ export default function DocumentUpload({ workflow }: { workflow: Workflow }) {
             })}
           </div>
         </div>
-      )}
+      ) : null}
 
       {/* Drop zone */}
       <div

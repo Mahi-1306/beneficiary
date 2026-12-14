@@ -1,0 +1,541 @@
+{
+  "model_name": "SmartBenefit_Model3_DocumentAnomalyDetector",
+  "status": "EXPLORATORY_MODEL_ONLY",
+  "algorithm": "IsolationForest",
+  "selected_hyperparameters": {
+    "n_estimators": 100,
+    "contamination": 0.08,
+    "max_samples": "auto",
+    "random_state": 42
+  },
+  "feature_count": 14,
+  "feature_schema": [
+    "ocr_char_count",
+    "ocr_word_count",
+    "alphanumeric_char_ratio",
+    "ocr_line_count",
+    "avg_word_length",
+    "file_size_bytes",
+    "file_size_to_char_ratio",
+    "missing_expected_field_count",
+    "aadhaar_pattern_valid",
+    "pan_pattern_valid",
+    "ifsc_pattern_valid",
+    "income_numerical_plausible",
+    "age_numerical_plausible",
+    "is_unclassified_doc"
+  ],
+  "training_population_count": 23,
+  "training_population_records": [
+    {
+      "document_id": 8,
+      "workflow_id": 7,
+      "file_name": "sample aadhar.pdf",
+      "classification": "AADHAAR",
+      "file_size_bytes": 105045,
+      "ocr_char_count": 189,
+      "ocr_word_count": 28,
+      "alphanumeric_ratio": 0.6455,
+      "verification_status": "VERIFIED_NORMAL"
+    },
+    {
+      "document_id": 9,
+      "workflow_id": 7,
+      "file_name": "03_income_certificate.pdf",
+      "classification": "INCOME_CERTIFICATE",
+      "file_size_bytes": 1858,
+      "ocr_char_count": 207,
+      "ocr_word_count": 28,
+      "alphanumeric_ratio": 0.7971,
+      "verification_status": "VERIFIED_NORMAL"
+    },
+    {
+      "document_id": 11,
+      "workflow_id": 7,
+      "file_name": "sample aadhar.pdf",
+      "classification": "AADHAAR",
+      "file_size_bytes": 105045,
+      "ocr_char_count": 189,
+      "ocr_word_count": 28,
+      "alphanumeric_ratio": 0.6455,
+      "verification_status": "VERIFIED_NORMAL"
+    },
+    {
+      "document_id": 12,
+      "workflow_id": 7,
+      "file_name": "03_income_certificate.pdf",
+      "classification": "INCOME_CERTIFICATE",
+      "file_size_bytes": 1858,
+      "ocr_char_count": 207,
+      "ocr_word_count": 28,
+      "alphanumeric_ratio": 0.7971,
+      "verification_status": "VERIFIED_NORMAL"
+    },
+    {
+      "document_id": 13,
+      "workflow_id": 7,
+      "file_name": "sample aadhar.pdf",
+      "classification": "AADHAAR",
+      "file_size_bytes": 105045,
+      "ocr_char_count": 189,
+      "ocr_word_count": 28,
+      "alphanumeric_ratio": 0.6455,
+      "verification_status": "VERIFIED_NORMAL"
+    },
+    {
+      "document_id": 14,
+      "workflow_id": 7,
+      "file_name": "03_income_certificate.pdf",
+      "classification": "INCOME_CERTIFICATE",
+      "file_size_bytes": 1858,
+      "ocr_char_count": 207,
+      "ocr_word_count": 28,
+      "alphanumeric_ratio": 0.7971,
+      "verification_status": "VERIFIED_NORMAL"
+    },
+    {
+      "document_id": 15,
+      "workflow_id": 7,
+      "file_name": "student_certificate.pdf",
+      "classification": "STUDENT_CERTIFICATE",
+      "file_size_bytes": 103612,
+      "ocr_char_count": 252,
+      "ocr_word_count": 31,
+      "alphanumeric_ratio": 0.7778,
+      "verification_status": "VERIFIED_NORMAL"
+    },
+    {
+      "document_id": 16,
+      "workflow_id": 7,
+      "file_name": "03_income_certificate.pdf",
+      "classification": "INCOME_CERTIFICATE",
+      "file_size_bytes": 1858,
+      "ocr_char_count": 207,
+      "ocr_word_count": 28,
+      "alphanumeric_ratio": 0.7971,
+      "verification_status": "VERIFIED_NORMAL"
+    },
+    {
+      "document_id": 17,
+      "workflow_id": 7,
+      "file_name": "student_certificate_Mahitha_K_corrected (1).pdf",
+      "classification": "STUDENT_CERTIFICATE",
+      "file_size_bytes": 129260,
+      "ocr_char_count": 244,
+      "ocr_word_count": 31,
+      "alphanumeric_ratio": 0.7705,
+      "verification_status": "VERIFIED_NORMAL"
+    },
+    {
+      "document_id": 18,
+      "workflow_id": 7,
+      "file_name": "sample aadhar.pdf",
+      "classification": "AADHAAR",
+      "file_size_bytes": 105045,
+      "ocr_char_count": 189,
+      "ocr_word_count": 28,
+      "alphanumeric_ratio": 0.6455,
+      "verification_status": "VERIFIED_NORMAL"
+    },
+    {
+      "document_id": 19,
+      "workflow_id": 7,
+      "file_name": "03_income_certificate_Mahitha_K.pdf",
+      "classification": "INCOME_CERTIFICATE",
+      "file_size_bytes": 26835,
+      "ocr_char_count": 199,
+      "ocr_word_count": 28,
+      "alphanumeric_ratio": 0.7889,
+      "verification_status": "VERIFIED_NORMAL"
+    },
+    {
+      "document_id": 20,
+      "workflow_id": 7,
+      "file_name": "student_certificate_Mahitha_K_corrected (1).pdf",
+      "classification": "STUDENT_CERTIFICATE",
+      "file_size_bytes": 129260,
+      "ocr_char_count": 244,
+      "ocr_word_count": 31,
+      "alphanumeric_ratio": 0.7705,
+      "verification_status": "VERIFIED_NORMAL"
+    },
+    {
+      "document_id": 21,
+      "workflow_id": 7,
+      "file_name": "sample aadhar.pdf",
+      "classification": "AADHAAR",
+      "file_size_bytes": 105045,
+      "ocr_char_count": 189,
+      "ocr_word_count": 28,
+      "alphanumeric_ratio": 0.6455,
+      "verification_status": "VERIFIED_NORMAL"
+    },
+    {
+      "document_id": 22,
+      "workflow_id": 7,
+      "file_name": "student_certificate_Mahitha_K_corrected (1).pdf",
+      "classification": "STUDENT_CERTIFICATE",
+      "file_size_bytes": 129260,
+      "ocr_char_count": 244,
+      "ocr_word_count": 31,
+      "alphanumeric_ratio": 0.7705,
+      "verification_status": "VERIFIED_NORMAL"
+    },
+    {
+      "document_id": 23,
+      "workflow_id": 7,
+      "file_name": "03_income_certificate_Mahitha_K.pdf",
+      "classification": "INCOME_CERTIFICATE",
+      "file_size_bytes": 26835,
+      "ocr_char_count": 199,
+      "ocr_word_count": 28,
+      "alphanumeric_ratio": 0.7889,
+      "verification_status": "VERIFIED_NORMAL"
+    },
+    {
+      "document_id": 24,
+      "workflow_id": 7,
+      "file_name": "sample aadhar.pdf",
+      "classification": "AADHAAR",
+      "file_size_bytes": 105045,
+      "ocr_char_count": 189,
+      "ocr_word_count": 28,
+      "alphanumeric_ratio": 0.6455,
+      "verification_status": "VERIFIED_NORMAL"
+    },
+    {
+      "document_id": 25,
+      "workflow_id": 7,
+      "file_name": "03_income_certificate_Mahitha_K.pdf",
+      "classification": "INCOME_CERTIFICATE",
+      "file_size_bytes": 26835,
+      "ocr_char_count": 199,
+      "ocr_word_count": 28,
+      "alphanumeric_ratio": 0.7889,
+      "verification_status": "VERIFIED_NORMAL"
+    },
+    {
+      "document_id": 26,
+      "workflow_id": 7,
+      "file_name": "student_certificate_Mahitha_K_corrected (1).pdf",
+      "classification": "STUDENT_CERTIFICATE",
+      "file_size_bytes": 129260,
+      "ocr_char_count": 244,
+      "ocr_word_count": 31,
+      "alphanumeric_ratio": 0.7705,
+      "verification_status": "VERIFIED_NORMAL"
+    },
+    {
+      "document_id": 27,
+      "workflow_id": 9,
+      "file_name": "sample aadhar.pdf",
+      "classification": "AADHAAR",
+      "file_size_bytes": 105045,
+      "ocr_char_count": 189,
+      "ocr_word_count": 28,
+      "alphanumeric_ratio": 0.6455,
+      "verification_status": "VERIFIED_NORMAL"
+    },
+    {
+      "document_id": 28,
+      "workflow_id": 9,
+      "file_name": "student_certificate_Mahitha_K_corrected (1).pdf",
+      "classification": "STUDENT_CERTIFICATE",
+      "file_size_bytes": 129260,
+      "ocr_char_count": 244,
+      "ocr_word_count": 31,
+      "alphanumeric_ratio": 0.7705,
+      "verification_status": "VERIFIED_NORMAL"
+    },
+    {
+      "document_id": 29,
+      "workflow_id": 9,
+      "file_name": "03_income_certificate_Mahitha_K.pdf",
+      "classification": "INCOME_CERTIFICATE",
+      "file_size_bytes": 26835,
+      "ocr_char_count": 199,
+      "ocr_word_count": 28,
+      "alphanumeric_ratio": 0.7889,
+      "verification_status": "VERIFIED_NORMAL"
+    },
+    {
+      "document_id": 30,
+      "workflow_id": 12,
+      "file_name": "farmer candi.pdf",
+      "classification": "AADHAAR",
+      "file_size_bytes": 110058,
+      "ocr_char_count": 256,
+      "ocr_word_count": 37,
+      "alphanumeric_ratio": 0.7031,
+      "verification_status": "VERIFIED_NORMAL"
+    },
+    {
+      "document_id": 31,
+      "workflow_id": 12,
+      "file_name": "dummy_bank_passbook_demo.pdf",
+      "classification": "BANK_PASSBOOK",
+      "file_size_bytes": 27235,
+      "ocr_char_count": 451,
+      "ocr_word_count": 59,
+      "alphanumeric_ratio": 0.8226,
+      "verification_status": "VERIFIED_NORMAL"
+    }
+  ],
+  "contamination_comparison": {
+    "contamination_0_05": {
+      "mean_score": 0.1687,
+      "std_score": 0.0713,
+      "min_score": -0.0721,
+      "max_score": 0.2057,
+      "flagged_as_outlier_count": 2
+    },
+    "contamination_0_08": {
+      "mean_score": 0.124,
+      "std_score": 0.0713,
+      "min_score": -0.1169,
+      "max_score": 0.161,
+      "flagged_as_outlier_count": 2
+    }
+  },
+  "threshold_configuration": {
+    "decision_function_boundary": 0.0,
+    "high_risk_threshold": -0.05,
+    "medium_risk_threshold": 0.05,
+    "operational_routing": "High risk documents are flagged for MANUAL_REVIEW by human moderators. Never automatically reject or declare fraud."
+  },
+  "held_out_curated_test_suite_evaluation": {
+    "total_test_records_evaluated": 27,
+    "flagged_anomaly_count": 3,
+    "supermarket_receipt_detected_as_anomaly": false,
+    "detailed_evaluations": [
+      {
+        "document_id": 32,
+        "file_name": "1_aadhaar.pdf",
+        "case_type": "CURATED_NORMAL_TEST (TC1/TC2)",
+        "anomaly_score": 0.0783,
+        "flagged_anomaly": false,
+        "risk_level": "LOW_RISK"
+      },
+      {
+        "document_id": 33,
+        "file_name": "2_income_certificate.pdf",
+        "case_type": "CURATED_NORMAL_TEST (TC1/TC2)",
+        "anomaly_score": 0.108,
+        "flagged_anomaly": false,
+        "risk_level": "LOW_RISK"
+      },
+      {
+        "document_id": 34,
+        "file_name": "3_student_certificate.pdf",
+        "case_type": "CURATED_NORMAL_TEST (TC1/TC2)",
+        "anomaly_score": 0.0485,
+        "flagged_anomaly": false,
+        "risk_level": "MEDIUM_RISK"
+      },
+      {
+        "document_id": 35,
+        "file_name": "1_farmer_aadhaar.pdf",
+        "case_type": "CURATED_NORMAL_TEST (TC1/TC2)",
+        "anomaly_score": 0.0613,
+        "flagged_anomaly": false,
+        "risk_level": "LOW_RISK"
+      },
+      {
+        "document_id": 36,
+        "file_name": "2_land_record_patta.pdf",
+        "case_type": "CURATED_NORMAL_TEST (TC1/TC2)",
+        "anomaly_score": 0.0603,
+        "flagged_anomaly": false,
+        "risk_level": "LOW_RISK"
+      },
+      {
+        "document_id": 37,
+        "file_name": "3_bank_passbook.pdf",
+        "case_type": "CURATED_NORMAL_TEST (TC1/TC2)",
+        "anomaly_score": 0.0938,
+        "flagged_anomaly": false,
+        "risk_level": "LOW_RISK"
+      },
+      {
+        "document_id": 38,
+        "file_name": "1_aadhaar_mahitha.pdf",
+        "case_type": "KNOWN_EDGE_CASE_IDENTITY_CONFLICT (TC3)",
+        "anomaly_score": 0.0927,
+        "flagged_anomaly": false,
+        "risk_level": "LOW_RISK"
+      },
+      {
+        "document_id": 39,
+        "file_name": "2_student_cert_ananya.pdf",
+        "case_type": "KNOWN_EDGE_CASE_IDENTITY_CONFLICT (TC3)",
+        "anomaly_score": 0.0485,
+        "flagged_anomaly": false,
+        "risk_level": "MEDIUM_RISK"
+      },
+      {
+        "document_id": 40,
+        "file_name": "1_aadhaar_only.pdf",
+        "case_type": "KNOWN_EDGE_CASE_MISSING_DOC (TC5)",
+        "anomaly_score": 0.0783,
+        "flagged_anomaly": false,
+        "risk_level": "LOW_RISK"
+      },
+      {
+        "document_id": 41,
+        "file_name": "supermarket_receipt_invalid.pdf",
+        "case_type": "KNOWN_OUTLIER_JUNK_RECEIPT (TC7)",
+        "anomaly_score": 0.0602,
+        "flagged_anomaly": false,
+        "risk_level": "LOW_RISK"
+      },
+      {
+        "document_id": 49,
+        "file_name": "1_farmer_aadhaar.pdf",
+        "case_type": "CURATED_NORMAL_TEST (TC1/TC2)",
+        "anomaly_score": 0.0613,
+        "flagged_anomaly": false,
+        "risk_level": "LOW_RISK"
+      },
+      {
+        "document_id": 50,
+        "file_name": "2_land_record_patta.pdf",
+        "case_type": "CURATED_NORMAL_TEST (TC1/TC2)",
+        "anomaly_score": 0.0603,
+        "flagged_anomaly": false,
+        "risk_level": "LOW_RISK"
+      },
+      {
+        "document_id": 51,
+        "file_name": "3_bank_passbook.pdf",
+        "case_type": "CURATED_NORMAL_TEST (TC1/TC2)",
+        "anomaly_score": 0.0938,
+        "flagged_anomaly": false,
+        "risk_level": "LOW_RISK"
+      },
+      {
+        "document_id": 52,
+        "file_name": "1_aadhaar_mahitha.pdf",
+        "case_type": "KNOWN_EDGE_CASE_IDENTITY_CONFLICT (TC3)",
+        "anomaly_score": 0.0927,
+        "flagged_anomaly": false,
+        "risk_level": "LOW_RISK"
+      },
+      {
+        "document_id": 53,
+        "file_name": "2_student_cert_ananya.pdf",
+        "case_type": "KNOWN_EDGE_CASE_IDENTITY_CONFLICT (TC3)",
+        "anomaly_score": 0.0485,
+        "flagged_anomaly": false,
+        "risk_level": "MEDIUM_RISK"
+      },
+      {
+        "document_id": 68,
+        "file_name": "1_aadhaar.pdf",
+        "case_type": "CURATED_NORMAL_TEST (TC1/TC2)",
+        "anomaly_score": 0.1084,
+        "flagged_anomaly": false,
+        "risk_level": "LOW_RISK"
+      },
+      {
+        "document_id": 69,
+        "file_name": "2_high_income_certificate.pdf",
+        "case_type": "KNOWN_EDGE_CASE_INCOME_CAP_EXCEEDED (TC4)",
+        "anomaly_score": 0.1066,
+        "flagged_anomaly": false,
+        "risk_level": "LOW_RISK"
+      },
+      {
+        "document_id": 70,
+        "file_name": "3_student_certificate.pdf",
+        "case_type": "CURATED_NORMAL_TEST (TC1/TC2)",
+        "anomaly_score": 0.0696,
+        "flagged_anomaly": false,
+        "risk_level": "LOW_RISK"
+      },
+      {
+        "document_id": 71,
+        "file_name": "4_bank_passbook.pdf",
+        "case_type": "CURATED_NORMAL_TEST (TC1/TC2)",
+        "anomaly_score": 0.0954,
+        "flagged_anomaly": false,
+        "risk_level": "LOW_RISK"
+      },
+      {
+        "document_id": 79,
+        "file_name": "1_aadhaar.pdf",
+        "case_type": "CURATED_NORMAL_TEST (TC1/TC2)",
+        "anomaly_score": 0.1084,
+        "flagged_anomaly": false,
+        "risk_level": "LOW_RISK"
+      },
+      {
+        "document_id": 80,
+        "file_name": "2_high_income_certificate.pdf",
+        "case_type": "KNOWN_EDGE_CASE_INCOME_CAP_EXCEEDED (TC4)",
+        "anomaly_score": 0.1066,
+        "flagged_anomaly": false,
+        "risk_level": "LOW_RISK"
+      },
+      {
+        "document_id": 81,
+        "file_name": "3_student_certificate.pdf",
+        "case_type": "CURATED_NORMAL_TEST (TC1/TC2)",
+        "anomaly_score": 0.0696,
+        "flagged_anomaly": false,
+        "risk_level": "LOW_RISK"
+      },
+      {
+        "document_id": 89,
+        "file_name": "2_income_certificate.pdf",
+        "case_type": "CURATED_NORMAL_TEST (TC1/TC2)",
+        "anomaly_score": 0.108,
+        "flagged_anomaly": false,
+        "risk_level": "LOW_RISK"
+      },
+      {
+        "document_id": 90,
+        "file_name": "Tamil Nadu Higher Secondary Mark Sheet.png",
+        "case_type": "CURATED_NORMAL_TEST (TC1/TC2)",
+        "anomaly_score": -0.0694,
+        "flagged_anomaly": true,
+        "risk_level": "HIGH_RISK"
+      },
+      {
+        "document_id": 91,
+        "file_name": "Tamil Nadu Higher Secondary Mark Sheet.png",
+        "case_type": "CURATED_NORMAL_TEST (TC1/TC2)",
+        "anomaly_score": -0.0694,
+        "flagged_anomaly": true,
+        "risk_level": "HIGH_RISK"
+      },
+      {
+        "document_id": 92,
+        "file_name": "2_income_certificate.pdf",
+        "case_type": "CURATED_NORMAL_TEST (TC1/TC2)",
+        "anomaly_score": 0.108,
+        "flagged_anomaly": false,
+        "risk_level": "LOW_RISK"
+      },
+      {
+        "document_id": 93,
+        "file_name": "Tamil Nadu Family Income Certificate.png",
+        "case_type": "CURATED_NORMAL_TEST (TC1/TC2)",
+        "anomaly_score": -0.0683,
+        "flagged_anomaly": true,
+        "risk_level": "HIGH_RISK"
+      }
+    ]
+  },
+  "operational_anomaly_candidates_evaluation": {
+    "total_operational_anomalies_evaluated": 43,
+    "flagged_anomaly_count": 0,
+    "five_byte_corrupted_files_evaluated": 42
+  },
+  "major_limitations_and_safeguards": [
+    "LIMITATION 1 (Small Sample Size): The training set is limited to N=23 verified operational documents. Statistical variance is high.",
+    "LIMITATION 2 (Absence of Word-Level Confidence): Tess4J rawText extraction does not persist per-word confidence in MySQL; density and ratio proxies are used.",
+    "LIMITATION 3 (Zero Fraud Labels): Ground-truth fraud labels do not exist. Evaluation is strictly exploratory and structural.",
+    "SAFEGUARD 1: This model is an unsupervised triage filter to route suspicious files to human reviewers. It must NEVER automatically declare fraud or reject an application.",
+    "SAFEGUARD 2: Zero PII is utilized or persisted in the feature vectors."
+  ]
+}

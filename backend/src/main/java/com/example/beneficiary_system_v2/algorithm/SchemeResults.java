@@ -6,6 +6,8 @@ public record SchemeResults(
         boolean ageMatched,
         boolean incomeMatched,
         boolean occupationMatched,
-        boolean documentMatched
+        boolean studentMatched,
+        boolean documentMatched,
+        boolean categoryMatched
 ) {
 }

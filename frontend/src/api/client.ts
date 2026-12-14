@@ -76,3 +76,21 @@ export async function postFormData<T>(path: string, formData: FormData): Promise
   })
   return handleResponse<T>(res)
 }
+
+export async function getBlob(path: string): Promise<Blob> {
+  const headers: Record<string, string> = {}
+  if (authToken) headers['Authorization'] = `Bearer ${authToken}`
+  const res = await fetch(`${BASE_URL}${path}`, {
+    headers,
+  })
+  if (!res.ok) {
+    let body: { status?: number; error?: string; message?: string; path?: string } = {}
+    try {
+      body = await res.json()
+    } catch {
+      /* ignore */
+    }
+    throw new ApiError(res.status, body.message ?? body.error ?? res.statusText, body.path ?? '')
+  }
+  return res.blob()
+}
