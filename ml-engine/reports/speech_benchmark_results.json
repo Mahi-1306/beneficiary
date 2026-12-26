@@ -1,0 +1,432 @@
+{
+  "requestedModel": "faster-whisper-small-int8",
+  "actualModelsUsed": [
+    "faster-whisper-small-int8"
+  ],
+  "fallbackCases": 0,
+  "warmupSeconds": 2.7,
+  "totalCases": 9,
+  "meanLatencyMs": 24407.2,
+  "meanWer": 0.4561,
+  "meanCer": 0.2161,
+  "meanAttributeRetention": 0.8796,
+  "intentAccuracy": 0.8889,
+  "meanTop5OverlapOutOf5": 3.0,
+  "meanTop5Jaccard": 0.4775,
+  "top1ConsistencyRate": 0.3333,
+  "cases": [
+    {
+      "id": "SPK_EN_STUDENT",
+      "condition": "English / Clean / Normal speed / State + Numeric income",
+      "language": "en",
+      "modelUsed": "faster-whisper-small-int8",
+      "fallbackUsed": false,
+      "durationSeconds": 8.78,
+      "latencyMs": 6380.7,
+      "wer": 0.1111,
+      "cer": 0.1121,
+      "expectedAttributes": [
+        "tamil nadu",
+        "student",
+        "scholarship",
+        "150000"
+      ],
+      "preservedAttributeHits": [
+        "tamil nadu",
+        "student",
+        "scholarship",
+        "150000"
+      ],
+      "attributeRetentionRate": 1.0,
+      "expectedIntentCategory": "Education",
+      "predictedIntentCategory": "Education",
+      "intentMatched": true,
+      "typedTop5Ids": [
+        2864,
+        3943,
+        3963,
+        4512,
+        3314
+      ],
+      "spokenTop5Ids": [
+        2864,
+        3943,
+        4512,
+        3314,
+        3963
+      ],
+      "top5OverlapCount": 5,
+      "top5Jaccard": 1.0,
+      "top1ExactMatch": true,
+      "normalizationMethod": "ENGLISH_ENTITY_GUARD",
+      "originalText": "I am an undergraduate college student in Tamil Nadu with annual family income Rs. 1,50,000 looking for scholarship.",
+      "normalizedEnglishText": "I am an undergraduate college student in Tamil Nadu with annual family income Rs. 1,50,000 looking for scholarship. (150000)"
+    },
+    {
+      "id": "SPK_EN_FARMER_FAST",
+      "condition": "English / Fast (+25%) / State + District",
+      "language": "en",
+      "modelUsed": "faster-whisper-small-int8",
+      "fallbackUsed": false,
+      "durationSeconds": 6.26,
+      "latencyMs": 5597.0,
+      "wer": 0.0588,
+      "cer": 0.0101,
+      "expectedAttributes": [
+        "tamil nadu",
+        "thanjavur",
+        "crop"
+      ],
+      "preservedAttributeHits": [
+        "tamil nadu",
+        "thanjavur",
+        "crop"
+      ],
+      "attributeRetentionRate": 1.0,
+      "expectedIntentCategory": "Agriculture",
+      "predictedIntentCategory": "Agriculture",
+      "intentMatched": true,
+      "typedTop5Ids": [
+        4699,
+        4611,
+        12,
+        2781,
+        803
+      ],
+      "spokenTop5Ids": [
+        4699,
+        4611,
+        12,
+        2781,
+        1224
+      ],
+      "top5OverlapCount": 4,
+      "top5Jaccard": 0.6667,
+      "top1ExactMatch": true,
+      "normalizationMethod": "ENGLISH_ENTITY_GUARD",
+      "originalText": "Heavy rain damaged my paddy crop in Tanjavur district Tamil Nadu and I need crop insurance relief.",
+      "normalizedEnglishText": "Heavy rain damaged my paddy crop in Tanjavur district Tamil Nadu and I need crop insurance relief. (Thanjavur)"
+    },
+    {
+      "id": "SPK_EN_FARMER_NOISY_15DB",
+      "condition": "English / 15 dB Ambient Noise / State + District",
+      "language": "en",
+      "modelUsed": "faster-whisper-small-int8",
+      "fallbackUsed": false,
+      "durationSeconds": 7.82,
+      "latencyMs": 5328.0,
+      "wer": 0.1176,
+      "cer": 0.0202,
+      "expectedAttributes": [
+        "tamil nadu",
+        "thanjavur",
+        "crop"
+      ],
+      "preservedAttributeHits": [
+        "tamil nadu",
+        "thanjavur",
+        "crop"
+      ],
+      "attributeRetentionRate": 1.0,
+      "expectedIntentCategory": "Agriculture",
+      "predictedIntentCategory": "Agriculture",
+      "intentMatched": true,
+      "typedTop5Ids": [
+        4699,
+        4611,
+        12,
+        2781,
+        803
+      ],
+      "spokenTop5Ids": [
+        4611,
+        4699,
+        12,
+        2781,
+        1224
+      ],
+      "top5OverlapCount": 4,
+      "top5Jaccard": 0.6667,
+      "top1ExactMatch": false,
+      "normalizationMethod": "ENGLISH_ENTITY_GUARD",
+      "originalText": "Heavy rain damaged my paddy crop in Tanjavur district, Tamil Nadu and I need crop insurance relief.",
+      "normalizedEnglishText": "Heavy rain damaged my paddy crop in Tanjavur district, Tamil Nadu and I need crop insurance relief. (Thanjavur)"
+    },
+    {
+      "id": "SPK_TA_FARMER",
+      "condition": "Tamil / Clean / Normal speed / State + District",
+      "language": "ta",
+      "modelUsed": "faster-whisper-small-int8",
+      "fallbackUsed": false,
+      "durationSeconds": 6.62,
+      "latencyMs": 16598.7,
+      "wer": 0.4,
+      "cer": 0.0864,
+      "expectedAttributes": [
+        "tamil nadu",
+        "thanjavur",
+        "farmer",
+        "crop insurance"
+      ],
+      "preservedAttributeHits": [
+        "tamil nadu",
+        "thanjavur",
+        "farmer",
+        "crop insurance"
+      ],
+      "attributeRetentionRate": 1.0,
+      "expectedIntentCategory": "Agriculture",
+      "predictedIntentCategory": "Agriculture",
+      "intentMatched": true,
+      "typedTop5Ids": [
+        4699,
+        2781,
+        4611,
+        1225,
+        1226
+      ],
+      "spokenTop5Ids": [
+        3569,
+        4611,
+        4699,
+        2781,
+        3335
+      ],
+      "top5OverlapCount": 3,
+      "top5Jaccard": 0.4286,
+      "top1ExactMatch": false,
+      "normalizationMethod": "WHISPER_TRANSLATE_PLUS_ENTITY_GUARD",
+      "originalText": "நான் தமிழ்நாடு தஞ்சாவோர் மாற்றுத்தில் உள்ளை விவசாயி, பயிர் காப்பீடு உதவி வேண்டும்.",
+      "normalizedEnglishText": "I need crop insurance farmer agriculture in Tamil Nadu Thanjavur scheme (I am Vivaasai from Tamil Nadu, Thanjavur district, Mahavattam. I need your help to save my son's life)."
+    },
+    {
+      "id": "SPK_TA_STUDENT_SLOW",
+      "condition": "Tamil / Slow (-20%) / Income threshold",
+      "language": "ta",
+      "modelUsed": "faster-whisper-small-int8",
+      "fallbackUsed": false,
+      "durationSeconds": 10.75,
+      "latencyMs": 31701.6,
+      "wer": 1.2,
+      "cer": 0.6883,
+      "expectedAttributes": [
+        "student",
+        "college",
+        "scholarship",
+        "120000"
+      ],
+      "preservedAttributeHits": [
+        "student",
+        "college",
+        "scholarship"
+      ],
+      "attributeRetentionRate": 0.75,
+      "expectedIntentCategory": "Education",
+      "predictedIntentCategory": "Education",
+      "intentMatched": true,
+      "typedTop5Ids": [
+        2864,
+        3314,
+        3943,
+        3317,
+        3315
+      ],
+      "spokenTop5Ids": [
+        3314,
+        3943,
+        3317,
+        3588,
+        3948
+      ],
+      "top5OverlapCount": 3,
+      "top5Jaccard": 0.4286,
+      "top1ExactMatch": false,
+      "normalizationMethod": "WHISPER_TRANSLATE_PLUS_ENTITY_GUARD",
+      "originalText": "என் குடும்பா ஆண்டு வருமானம் ஒன்று, இரண்து பூஜியம், பூசிய ம் பூ ஜிம் போஜீயம் ரூபாய். கல்லொரி மானவக் உதவித்தொகை வேண்ணம்.",
+      "normalizedEnglishText": "I need scholarship student annual family income 2 scheme (My family's income is 2 Phujiyam, Phujiyam, Poojiyan, and Poojiyum. We want to help the college students)."
+    },
+    {
+      "id": "SPK_TA_FARMER_NOISY_15DB",
+      "condition": "Tamil / 15 dB Ambient Noise / State + District",
+      "language": "ta",
+      "modelUsed": "faster-whisper-small-int8",
+      "fallbackUsed": false,
+      "durationSeconds": 6.62,
+      "latencyMs": 28314.4,
+      "wer": 0.5,
+      "cer": 0.0864,
+      "expectedAttributes": [
+        "tamil nadu",
+        "thanjavur",
+        "farmer",
+        "crop insurance"
+      ],
+      "preservedAttributeHits": [
+        "tamil nadu",
+        "thanjavur",
+        "farmer",
+        "crop insurance"
+      ],
+      "attributeRetentionRate": 1.0,
+      "expectedIntentCategory": "Agriculture",
+      "predictedIntentCategory": "Agriculture",
+      "intentMatched": true,
+      "typedTop5Ids": [
+        4699,
+        2781,
+        4611,
+        1225,
+        1226
+      ],
+      "spokenTop5Ids": [
+        4699,
+        3569,
+        4611,
+        2781,
+        3335
+      ],
+      "top5OverlapCount": 3,
+      "top5Jaccard": 0.4286,
+      "top1ExactMatch": true,
+      "normalizationMethod": "WHISPER_TRANSLATE_PLUS_ENTITY_GUARD",
+      "originalText": "நான் தமிழ்நாடு தஞ்சாவோர் மாற்றத்தில் உள்ளே விவசாயி, பயிர் காப்பீடு, உதவி வேண்டும்.",
+      "normalizedEnglishText": "I need crop insurance farmer agriculture in Tamil Nadu Thanjavur scheme (I am from Tamil Nadu, in Thanjavur district, Vivaasai. We need your help to save our lives)."
+    },
+    {
+      "id": "SPK_HI_PENSION",
+      "condition": "Hindi / Clean / Normal speed / State + Age 65",
+      "language": "hi",
+      "modelUsed": "faster-whisper-small-int8",
+      "fallbackUsed": false,
+      "durationSeconds": 7.8,
+      "latencyMs": 37941.5,
+      "wer": 0.4667,
+      "cer": 0.1954,
+      "expectedAttributes": [
+        "uttar pradesh",
+        "pension",
+        "65"
+      ],
+      "preservedAttributeHits": [
+        "uttar pradesh",
+        "pension"
+      ],
+      "attributeRetentionRate": 0.6667,
+      "expectedIntentCategory": "Social Welfare",
+      "predictedIntentCategory": "Social Welfare",
+      "intentMatched": true,
+      "typedTop5Ids": [
+        2952,
+        2962,
+        4522,
+        2948,
+        2947
+      ],
+      "spokenTop5Ids": [
+        4522,
+        4652,
+        3078,
+        2955,
+        2952
+      ],
+      "top5OverlapCount": 2,
+      "top5Jaccard": 0.25,
+      "top1ExactMatch": false,
+      "normalizationMethod": "WHISPER_TRANSLATE_PLUS_ENTITY_GUARD",
+      "originalText": "मैं उत्टर प्रदेश का पहसत वर्षिय व्रिष्थ नागरिक हूँ, और मुझे विधड्धावस्ठाः पेंशन सहायता चाहीए.",
+      "normalizedEnglishText": "I need pension in Uttar Pradesh scheme (I am a senior citizen of Uttar Pradesh and I need help with pension)."
+    },
+    {
+      "id": "SPK_HI_LOAN_NUM",
+      "condition": "Hindi / Clean / Normal speed / State + 180000 & 50000",
+      "language": "hi",
+      "modelUsed": "faster-whisper-small-int8",
+      "fallbackUsed": false,
+      "durationSeconds": 9.7,
+      "latencyMs": 46519.1,
+      "wer": 0.7895,
+      "cer": 0.4227,
+      "expectedAttributes": [
+        "rajasthan",
+        "180000",
+        "50000",
+        "loan"
+      ],
+      "preservedAttributeHits": [
+        "rajasthan",
+        "50000"
+      ],
+      "attributeRetentionRate": 0.5,
+      "expectedIntentCategory": "Business & Entrepreneurship",
+      "predictedIntentCategory": "Agriculture",
+      "intentMatched": false,
+      "typedTop5Ids": [
+        952,
+        4106,
+        4091,
+        2488,
+        4090
+      ],
+      "spokenTop5Ids": [
+        217,
+        215,
+        3335,
+        2059,
+        3009
+      ],
+      "top5OverlapCount": 0,
+      "top5Jaccard": 0.0,
+      "top1ExactMatch": false,
+      "normalizationMethod": "WHISPER_TRANSLATE_PLUS_ENTITY_GUARD",
+      "originalText": "मेरी वार्षित आई एक लाक हस्सी रुपय है, और मूझे राजस्धान में चोटे व्यवसाय के लिए प्चाश हम्थार रупाय खारिन चाहीए.",
+      "normalizedEnglishText": "I need paddy crop damage small business annual family income in Rajasthan 100000 50000 scheme (My salary is Rs 1,00,000 and I need Rs 50,000 for small businesses in Rajasthan)."
+    },
+    {
+      "id": "SPK_TA_EN_MIX",
+      "condition": "Tamil-English Code-Mixed / City + Numeric income 200000",
+      "language": "ta-en",
+      "modelUsed": "faster-whisper-small-int8",
+      "fallbackUsed": false,
+      "durationSeconds": 7.46,
+      "latencyMs": 41283.9,
+      "wer": 0.4615,
+      "cer": 0.3232,
+      "expectedAttributes": [
+        "chennai",
+        "student",
+        "scholarship",
+        "200000"
+      ],
+      "preservedAttributeHits": [
+        "chennai",
+        "student",
+        "scholarship",
+        "200000"
+      ],
+      "attributeRetentionRate": 1.0,
+      "expectedIntentCategory": "Education",
+      "predictedIntentCategory": "Education",
+      "intentMatched": true,
+      "typedTop5Ids": [
+        2864,
+        3943,
+        3314,
+        3964,
+        3935
+      ],
+      "spokenTop5Ids": [
+        3943,
+        2864,
+        3588,
+        3952,
+        3314
+      ],
+      "top5OverlapCount": 3,
+      "top5Jaccard": 0.4286,
+      "top1ExactMatch": false,
+      "normalizationMethod": "WHISPER_TRANSLATE_PLUS_ENTITY_GUARD",
+      "originalText": "Nan Chennai College B.Hutek student, annual family income Irindalacham Rupi's scholarship scheme Venom.",
+      "normalizedEnglishText": "I need scholarship college student undergraduate student annual family income in Chennai 200000 rupees scheme (Chennai College BHU Tech student, annual family income 200000 Rupi's Scholarship Scheme)."
+    }
+  ]
+}

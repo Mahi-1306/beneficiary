@@ -58,8 +58,11 @@ export interface GovernmentScheme {
   disabilityRequired?: boolean | null
   residenceCriteria?: string | null
   keywords?: string | null
-  status: 'OPEN' | 'CLOSED' | 'ACTIVE' | string
+  status: 'OPEN' | 'CLOSED' | 'ACTIVE' | 'DISCONTINUED' | string
+  availabilityStatus?: string | null
   launchDate?: string | null
+  verificationDate?: string | null
+  verificationSource?: string | null
   eligibilityScore?: number | null
   active: boolean
   recommendationCount?: number | null
@@ -68,13 +71,41 @@ export interface GovernmentScheme {
   verified: boolean
 }
 
+export type RetrievalStatus =
+  | 'STRONG_RELEVANT'
+  | 'ALTERNATIVE_ONLY'
+  | 'INSUFFICIENT_QUERY_INFO'
+  | 'NO_RELEVANT_MATCH'
+
+export interface RecommendationExplanation {
+  schemeId: number
+  matchReason: string
+  matchedAttributes: string[]
+  keyConditions: string[]
+  unknownAttributesRequiringVerification: string[]
+  officialSourceUrl?: string | null
+  jurisdictionStatus: string
+  verificationStatus?: string | null
+  availabilityStatus?: string | null
+  recommendationTier?: 'PRIMARY' | 'ALTERNATIVE' | string | null
+  tierLabel?: string | null
+}
+
 export interface Workflow {
   id: number
   need: string
   rawNeed?: string
+  originalNeed?: string | null
+  inputMode?: string | null
+  spokenLanguage?: string | null
   status: WorkflowStatus
   intentJson?: string | null
   recommendedSchemes?: GovernmentScheme[]
+  recommendationExplanations?: RecommendationExplanation[]
+  retrievalStatus?: RetrievalStatus | string | null
+  primarySchemes?: GovernmentScheme[]
+  alternativeSchemes?: GovernmentScheme[]
+  clarificationQuestions?: string[]
   selectedScheme?: GovernmentScheme | null
   createdAt?: string
   updatedAt?: string
@@ -84,6 +115,11 @@ export interface WorkflowDetailsResponse {
   workflow: Workflow
   recommendedSchemes: GovernmentScheme[]
   selectedScheme?: GovernmentScheme | null
+  recommendationExplanations?: RecommendationExplanation[]
+  retrievalStatus?: RetrievalStatus | string | null
+  primarySchemes?: GovernmentScheme[]
+  alternativeSchemes?: GovernmentScheme[]
+  clarificationQuestions?: string[]
 }
 
 export interface Document {
@@ -187,4 +223,20 @@ export interface ImportResult {
   updated: number
   skipped: number
   errors: Array<{ row: number; reason: string }>
+}
+
+export interface VoiceTranscriptionResponse {
+  originalText: string
+  normalizedEnglishText: string
+  detectedLanguage: string
+  requestedLanguage: string
+  durationSeconds: number
+  inferenceLatencyMs: number
+  normalizationApplied: boolean
+  normalizationMethod: string
+  preservedEntities: string[]
+  needsManualVerification: boolean
+  modelName: string
+  fallbackUsed: boolean
+  ambiguityWarnings?: string[]
 }

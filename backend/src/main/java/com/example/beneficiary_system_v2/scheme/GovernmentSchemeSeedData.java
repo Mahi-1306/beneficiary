@@ -43,6 +43,7 @@ public class GovernmentSchemeSeedData {
             seedCoreSchemes(repository);
             seedManualTamilNaduAgricultureSchemes(repository);
             seedManualTamilNaduWelfareSchemes(repository);
+            seedVerifiedV3Schemes(repository);
         };
     }
 
@@ -334,6 +335,39 @@ public class GovernmentSchemeSeedData {
             }
             repository.save(scheme);
             log.info("Inserted manual welfare scheme: {}", scheme.getSchemeName());
+        }
+    }
+
+    void seedVerifiedV3Schemes(GovernmentSchemeRepository repository) {
+        GovernmentScheme annalAmbedkar = GovernmentScheme.builder()
+                .schemeName("Annal Ambedkar Overseas Higher Education Scholarship")
+                .category("Education & Learning")
+                .level("State")
+                .department("Adi Dravidar and Tribal Welfare Department, Government of Tamil Nadu")
+                .description("Tamil Nadu state overseas scholarship supporting Adi Dravidar (SC), Scheduled Tribe (ST), and Adi Dravidar Christian Convert (SCC) students domiciled in Tamil Nadu to pursue Master's, Ph.D., or Post-Doctoral research programmes at foreign universities ranked within the top 1,000 in the QS World University Rankings.")
+                .benefits("Slab 1 (annual family income up to Rs. 8,00,000): up to Rs. 36.00 lakh per annum; Slab 2 (annual family income Rs. 8,00,001 to Rs. 12,00,000): up to Rs. 24.00 lakh per annum covering tuition fees, living expenses, visa charges, medical insurance, one-time economy airfare, and equipment allowance.")
+                .eligibility("1. Permanent resident/domicile of Tamil Nadu belonging to Adi Dravidar (SC), Scheduled Tribe (ST), or Adi Dravidar Christian Convert (SCC) community.\n2. Secured admission in Master's, Ph.D., or Post-Doctoral course at a foreign university ranked in the latest QS World University Rankings Top 1,000.\n3. Annual family income <= Rs. 12,00,000 (Slab 1 <= Rs. 8,00,000; Slab 2 Rs. 8,00,001–12,00,000).\n4. Must apply before proceeding abroad; limited to one beneficiary per family.")
+                .documentsRequired("Community Certificate; Income Certificate; Foreign University Admission Offer Letter (QS Top 1,000); Proof of QS World University Ranking; Academic Mark Sheets and Degree Certificates; Passport Copy; Bank Account Details; Undertaking / Surety Bond")
+                .incomeMax(1200000L)
+                .casteCriteria("[\"SC\",\"ST\",\"SCC\"]")
+                .officialLink("https://www.tnadw.tn.gov.in/scholarships/overseas")
+                .applicationLink("https://tnadw.tn.gov.in")
+                .applicationUrl("https://tnadwscholarship.in")
+                .state("Tamil Nadu")
+                .beneficiaryType("STUDENT")
+                .keywords("Tamil Nadu;Annal Ambedkar;overseas;abroad;foreign university;higher education;scholarship;Master;PhD;QS Top 1000;SC;ST;SCC;TNADW")
+                .status("OPEN")
+                .availabilityStatus("SUBJECT_TO_NOTIFICATION")
+                .verificationDate(LocalDate.of(2026, 12, 25))
+                .verificationSource("tn.gov.in (G.O. (Ms) No. 105 & G.O. (Ms) No. 23) / tnadw.tn.gov.in/scholarships/overseas")
+                .active(true)
+                .source("MANUAL")
+                .verified(true)
+                .build();
+
+        if (!repository.existsBySchemeNameIgnoreCase(annalAmbedkar.getSchemeName())) {
+            repository.save(annalAmbedkar);
+            log.info("Inserted V3 verified scheme: {}", annalAmbedkar.getSchemeName());
         }
     }
 }

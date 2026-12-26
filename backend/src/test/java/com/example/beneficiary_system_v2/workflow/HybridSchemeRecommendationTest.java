@@ -777,6 +777,464 @@ class HybridSchemeRecommendationTest {
                 .containsExactly(3702L, 3703L, 3701L);
     }
 
+    @Test
+    void overseasEducationQuery_RecommendsCentralOverseasSchemesAndExcludesDomesticIITStudyInIndiaAndNER() throws Exception {
+        AtomicReference<String> requestBody = new AtomicReference<>();
+        String baseUrl = startSemanticMockServer(
+                200,
+                """
+                {
+                  "results": [
+                    {"schemeId": 2851, "semanticSimilarity": 0.5216},
+                    {"schemeId": 1031, "semanticSimilarity": 0.5450},
+                    {"schemeId": 2850, "semanticSimilarity": 0.4899},
+                    {"schemeId": 2852, "semanticSimilarity": 0.4131}
+                  ],
+                  "embeddingCount": 4703
+                }
+                """,
+                0,
+                new AtomicInteger(),
+                requestBody
+        );
+
+        GovernmentSchemeRepository schemes = mock(GovernmentSchemeRepository.class);
+        WorkflowSchemeRepository workflowSchemes = mock(WorkflowSchemeRepository.class);
+        BeneficiaryWorkflowRepository workflows = mock(BeneficiaryWorkflowRepository.class);
+
+        GovernmentScheme tnIit = GovernmentScheme.builder()
+                .id(3963L).schemeName("Scholarships to Students Studying in Central Government Institution like IIT, IIM, IIIT, NIT and Central Universities")
+                .category("Education & Learning").state("Tamil Nadu").level("State")
+                .description("Financial assistance to students studying at IIT, IIM, NIT in India.")
+                .keywords("scholarship,iit,nit").active(true).verified(true).source("IMPORTED").build();
+        GovernmentScheme studyInIndia = GovernmentScheme.builder()
+                .id(4228L).schemeName("Study in India Programme")
+                .category("Education & Learning").state("All India").level("Central")
+                .eligibility("The applicant should be a foreign national seeking admission in India.")
+                .keywords("study in india,foreign").active(true).verified(true).source("IMPORTED").build();
+        GovernmentScheme nerMerit = GovernmentScheme.builder()
+                .id(1430L).schemeName("Financial Support To The Students Of N.E.R For Higher Professional Courses (NEC Merit Scholarship)")
+                .category("Education & Learning").state("All India").level("Central")
+                .description("Merit scholarship for students of North Eastern Region.")
+                .keywords("ner,scholarship").active(true).verified(true).source("IMPORTED").build();
+        GovernmentScheme nspPg = GovernmentScheme.builder()
+                .id(2864L).schemeName("National Scholarship For Post Graduate Studies")
+                .category("Education & Learning").state("All India").level("Central")
+                .description("Scholarship for regular postgraduate degree.")
+                .keywords("scholarship,postgraduate").active(true).verified(true).source("IMPORTED").build();
+        GovernmentScheme telanganaOverseas = GovernmentScheme.builder()
+                .id(728L).schemeName("Chief Minister's Overseas Scholarship Scheme for Minorities")
+                .category("Education & Learning").state("Telangana").level("State")
+                .description("Overseas scholarship for Telangana minorities.")
+                .keywords("overseas,scholarship").active(true).verified(true).source("IMPORTED").build();
+
+        GovernmentScheme nosSc = GovernmentScheme.builder()
+                .id(2850L).schemeName("National Overseas Scholarship For Scheduled Caste Etc. Candidates")
+                .category("Education & Learning").state("All India").level("Central")
+                .description("Scholarship to obtain higher education Masters or PhD in foreign universities abroad.")
+                .casteCriteria("[\"SC\"]").incomeMax(800000L).officialLink("https://socialjustice.gov.in/schemes/28")
+                .keywords("overseas,scholarship,abroad").active(true).verified(true).source("IMPORTED").build();
+        GovernmentScheme nosSt = GovernmentScheme.builder()
+                .id(2851L).schemeName("National Overseas Scholarship For Scheduled Tribes (ST) Students")
+                .category("Education & Learning").state("All India").level("Central")
+                .description("Scholarship for ST students pursuing Masters or PhD in foreign universities abroad.")
+                .casteCriteria("[\"ST\"]").incomeMax(600000L).officialLink("https://www.myscheme.gov.in/schemes/css-nos-st")
+                .keywords("overseas,scholarship,abroad").active(true).verified(true).source("IMPORTED").build();
+        GovernmentScheme nosSwd = GovernmentScheme.builder()
+                .id(2852L).schemeName("National Overseas Scholarship For Students With Disabilities")
+                .category("Education & Learning").state("All India").level("Central")
+                .description("Scholarship for students with disabilities for Master's or PhD courses from foreign universities.")
+                .incomeMax(600000L).disabilityRequired(true).officialLink("https://www.myscheme.gov.in/schemes/nos-swd")
+                .keywords("overseas,scholarship,disability").active(true).verified(true).source("IMPORTED").build();
+        GovernmentScheme loanSub = GovernmentScheme.builder()
+                .id(1031L).schemeName("Dr Ambedkar Central Sector Scheme of Interest Subsidy on Educational Loans for Overseas Studies for OBCs")
+                .category("Education & Learning").state("All India").level("Central")
+                .description("Interest subsidy on educational loans for overseas studies abroad.")
+                .casteCriteria("[\"OBC\"]").incomeMax(800000L).officialLink("https://www.myscheme.gov.in/schemes/dacssiselosobcebc")
+                .keywords("overseas,interest subsidy,loan").active(true).verified(true).source("IMPORTED").build();
+
+        GovernmentScheme overseasBankDomestic = GovernmentScheme.builder()
+                .id(2531L).schemeName("Moovalur Ramamirtham Ammaiyar Higher Education Assurance Scheme")
+                .category("Education & Learning").state("Tamil Nadu").level("State")
+                .description("Accounts opened in Indian Bank, Canara Bank, Indian Overseas Bank, and SBI for girl students in Tamil Nadu.")
+                .keywords("higher education,girl").active(true).verified(true).source("IMPORTED").build();
+        GovernmentScheme rpfAbroadExcluded = GovernmentScheme.builder()
+                .id(3348L).schemeName("Prime Minister's Scholarship Scheme for Railway Protection Force")
+                .category("Education & Learning").state("All India").level("Central")
+                .eligibility("Students studying abroad are not eligible for this scheme.")
+                .keywords("scholarship,rpf").active(true).verified(true).source("IMPORTED").build();
+
+        when(schemes.findByActiveTrue()).thenReturn(List.of(tnIit, studyInIndia, nerMerit, nspPg, telanganaOverseas, overseasBankDomestic, rpfAbroadExcluded, nosSc, nosSt, nosSwd, loanSub));
+
+        SemanticRetrievalClient client = new SemanticRetrievalClient(true, baseUrl, 2000, 100);
+        SchemeRecommendationService service = new SchemeRecommendationService(schemes, workflowSchemes, workflows, client);
+
+        String query = "I am a student from Tamil Nadu. I want to pursue higher education in foreign countries, show me the schemes or scholarships given by the government.";
+        WorkflowIntent intent = new DeterministicIntentService().deriveIntent(query);
+        BeneficiaryWorkflow workflow = BeneficiaryWorkflow.builder().id(9901L).rawNeed(query).build();
+
+        service.recommendSchemes(workflow, intent);
+
+        Map<String, Object> sent = OBJECT_MAPPER.readValue(requestBody.get(), new TypeReference<>() {});
+        List<Integer> sentAllowed = (List<Integer>) sent.get("allowedSchemeIds");
+        assertThat(sentAllowed).doesNotContain(3963, 4228, 1430, 728, 3348);
+
+        ArgumentCaptor<WorkflowScheme> captor = ArgumentCaptor.forClass(WorkflowScheme.class);
+        verify(workflowSchemes, times(4)).save(captor.capture());
+        List<Long> recommendedIds = captor.getAllValues().stream().map(WorkflowScheme::getSchemeId).toList();
+        assertThat(recommendedIds)
+                .containsExactlyInAnyOrder(2850L, 2851L, 2852L, 1031L)
+                .doesNotContain(3963L, 2864L, 4228L, 1430L, 728L, 2531L, 3348L);
+
+        List<RecommendationExplanation> explanations = service.buildExplanations(List.of(nosSc), intent, query);
+        assertThat(explanations).hasSize(1);
+        assertThat(explanations.get(0).officialSourceUrl()).isEqualTo("https://socialjustice.gov.in/schemes/28");
+        assertThat(explanations.get(0).matchReason()).doesNotContain("eligible to receive");
+        assertThat(explanations.get(0).unknownAttributesRequiringVerification()).anyMatch(s -> s.contains("category") || s.contains("AIBERA"));
+    }
+
+    @Test
+    void overseasEducationQuery_WhenNoOverseasSchemesExist_ReturnsZeroInsteadOfDomesticFiller() {
+        GovernmentSchemeRepository schemes = mock(GovernmentSchemeRepository.class);
+        WorkflowSchemeRepository workflowSchemes = mock(WorkflowSchemeRepository.class);
+        BeneficiaryWorkflowRepository workflows = mock(BeneficiaryWorkflowRepository.class);
+
+        GovernmentScheme domesticOnly = GovernmentScheme.builder()
+                .id(8801L).schemeName("National Scholarship Scheme")
+                .category("Education").state("All India").level("Central")
+                .description("Scholarship for domestic students in India.")
+                .keywords("scholarship,student").active(true).verified(true).source("MANUAL").build();
+        when(schemes.findByActiveTrue()).thenReturn(List.of(domesticOnly));
+
+        SchemeRecommendationService service = new SchemeRecommendationService(schemes, workflowSchemes, workflows);
+        String query = "I am a student from Tamil Nadu. I want to pursue higher education in foreign countries.";
+        service.recommendSchemes(BeneficiaryWorkflow.builder().id(9902L).rawNeed(query).build(),
+                new DeterministicIntentService().deriveIntent(query));
+
+        verify(workflowSchemes, times(0)).save(any());
+    }
+
+    @Test
+    void crossDomainSubIntentConstraints_ExcludeIncompatibleNearMissSchemes() {
+        GovernmentSchemeRepository schemes = mock(GovernmentSchemeRepository.class);
+        WorkflowSchemeRepository workflowSchemes = mock(WorkflowSchemeRepository.class);
+        BeneficiaryWorkflowRepository workflows = mock(BeneficiaryWorkflowRepository.class);
+
+        GovernmentScheme cropIns = GovernmentScheme.builder()
+                .id(8901L).schemeName("Crop Insurance Scheme (PMFBY)")
+                .category("Agriculture").state("Tamil Nadu").level("State")
+                .description("Crop insurance protection against flood and crop loss.")
+                .keywords("crop insurance,farmer").active(true).verified(true).source("MANUAL").build();
+        GovernmentScheme tractorSub = GovernmentScheme.builder()
+                .id(8902L).schemeName("Agricultural Machinery Tractor Subsidy")
+                .category("Agriculture").state("Tamil Nadu").level("State")
+                .description("Subsidy for purchasing tractor and agricultural equipment.")
+                .keywords("tractor,machinery,farmer").active(true).verified(true).source("MANUAL").build();
+        when(schemes.findByActiveTrue()).thenReturn(List.of(cropIns, tractorSub));
+
+        SchemeRecommendationService service = new SchemeRecommendationService(schemes, workflowSchemes, workflows);
+        String query = "I am a farmer in Tamil Nadu looking for tractor and agricultural equipment subsidy.";
+        service.recommendSchemes(BeneficiaryWorkflow.builder().id(9903L).rawNeed(query).build(),
+                new DeterministicIntentService().deriveIntent(query));
+
+        ArgumentCaptor<WorkflowScheme> captor = ArgumentCaptor.forClass(WorkflowScheme.class);
+        verify(workflowSchemes, times(1)).save(captor.capture());
+        assertThat(captor.getValue().getSchemeId()).isEqualTo(8902L);
+    }
+
+    @Test
+    void directionAwareRules_ExcludeReturnToIndiaPermanentFacultyTravelDiscontinuedAndPureLoansOnScholarshipQuery() {
+        GovernmentSchemeRepository schemes = mock(GovernmentSchemeRepository.class);
+        WorkflowSchemeRepository workflowSchemes = mock(WorkflowSchemeRepository.class);
+        BeneficiaryWorkflowRepository workflows = mock(BeneficiaryWorkflowRepository.class);
+
+        GovernmentScheme ramanujanReturnToIndia = GovernmentScheme.builder()
+                .id(3478L).schemeName("Ramanujan Fellowship")
+                .category("Education & Learning, Science, IT & Communications").state("All India").level("Central")
+                .description("For brilliant Indian scientists and engineers from outside India to take up scientific research positions in India who want to return to India from abroad.")
+                .keywords("fellowship,abroad,scientists").active(true).verified(true).source("IMPORTED").build();
+        GovernmentScheme serbPermanentFaculty = GovernmentScheme.builder()
+                .id(3991L).schemeName("SERB International Research Experience")
+                .category("Education & Learning").state("All India").level("Central")
+                .eligibility("The applicant must hold a permanent position in any Indian research and academic institution.")
+                .description("Research exposure abroad for permanent Indian faculty.")
+                .keywords("overseas,research").active(true).verified(true).source("IMPORTED").build();
+        GovernmentScheme inaeTravelGrant = GovernmentScheme.builder()
+                .id(1798L).schemeName("INAE Travel Grant Scheme for Engineering Students")
+                .category("Education & Learning").state("All India").level("Central")
+                .benefits("Reimbursement of 100% of the registration fee and visa fee for conferences abroad.")
+                .keywords("travel grant,abroad").active(true).verified(true).source("IMPORTED").build();
+        GovernmentScheme pureEducationLoan = GovernmentScheme.builder()
+                .id(2254L).schemeName("Loan Based Schemes For Safai Karamchari - Education Loan")
+                .category("Education & Learning").state("All India").level("Central")
+                .description("Provides education loans for study in India and study abroad.")
+                .keywords("loan,study abroad").active(true).verified(true).source("IMPORTED").build();
+        GovernmentScheme discontinuedPadhoPardesh = GovernmentScheme.builder()
+                .id(3011L).schemeName("Padho Pardesh")
+                .category("Education & Learning").state("All India").level("Central")
+                .description("Interest subsidy on overseas educational loans.")
+                .status("DISCONTINUED").availabilityStatus("DISCONTINUED").active(false).verified(true).source("IMPORTED").build();
+        GovernmentScheme annalAmbedkarTn = GovernmentScheme.builder()
+                .id(4704L).schemeName("Annal Ambedkar Overseas Higher Education Scholarship")
+                .category("Education & Learning").state("Tamil Nadu").level("State")
+                .description("Tamil Nadu scholarship for SC/ST/SCC students pursuing Masters or PhD in QS Top-1000 foreign universities abroad.")
+                .incomeMax(1200000L).casteCriteria("[\"SC\",\"ST\",\"SCC\"]")
+                .officialLink("https://www.tnadw.tn.gov.in/scholarships/overseas")
+                .availabilityStatus("SUBJECT_TO_NOTIFICATION").active(true).verified(true).source("MANUAL").build();
+        GovernmentScheme nosSc = GovernmentScheme.builder()
+                .id(2850L).schemeName("National Overseas Scholarship For Scheduled Caste Etc. Candidates")
+                .category("Education & Learning").state("All India").level("Central")
+                .description("National overseas scholarship for studying abroad at Masters or PhD level.")
+                .availabilityStatus("ACTIVE_OPEN").active(true).verified(true).source("IMPORTED").build();
+
+        when(schemes.findByActiveTrue()).thenReturn(List.of(
+                ramanujanReturnToIndia, serbPermanentFaculty, inaeTravelGrant, pureEducationLoan, annalAmbedkarTn, nosSc
+        ));
+
+        SchemeRecommendationService service = new SchemeRecommendationService(schemes, workflowSchemes, workflows);
+        String query = "I am a student from Tamil Nadu. I want to pursue higher education in foreign countries, show me the schemes or scholarships given by the government.";
+        WorkflowIntent intent = new DeterministicIntentService().deriveIntent(query);
+        service.recommendSchemes(BeneficiaryWorkflow.builder().id(9904L).rawNeed(query).build(), intent);
+
+        ArgumentCaptor<WorkflowScheme> captor = ArgumentCaptor.forClass(WorkflowScheme.class);
+        verify(workflowSchemes, times(2)).save(captor.capture());
+        List<Long> recommended = captor.getAllValues().stream().map(WorkflowScheme::getSchemeId).toList();
+        assertThat(recommended)
+                .containsExactly(4704L, 2850L)
+                .doesNotContain(3478L, 3991L, 1798L, 2254L, 3011L);
+
+        List<RecommendationExplanation> exps = service.buildExplanations(List.of(annalAmbedkarTn, discontinuedPadhoPardesh), intent, query);
+        assertThat(exps.get(0).verificationStatus()).isEqualTo("VERIFIED");
+        assertThat(exps.get(0).availabilityStatus()).isEqualTo("SUBJECT_TO_NOTIFICATION");
+        assertThat(exps.get(1).availabilityStatus()).isEqualTo("DISCONTINUED");
+    }
+
+    @Test
+    void nearDuplicateSchemeNames_DeduplicatedToSingleRecommendationSlot() {
+        GovernmentSchemeRepository schemes = mock(GovernmentSchemeRepository.class);
+        WorkflowSchemeRepository workflowSchemes = mock(WorkflowSchemeRepository.class);
+        BeneficiaryWorkflowRepository workflows = mock(BeneficiaryWorkflowRepository.class);
+
+        GovernmentScheme importedPmjay = GovernmentScheme.builder()
+                .id(490L).schemeName("Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana")
+                .category("Healthcare").state("All India").level("Central")
+                .description("Cashless hospital health insurance coverage for families.")
+                .keywords("healthcare,hospital,insurance").active(true).verified(false).source("IMPORTED").build();
+        GovernmentScheme manualPmjay = GovernmentScheme.builder()
+                .id(4694L).schemeName("Ayushman Bharat Pradhan Mantri Jan Arogya Yojana")
+                .category("Healthcare").state("All India").level("Central")
+                .description("Cashless hospital health insurance coverage.")
+                .keywords("healthcare,hospital,insurance").active(true).verified(true).source("MANUAL").build();
+
+        when(schemes.findByActiveTrue()).thenReturn(List.of(importedPmjay, manualPmjay));
+
+        SchemeRecommendationService service = new SchemeRecommendationService(schemes, workflowSchemes, workflows);
+        String query = "Low income family seeking cashless hospital health insurance coverage.";
+        service.recommendSchemes(BeneficiaryWorkflow.builder().id(9905L).rawNeed(query).build(),
+                new DeterministicIntentService().deriveIntent(query));
+
+        ArgumentCaptor<WorkflowScheme> captor = ArgumentCaptor.forClass(WorkflowScheme.class);
+        verify(workflowSchemes, times(1)).save(captor.capture());
+    }
+
+    @Test
+    void institutionalAndOfficialOnlySchemes_ExcludedBeforeSemanticRetrievalForIndividualStudents() throws Exception {
+        AtomicInteger callCount = new AtomicInteger();
+        AtomicReference<String> sentBody = new AtomicReference<>();
+        String baseUrl = startSemanticMockServer(
+                200,
+                "{\"results\": [{\"schemeId\": 2850, \"semanticSimilarity\": 0.78}], \"embeddingCount\": 4704}",
+                0,
+                callCount,
+                sentBody
+        );
+
+        GovernmentSchemeRepository schemes = mock(GovernmentSchemeRepository.class);
+        WorkflowSchemeRepository workflowSchemes = mock(WorkflowSchemeRepository.class);
+        BeneficiaryWorkflowRepository workflows = mock(BeneficiaryWorkflowRepository.class);
+
+        GovernmentScheme seminarInstitutional = GovernmentScheme.builder()
+                .id(3537L)
+                .schemeName("Research Study/Seminar (Grant-in-Aid Scheme)")
+                .category("Education & Learning")
+                .beneficiaryType("University / Institution, Individual")
+                .state("All India").level("Central")
+                .description("Financial assistance for organizing seminars, workshops and travel outside India.")
+                .eligibility("Applicant must be a professional/research institution/organization engaged for at least 3 years. For Travel Grants Assistance, the applicant should be an official of the Central Government.")
+                .benefits("Reimbursement of 100% of the registration fee for seminars held outside India.")
+                .keywords("overseas,seminar,grant")
+                .active(true).verified(true).source("IMPORTED").build();
+
+        GovernmentScheme pmrcHostInstitution = GovernmentScheme.builder()
+                .id(3341L)
+                .schemeName("Prime Minister Research Chair - For Host Institutions")
+                .category("Education & Learning")
+                .beneficiaryType("Individual")
+                .state("All India").level("Central")
+                .description("Fellowship grant routed through Indian host institutions for returning faculty.")
+                .eligibility("Eligibility is for Host Institutions inviting overseas scientists.")
+                .keywords("overseas,fellowship")
+                .active(true).verified(true).source("IMPORTED").build();
+
+        GovernmentScheme vaibhavDiaspora = GovernmentScheme.builder()
+                .id(4538L)
+                .schemeName("VAIshwik BHArtiya Vaigyanik (VAIBHAV) Fellowship")
+                .category("Education & Learning")
+                .beneficiaryType("Individual, University / Institution")
+                .state("All India").level("Central")
+                .description("VAIBHAV Fellowship envisages collaboration between scientists of Indian Diaspora with Indian Higher Educational Institutions.")
+                .eligibility("For applicants- VAIBHAV Fellow: NRI, PIO, OCI currently working abroad (but should not be a PhD or Post-doctoral fellow). For host Indian Institutions: Higher Educational Institution.")
+                .keywords("overseas,fellowship")
+                .active(true).verified(true).source("IMPORTED").build();
+
+        GovernmentScheme domesticFundingOfficers = GovernmentScheme.builder()
+                .id(1027L)
+                .schemeName("Domestic Funding Of Foreign Training")
+                .category("Education & Learning")
+                .beneficiaryType("Individual")
+                .state("All India").level("Central")
+                .description("Objective to upgrade the knowledge & skills of Government officers.")
+                .eligibility("All Indian Administrative Service (IAS) Officers / Group A officers.")
+                .keywords("foreign,training,officers")
+                .active(true).verified(true).source("IMPORTED").build();
+
+        GovernmentScheme nos = GovernmentScheme.builder()
+                .id(2850L)
+                .schemeName("National Overseas Scholarship For Scheduled Caste Etc. Candidates")
+                .category("Education & Learning")
+                .beneficiaryType("Individual, Student")
+                .state("All India").level("Central")
+                .description("Direct overseas higher education scholarship for students studying Masters or PhD abroad.")
+                .eligibility("Individual students pursuing Masters or PhD abroad.")
+                .keywords("overseas,scholarship,student")
+                .active(true).verified(true).source("IMPORTED").build();
+
+        when(schemes.findByActiveTrue()).thenReturn(List.of(seminarInstitutional, pmrcHostInstitution, vaibhavDiaspora, domesticFundingOfficers, nos));
+
+        SchemeRecommendationService service = new SchemeRecommendationService(
+                schemes, workflowSchemes, workflows,
+                new SemanticRetrievalClient(true, baseUrl, 2000, 30)
+        );
+
+        String query = "I am a student from Tamil Nadu. I want to pursue higher education in foreign countries, show me the schemes or scholarships.";
+        service.recommendSchemes(
+                BeneficiaryWorkflow.builder().id(9906L).rawNeed(query).build(),
+                new DeterministicIntentService().deriveIntent(query)
+        );
+
+        assertThat(callCount.get()).isEqualTo(1);
+        Map<String, Object> payload = OBJECT_MAPPER.readValue(sentBody.get(), new TypeReference<>() {});
+        // Confirmed institutional / host-institution / govt-official-only schemes excluded BEFORE semantic retrieval
+        assertThat(payload.get("allowedSchemeIds")).isEqualTo(List.of(2850));
+
+        ArgumentCaptor<WorkflowScheme> captor = ArgumentCaptor.forClass(WorkflowScheme.class);
+        verify(workflowSchemes, times(1)).save(captor.capture());
+        assertThat(captor.getValue().getSchemeId()).isEqualTo(2850L);
+    }
+
+    @Test
+    void noMatchAndInsufficientQueries_ReturnZeroSchemesWithExplicitStatusAndClarifications() throws Exception {
+        AtomicInteger callCount = new AtomicInteger();
+        String baseUrl = startSemanticMockServer(
+                200,
+                "{\"results\": [{\"schemeId\": 5001, \"semanticSimilarity\": 0.41}, {\"schemeId\": 5002, \"semanticSimilarity\": 0.36}], \"embeddingCount\": 4704}",
+                0,
+                callCount,
+                new AtomicReference<>()
+        );
+
+        GovernmentSchemeRepository schemes = mock(GovernmentSchemeRepository.class);
+        WorkflowSchemeRepository workflowSchemes = mock(WorkflowSchemeRepository.class);
+        BeneficiaryWorkflowRepository workflows = mock(BeneficiaryWorkflowRepository.class);
+
+        GovernmentScheme genericFellowship = GovernmentScheme.builder()
+                .id(5001L).schemeName("National Doctoral Fellowship In Engineering")
+                .category("Education & Learning").state("All India").level("Central")
+                .description("Fellowship for PhD students in Indian engineering colleges.")
+                .keywords("fellowship,engineering,phd")
+                .active(true).verified(true).source("IMPORTED").build();
+        GovernmentScheme anotherFellowship = GovernmentScheme.builder()
+                .id(5002L).schemeName("AICTE Research Promotion Scheme")
+                .category("Education & Learning").state("All India").level("Central")
+                .description("Research funding for domestic academic engineering institutions.")
+                .keywords("fellowship,grant,engineering")
+                .active(true).verified(true).source("IMPORTED").build();
+        when(schemes.findByActiveTrue()).thenReturn(List.of(genericFellowship, anotherFellowship));
+
+        SchemeRecommendationService service = new SchemeRecommendationService(
+                schemes, workflowSchemes, workflows,
+                new SemanticRetrievalClient(true, baseUrl, 2000, 30)
+        );
+        DeterministicIntentService intentService = new DeterministicIntentService();
+
+        // 1) Impossible out-of-catalog query must NOT pad with generic fellowships
+        String impossibleQuery = "Seeking nuclear submarine engineering fellowship grant in Antarctica";
+        WorkflowIntent impossibleIntent = intentService.deriveIntent(impossibleQuery);
+        service.recommendSchemes(BeneficiaryWorkflow.builder().id(9907L).rawNeed(impossibleQuery).build(), impossibleIntent);
+        verify(workflowSchemes, times(0)).save(any());
+
+        SchemeRecommendationService.StructuredRecommendationDetails noMatchDetails =
+                service.buildStructuredDetails(List.of(), impossibleIntent, impossibleQuery);
+        assertThat(noMatchDetails.retrievalStatus()).isEqualTo("NO_RELEVANT_MATCH");
+        assertThat(noMatchDetails.clarificationQuestions()).isNotEmpty();
+
+        // 2) Underspecified vague query triggers INSUFFICIENT_QUERY_INFO without calling semantic server
+        int callsBefore = callCount.get();
+        String vagueQuery = "I need help with schemes";
+        WorkflowIntent vagueIntent = intentService.deriveIntent(vagueQuery);
+        service.recommendSchemes(BeneficiaryWorkflow.builder().id(9908L).rawNeed(vagueQuery).build(), vagueIntent);
+        assertThat(callCount.get()).isEqualTo(callsBefore);
+        verify(workflowSchemes, times(0)).save(any());
+
+        SchemeRecommendationService.StructuredRecommendationDetails insufficientDetails =
+                service.buildStructuredDetails(List.of(), vagueIntent, vagueQuery);
+        assertThat(insufficientDetails.retrievalStatus()).isEqualTo("INSUFFICIENT_QUERY_INFO");
+        assertThat(insufficientDetails.clarificationQuestions()).isNotEmpty();
+    }
+
+    @Test
+    void separatesPrimaryScholarshipsFromAlternativeLoansAndInterestSubsidies() {
+        GovernmentSchemeRepository schemes = mock(GovernmentSchemeRepository.class);
+        WorkflowSchemeRepository workflowSchemes = mock(WorkflowSchemeRepository.class);
+        BeneficiaryWorkflowRepository workflows = mock(BeneficiaryWorkflowRepository.class);
+
+        GovernmentScheme interestSubsidy = GovernmentScheme.builder()
+                .id(6001L).schemeName("Dr. Ambedkar Central Sector Scheme of Interest Subsidy on Educational Loans for Overseas Studies")
+                .category("Education & Learning").state("All India").level("Central")
+                .description("Provides interest subsidy on educational loan taken from banks for studying abroad.")
+                .keywords("overseas,interest subsidy,education loan,abroad")
+                .active(true).verified(true).source("IMPORTED").build();
+
+        GovernmentScheme directScholarship = GovernmentScheme.builder()
+                .id(4704L).schemeName("Annal Ambedkar Overseas Higher Education Scholarship")
+                .category("Education & Learning").state("Tamil Nadu").level("State")
+                .description("Direct overseas scholarship funding tuition and living expenses for study abroad in foreign universities.")
+                .keywords("overseas,scholarship,study abroad")
+                .active(true).verified(true).source("MANUAL").build();
+
+        when(schemes.findByActiveTrue()).thenReturn(List.of(interestSubsidy, directScholarship));
+
+        SchemeRecommendationService service = new SchemeRecommendationService(schemes, workflowSchemes, workflows);
+        String query = "I am a student from Tamil Nadu seeking overseas higher education scholarship in foreign countries.";
+        WorkflowIntent intent = new DeterministicIntentService().deriveIntent(query);
+        service.recommendSchemes(BeneficiaryWorkflow.builder().id(9909L).rawNeed(query).build(), intent);
+
+        ArgumentCaptor<WorkflowScheme> captor = ArgumentCaptor.forClass(WorkflowScheme.class);
+        verify(workflowSchemes, times(2)).save(captor.capture());
+        // Direct scholarship ranked strictly before interest subsidy alternative
+        assertThat(captor.getAllValues().stream().map(WorkflowScheme::getSchemeId))
+                .containsExactly(4704L, 6001L);
+
+        SchemeRecommendationService.StructuredRecommendationDetails structured =
+                service.buildStructuredDetails(List.of(directScholarship, interestSubsidy), intent, query);
+        assertThat(structured.retrievalStatus()).isEqualTo("STRONG_RELEVANT");
+        assertThat(structured.primarySchemes()).extracting(GovernmentScheme::getId).containsExactly(4704L);
+        assertThat(structured.alternativeSchemes()).extracting(GovernmentScheme::getId).containsExactly(6001L);
+        assertThat(structured.explanations().get(0).recommendationTier()).isEqualTo("PRIMARY");
+        assertThat(structured.explanations().get(1).recommendationTier()).isEqualTo("ALTERNATIVE");
+        assertThat(structured.explanations().get(1).tierLabel()).containsIgnoringCase("Alternative");
+    }
+
     private GovernmentScheme scheme(Long id, String name, String category, String keywords, String state) {
         return GovernmentScheme.builder()
                 .id(id)

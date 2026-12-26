@@ -9,14 +9,16 @@ import WorkflowShell from './WorkflowShell'
 import Badge from '@/components/Badge'
 import Button from '@/components/Button'
 import ErrorMessage from '@/components/ErrorMessage'
-import type { Workflow, GovernmentScheme } from '@/lib/types'
+import type { Workflow, GovernmentScheme, RecommendationExplanation } from '@/lib/types'
 
 function SchemeCard({
   scheme,
+  explanation,
   onSelect,
   selecting,
 }: {
   scheme: GovernmentScheme
+  explanation?: RecommendationExplanation
   onSelect: () => void
   selecting: boolean
 }) {
@@ -70,6 +72,71 @@ function SchemeCard({
         <p className="mb-4 line-clamp-3 max-h-[72px] overflow-hidden text-sm leading-relaxed text-[var(--muted-foreground)]">
           {scheme.description}
         </p>
+
+        {explanation && (
+          <div className="mb-4 rounded-[var(--radius)] border border-[var(--border)] bg-[var(--secondary)] p-3 text-xs space-y-2">
+            <div className="flex flex-wrap items-center justify-between gap-1.5">
+              <p className="font-semibold text-[var(--primary)]">Why recommended</p>
+              <div className="flex flex-wrap gap-1">
+                {explanation.recommendationTier === 'ALTERNATIVE' && (
+                  <Badge variant="muted" size="sm">
+                    {explanation.tierLabel || 'Alternative Assistance'}
+                  </Badge>
+                )}
+                {explanation.verificationStatus && (
+                  <Badge variant={explanation.verificationStatus === 'VERIFIED' ? 'success' : 'muted'} size="sm">
+                    {explanation.verificationStatus === 'VERIFIED' ? 'Verified Record' : 'Unverified Source Record'}
+                  </Badge>
+                )}
+                {explanation.availabilityStatus && explanation.availabilityStatus !== 'ACTIVE_OPEN' && (
+                  <Badge variant="muted" size="sm">
+                    {explanation.availabilityStatus.replace(/_/g, ' ')}
+                  </Badge>
+                )}
+              </div>
+            </div>
+            <p className="leading-relaxed text-[var(--muted-foreground)]">{explanation.matchReason}</p>
+            {explanation.matchedAttributes.length > 0 && (
+              <div className="flex flex-wrap gap-1">
+                {explanation.matchedAttributes.map((attr) => (
+                  <Badge key={attr} variant="accent" size="sm">{attr}</Badge>
+                ))}
+              </div>
+            )}
+            {explanation.keyConditions.length > 0 && (
+              <div>
+                <p className="font-medium text-[var(--foreground)]">Key eligibility conditions:</p>
+                <ul className="mt-1 list-disc pl-4 space-y-0.5 text-[var(--muted-foreground)]">
+                  {explanation.keyConditions.slice(0, 3).map((cond) => (
+                    <li key={cond}>{cond}</li>
+                  ))}
+                </ul>
+              </div>
+            )}
+            {explanation.unknownAttributesRequiringVerification.length > 0 && (
+              <div>
+                <p className="font-medium text-amber-800">Unverified (AIBERA check needed):</p>
+                <ul className="mt-1 list-disc pl-4 space-y-0.5 text-amber-900">
+                  {explanation.unknownAttributesRequiringVerification.slice(0, 4).map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </div>
+            )}
+            {explanation.officialSourceUrl && (
+              <p className="pt-0.5">
+                <a
+                  href={explanation.officialSourceUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="font-medium text-[var(--primary)] underline hover:opacity-80"
+                >
+                  Official scheme source →
+                </a>
+              </p>
+            )}
+          </div>
+        )}
 
         <div className="mt-auto space-y-3">
           <details className="rounded-[var(--radius)] border border-[var(--border)] bg-[var(--secondary)]">
@@ -163,6 +230,13 @@ export default function RecommendedSchemes({ workflow }: { workflow: Workflow })
   })
 
   const schemes = workflow.recommendedSchemes ?? []
+  const explanationById = useMemo(() => {
+    const map = new Map<number, RecommendationExplanation>()
+    for (const item of workflow.recommendationExplanations ?? []) {
+      map.set(item.schemeId, item)
+    }
+    return map
+  }, [workflow.recommendationExplanations])
   const filteredSchemes = useMemo(() => {
     const query = search.trim().toLowerCase()
     if (!query) return schemes
@@ -178,6 +252,29 @@ export default function RecommendedSchemes({ workflow }: { workflow: Workflow })
     ].some((value) => value?.toLowerCase().includes(query)))
   }, [schemes, search])
 
+  const { primaryList, alternativeList } = useMemo(() => {
+    if (workflow.primarySchemes || workflow.alternativeSchemes) {
+      const visibleIds = new Set(filteredSchemes.map((s) => s.id))
+      return {
+        primaryList: (workflow.primarySchemes ?? []).filter((s) => visibleIds.has(s.id)),
+        alternativeList: (workflow.alternativeSchemes ?? []).filter((s) => visibleIds.has(s.id)),
+      }
+    }
+    const prim: GovernmentScheme[] = []
+    const alt: GovernmentScheme[] = []
+    for (const s of filteredSchemes) {
+      if (explanationById.get(s.id)?.recommendationTier === 'ALTERNATIVE') {
+        alt.push(s)
+      } else {
+        prim.push(s)
+      }
+    }
+    return { primaryList: prim, alternativeList: alt }
+  }, [filteredSchemes, workflow.primarySchemes, workflow.alternativeSchemes, explanationById])
+
+  const isInsufficientInfo = workflow.retrievalStatus === 'INSUFFICIENT_QUERY_INFO'
+  const clarifications = workflow.clarificationQuestions ?? []
+
   return (
     <WorkflowShell
       workflow={workflow}
@@ -188,10 +285,31 @@ export default function RecommendedSchemes({ workflow }: { workflow: Workflow })
       {error && <ErrorMessage message={error} onRetry={() => setError(null)} />}
 
       {schemes.length === 0 ? (
-        <div className="text-center py-16 border border-dashed border-[var(--border)] rounded-[var(--radius-lg)]">
-          <div className="text-4xl mb-4">🔍</div>
-          <p className="text-[var(--muted-foreground)] mb-4">No schemes matched your need yet. Try describing it differently.</p>
-          <Button variant="outline" onClick={() => navigate('/dashboard')}>Try Again</Button>
+        <div className="text-center py-14 px-6 border border-dashed border-[var(--border)] rounded-[var(--radius-lg)] space-y-4">
+          <div className="text-4xl">{isInsufficientInfo ? '💬' : '🔍'}</div>
+          <p className="font-semibold text-[var(--primary)]">
+            {isInsufficientInfo
+              ? 'More details are needed to recommend the right schemes'
+              : 'No sufficiently relevant schemes matched all of your requirements'}
+          </p>
+          <p className="mx-auto max-w-xl text-sm text-[var(--muted-foreground)]">
+            {isInsufficientInfo
+              ? 'Please clarify what kind of welfare support you are looking for, who is applying, and your home state so Smart Benefit AI can match verified schemes accurately.'
+              : 'No accessible scheme in the active catalog satisfied your specific domain, applicant-type, and jurisdiction constraints without conflicts.'}
+          </p>
+          {clarifications.length > 0 && (
+            <div className="mx-auto max-w-xl rounded-[var(--radius)] border border-[var(--border)] bg-[var(--secondary)] p-4 text-left text-sm">
+              <p className="font-medium text-[var(--primary)] mb-2">
+                {isInsufficientInfo ? 'Please tell us:' : 'Suggestions to refine your search:'}
+              </p>
+              <ul className="list-disc pl-5 space-y-1 text-[var(--muted-foreground)]">
+                {clarifications.map((q) => (
+                  <li key={q}>{q}</li>
+                ))}
+              </ul>
+            </div>
+          )}
+          <Button variant="outline" onClick={() => navigate('/dashboard')}>Modify Need & Try Again</Button>
         </div>
       ) : (
         <div className="space-y-5">
@@ -219,13 +337,16 @@ export default function RecommendedSchemes({ workflow }: { workflow: Workflow })
             )}
           </div>
 
-          <div className="flex items-center justify-between gap-3 rounded-[var(--radius)] border border-[var(--border)] bg-[var(--secondary)] px-4 py-3">
+          <div className="flex flex-wrap items-center justify-between gap-3 rounded-[var(--radius)] border border-[var(--border)] bg-[var(--secondary)] px-4 py-3">
             <div>
               <p className="mt-1 text-sm font-medium text-[var(--primary)]">
-                {filteredSchemes.length} scheme{filteredSchemes.length !== 1 ? 's' : ''} found
+                {primaryList.length} primary scheme{primaryList.length !== 1 ? 's' : ''}
+                {alternativeList.length > 0
+                  ? ` · ${alternativeList.length} alternative assistance option${alternativeList.length !== 1 ? 's' : ''}`
+                  : ''}
               </p>
             </div>
-            <Badge variant="accent" size="md">{filteredSchemes.length} results</Badge>
+            <Badge variant="accent" size="md">{filteredSchemes.length} total</Badge>
           </div>
 
           {filteredSchemes.length === 0 ? (
@@ -235,18 +356,61 @@ export default function RecommendedSchemes({ workflow }: { workflow: Workflow })
               <p className="mt-1 text-sm text-[var(--muted-foreground)]">Try a different keyword.</p>
             </div>
           ) : (
-            <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
-              {filteredSchemes.map((scheme) => (
-              <SchemeCard
-                key={scheme.id}
-                scheme={scheme}
-                onSelect={() => {
-                  setSelectingId(scheme.id)
-                  selectMutation.mutate(scheme.id)
-                }}
-                selecting={selectingId === scheme.id && selectMutation.isPending}
-              />
-              ))}
+            <div className="space-y-8">
+              {primaryList.length > 0 && (
+                <section aria-label="Primary Recommendations" className="space-y-3">
+                  <div className="flex items-center justify-between">
+                    <h2 className="text-sm font-semibold uppercase tracking-[0.08em] text-[var(--primary)]">
+                      Primary Direct Recommendations
+                    </h2>
+                    <Badge variant="success" size="sm">{primaryList.length}</Badge>
+                  </div>
+                  <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+                    {primaryList.map((scheme) => (
+                      <SchemeCard
+                        key={scheme.id}
+                        scheme={scheme}
+                        explanation={explanationById.get(scheme.id)}
+                        onSelect={() => {
+                          setSelectingId(scheme.id)
+                          selectMutation.mutate(scheme.id)
+                        }}
+                        selecting={selectingId === scheme.id && selectMutation.isPending}
+                      />
+                    ))}
+                  </div>
+                </section>
+              )}
+
+              {alternativeList.length > 0 && (
+                <section aria-label="Alternative Financial Assistance" className="space-y-3 border-t border-[var(--border)] pt-6">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <div>
+                      <h2 className="text-sm font-semibold uppercase tracking-[0.08em] text-[var(--muted-foreground)]">
+                        Alternative Financial Assistance &amp; Related Support
+                      </h2>
+                      <p className="text-xs text-[var(--muted-foreground)]">
+                        Includes loans, interest subsidies, or complementary assistance rather than direct grants.
+                      </p>
+                    </div>
+                    <Badge variant="muted" size="sm">{alternativeList.length}</Badge>
+                  </div>
+                  <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+                    {alternativeList.map((scheme) => (
+                      <SchemeCard
+                        key={scheme.id}
+                        scheme={scheme}
+                        explanation={explanationById.get(scheme.id)}
+                        onSelect={() => {
+                          setSelectingId(scheme.id)
+                          selectMutation.mutate(scheme.id)
+                        }}
+                        selecting={selectingId === scheme.id && selectMutation.isPending}
+                      />
+                    ))}
+                  </div>
+                </section>
+              )}
             </div>
           )}
         </div>

@@ -79,7 +79,12 @@ public class GovernmentScheme {
     private String keywords;
 
     private String status;
+    @Column(length = 64)
+    private String availabilityStatus;
     private LocalDate launchDate;
+    private LocalDate verificationDate;
+    @Column(length = 512)
+    private String verificationSource;
     private Integer eligibilityScore;
     private Boolean active;
     private Long recommendationCount;

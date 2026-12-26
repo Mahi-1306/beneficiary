@@ -104,3 +104,17 @@ curl -X POST http://127.0.0.1:8000/api/v1/retrieve \
 }
 ```
 *(Exact similarity scores depend on the live model output; `topK` accepts integers from `1` to `100`, defaulting to `30`.)*
+
+---
+
+### Multilingual Voice Transcription: `POST /api/v1/transcribe` (alias: `POST /transcribe`)
+
+Accepts `multipart/form-data` (`audio`, `language` in `{auto, en, ta, hi, ta-en}`, `translateToEnglish=true|false`) up to `10 MB` (`0.4s`–`45s`). Uses local `faster-whisper-small` (`int8` on CPU) plus deterministic entity/location preservation (`service/normalizer.py`). Temporary audio files are deleted immediately after decoding, and raw transcripts are never logged.
+
+**Request:**
+```bash
+curl -X POST http://127.0.0.1:8000/api/v1/transcribe \
+  -F "audio=@sample_tamil.wav" \
+  -F "language=ta" \
+  -F "translateToEnglish=true"
+```

@@ -22,6 +22,7 @@ import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.ResponseStatus;
 import org.springframework.web.bind.annotation.RestController;
 import org.springframework.web.server.ResponseStatusException;
@@ -103,16 +104,30 @@ public class BeneficiaryWorkflowController {
             throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Field 'need' is required.");
         }
 
-        WorkflowIntent deterministicIntent = deterministicIntentService.deriveIntent(request.need());
+        String trimmedNeed = request.need().trim();
+        WorkflowIntent deterministicIntent = deterministicIntentService.deriveIntent(trimmedNeed);
         WorkflowIntent intent = "GENERAL".equals(deterministicIntent.category())
-                ? geminiIntentService.deriveIntent(request.need())
+                ? geminiIntentService.deriveIntent(trimmedNeed)
                 : deterministicIntent;
         if (intent == null) {
             intent = deterministicIntent;
         }
+        String normalizedMode = (request.inputMode() != null && "VOICE".equalsIgnoreCase(request.inputMode().trim()))
+                ? "VOICE"
+                : "TEXT";
+        String cleanOriginalNeed = (request.originalNeed() != null && !request.originalNeed().isBlank())
+                ? request.originalNeed().trim()
+                : null;
+        String cleanLanguage = (request.spokenLanguage() != null && !request.spokenLanguage().isBlank())
+                ? request.spokenLanguage().trim().toLowerCase(Locale.ROOT)
+                : null;
+
         LocalDateTime now = LocalDateTime.now();
         BeneficiaryWorkflow workflow = BeneficiaryWorkflow.builder()
-                .rawNeed(request.need())
+                .rawNeed(trimmedNeed)
+                .originalNeed(cleanOriginalNeed)
+                .inputMode(normalizedMode)
+                .spokenLanguage(cleanLanguage)
                 .intentJson(writeIntent(intent))
                 .status(WorkflowStatus.CREATED)
                 .createdAt(now)
@@ -123,8 +138,15 @@ public class BeneficiaryWorkflowController {
         return beneficiaryWorkflowRepository.findById(workflow.getId()).orElseThrow();
     }
 
+    public WorkflowDetailsResponse getWorkflow(Long id) {
+        return getWorkflow(id, false);
+    }
+
     @GetMapping("/{id}")
-    public WorkflowDetailsResponse getWorkflow(@PathVariable Long id) {
+    public WorkflowDetailsResponse getWorkflow(
+            @PathVariable Long id,
+            @RequestParam(value = "includeExplanations", defaultValue = "false") boolean includeExplanations
+    ) {
         BeneficiaryWorkflow workflow = beneficiaryWorkflowRepository.findById(id)
                 .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Workflow " + id + " was not found."));
         List<Long> recommendedSchemeIds = workflowSchemeRepository.findByWorkflowIdAndRecommendedTrueOrderByIdAsc(id).stream()
@@ -141,7 +163,32 @@ public class BeneficiaryWorkflowController {
                 .findFirst()
                 .flatMap(ws -> governmentSchemeRepository.findById(ws.getSchemeId()))
                 .orElse(null);
-        return new WorkflowDetailsResponse(workflow, recommendedSchemes, selectedScheme);
+        if (!includeExplanations) {
+            return new WorkflowDetailsResponse(workflow, recommendedSchemes, selectedScheme, null);
+        }
+        WorkflowIntent intent = readIntent(workflow.getIntentJson(), workflow.getRawNeed());
+        SchemeRecommendationService.StructuredRecommendationDetails structured =
+                schemeRecommendationService.buildStructuredDetails(recommendedSchemes, intent, workflow.getRawNeed());
+        return new WorkflowDetailsResponse(
+                workflow,
+                recommendedSchemes,
+                selectedScheme,
+                structured.explanations(),
+                structured.retrievalStatus(),
+                structured.primarySchemes(),
+                structured.alternativeSchemes(),
+                structured.clarificationQuestions()
+        );
+    }
+
+    private WorkflowIntent readIntent(String intentJson, String rawNeed) {
+        if (intentJson != null && !intentJson.isBlank()) {
+            try {
+                return objectMapper.readValue(intentJson, WorkflowIntent.class);
+            } catch (Exception ignored) {
+            }
+        }
+        return deterministicIntentService.deriveIntent(rawNeed != null ? rawNeed : "");
     }
 
     @GetMapping("/{workflowId}/profile")

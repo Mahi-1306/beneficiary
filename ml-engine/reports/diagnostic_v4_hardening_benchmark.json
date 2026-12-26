@@ -1,0 +1,253 @@
+{
+  "summary": {
+    "catalogVersion": "catalog_v3.0.0",
+    "labelProvenance": "DIAGNOSTIC_HARDENING_AUDIT (pre-human-evaluation verification suite)",
+    "totalQueries": 12,
+    "passedQueries": 12,
+    "passRate": 1.0,
+    "applicantTypeViolations": 0,
+    "jurisdictionViolations": 0,
+    "unsupportedFalsePositives": 0,
+    "validQueryFalseNoMatch": 0,
+    "meanLatencyMs": 881.17
+  },
+  "results": [
+    {
+      "id": "HARDEN_INDIVIDUAL_OVERSEAS_TN",
+      "category": "Individual vs Institutional",
+      "passed": true,
+      "retrievalStatus": "STRONG_RELEVANT",
+      "expectedStatus": "STRONG_RELEVANT",
+      "applicantType": "STUDENT",
+      "primaryNames": [
+        "Annal Ambedkar Overseas Higher Education Scholarship",
+        "National Overseas Scholarship For Scheduled Caste Etc. Candidates",
+        "Netaji Subhas - ICAR International Fellowship",
+        "ICAR Senior Research Fellowship For Post-Graduate Studies In Agricultural Sciences",
+        "NITI Internship Scheme"
+      ],
+      "alternativeNames": [],
+      "allIds": [
+        4704,
+        2850,
+        2891,
+        1781,
+        2932
+      ],
+      "latencyMs": 1448.7
+    },
+    {
+      "id": "HARDEN_INSTITUTION_GRANT_COLLEGE",
+      "category": "Individual vs Institutional",
+      "passed": true,
+      "retrievalStatus": "STRONG_RELEVANT",
+      "expectedStatus": "STRONG_RELEVANT",
+      "applicantType": "EDUCATIONAL_INSTITUTION",
+      "primaryNames": [
+        "Star College Scheme For Strengthening Of Science Education And Training At Undergraduate Level",
+        "Biotechnology Research Innovation And Entrepreneurship Development (Bio-RIDE)",
+        "Swami Vivekananda Single Girl Child Fellowship for Research in Social Sciences",
+        "Research and Development Programme in Water Sector",
+        "Scheme for Setting Up of Centre of Excellence"
+      ],
+      "alternativeNames": [],
+      "allIds": [
+        4158,
+        595,
+        4311,
+        3531,
+        3803
+      ],
+      "latencyMs": 4030.79
+    },
+    {
+      "id": "HARDEN_UNSUPPORTED_SUBMARINE_ANTARCTICA",
+      "category": "Unsupported / Impossible Request",
+      "passed": true,
+      "retrievalStatus": "NO_RELEVANT_MATCH",
+      "expectedStatus": "NO_RELEVANT_MATCH",
+      "applicantType": "GENERAL",
+      "primaryNames": [],
+      "alternativeNames": [],
+      "allIds": [],
+      "latencyMs": 66.46
+    },
+    {
+      "id": "HARDEN_UNSUPPORTED_MARS_SPACECRAFT",
+      "category": "Unsupported / Impossible Request",
+      "passed": true,
+      "retrievalStatus": "NO_RELEVANT_MATCH",
+      "expectedStatus": "NO_RELEVANT_MATCH",
+      "applicantType": "GENERAL",
+      "primaryNames": [],
+      "alternativeNames": [],
+      "allIds": [],
+      "latencyMs": 67.54
+    },
+    {
+      "id": "HARDEN_AMBIGUOUS_NEED_HELP",
+      "category": "Ambiguous Underspecified",
+      "passed": true,
+      "retrievalStatus": "INSUFFICIENT_QUERY_INFO",
+      "expectedStatus": "INSUFFICIENT_QUERY_INFO",
+      "applicantType": "GENERAL",
+      "primaryNames": [],
+      "alternativeNames": [],
+      "allIds": [],
+      "latencyMs": 0.34
+    },
+    {
+      "id": "HARDEN_AMBIGUOUS_STATE_ONLY",
+      "category": "Ambiguous Underspecified",
+      "passed": true,
+      "retrievalStatus": "INSUFFICIENT_QUERY_INFO",
+      "expectedStatus": "INSUFFICIENT_QUERY_INFO",
+      "applicantType": "GENERAL",
+      "primaryNames": [],
+      "alternativeNames": [],
+      "allIds": [],
+      "latencyMs": 0.32
+    },
+    {
+      "id": "HARDEN_SCHOLARSHIP_NEGATED_NO_LOAN",
+      "category": "Negated Requirements",
+      "passed": true,
+      "retrievalStatus": "STRONG_RELEVANT",
+      "expectedStatus": "STRONG_RELEVANT",
+      "applicantType": "STUDENT",
+      "primaryNames": [
+        "Annal Ambedkar Overseas Higher Education Scholarship",
+        "National Overseas Scholarship For Scheduled Caste Etc. Candidates",
+        "National Overseas Scholarship For Students With Disabilities",
+        "ICAR Senior Research Fellowship For Post-Graduate Studies In Agricultural Sciences",
+        "Begum Hazrat Mahal National Scholarship Program"
+      ],
+      "alternativeNames": [],
+      "allIds": [
+        4704,
+        2850,
+        2852,
+        1781,
+        533
+      ],
+      "latencyMs": 920.76
+    },
+    {
+      "id": "HARDEN_EDUCATION_LOAN_PRIMARY",
+      "category": "Scholarships vs Loans",
+      "passed": true,
+      "retrievalStatus": "STRONG_RELEVANT",
+      "expectedStatus": "STRONG_RELEVANT",
+      "applicantType": "STUDENT",
+      "primaryNames": [
+        "Dr Ambedkar Central Sector Scheme of Interest Subsidy on Educational Loans for Overseas Studies for Other Backward Classes (OBCs) and Economically Backward Classes (EBCs)",
+        "Pradhan Mantri Uchchatar Shiksha Protsahan Yojana: Central Sector Interest Subsidy Scheme",
+        "Loan Based Schemes For Safai Karamchari - Education Loan",
+        "Education Loan Scheme",
+        "Interest Subsidy Eligibility Certificate (ISEC) Scheme"
+      ],
+      "alternativeNames": [],
+      "allIds": [
+        1031,
+        3280,
+        2254,
+        1123,
+        1967
+      ],
+      "latencyMs": 542.82
+    },
+    {
+      "id": "HARDEN_MULTI_CONSTRAINT_SC_OVERSEAS",
+      "category": "Multi-Constraint",
+      "passed": true,
+      "retrievalStatus": "STRONG_RELEVANT",
+      "expectedStatus": "STRONG_RELEVANT",
+      "applicantType": "STUDENT",
+      "primaryNames": [
+        "National Overseas Scholarship For Scheduled Caste Etc. Candidates",
+        "Annal Ambedkar Overseas Higher Education Scholarship",
+        "National Overseas Scholarship For Students With Disabilities",
+        "Netaji Subhas - ICAR International Fellowship"
+      ],
+      "alternativeNames": [],
+      "allIds": [
+        2850,
+        4704,
+        2852,
+        2891
+      ],
+      "latencyMs": 1331.56
+    },
+    {
+      "id": "HARDEN_CROSS_DOMAIN_DISABILITY_PENSION_TN",
+      "category": "Cross-Domain",
+      "passed": true,
+      "retrievalStatus": "STRONG_RELEVANT",
+      "expectedStatus": "STRONG_RELEVANT",
+      "applicantType": "INDIVIDUAL_CITIZEN",
+      "primaryNames": [
+        "Indira Gandhi National Disability Pension Scheme - Tamil Nadu",
+        "Maintenance Allowance to Intellectually Disabled Persons",
+        "Indira Gandhi National Disability Pension Scheme",
+        "Maintenance Allowance for Intellectually Disabled Persons - Tamil Nadu",
+        "Destitute Differently Abled Pension Scheme"
+      ],
+      "alternativeNames": [],
+      "allIds": [
+        1854,
+        2327,
+        1851,
+        4703,
+        912
+      ],
+      "latencyMs": 744.67
+    },
+    {
+      "id": "HARDEN_TAMIL_VOICE_NORMALIZED_FARMER",
+      "category": "Tamil Voice-Normalized",
+      "passed": true,
+      "retrievalStatus": "STRONG_RELEVANT",
+      "expectedStatus": "STRONG_RELEVANT",
+      "applicantType": "FARMER",
+      "primaryNames": [
+        "Crop Insurance Scheme (PMFBY) - Tamil Nadu",
+        "Pradhan Mantri Fasal Bima Yojna (PMFBY)"
+      ],
+      "alternativeNames": [
+        "National Agriculture Insurance Scheme",
+        "Kisan Credit Card"
+      ],
+      "allIds": [
+        4699,
+        3228,
+        2781,
+        2151
+      ],
+      "latencyMs": 786.81
+    },
+    {
+      "id": "HARDEN_HINDI_VOICE_NORMALIZED_WIDOW_PENSION",
+      "category": "Hindi Voice-Normalized",
+      "passed": true,
+      "retrievalStatus": "STRONG_RELEVANT",
+      "expectedStatus": "STRONG_RELEVANT",
+      "applicantType": "INDIVIDUAL_CITIZEN",
+      "primaryNames": [
+        "Widow Pension - Uttar Pradesh",
+        "Indira Gandhi National Widow Pension Scheme",
+        "Uttar Pradesh Old Age Pension Scheme",
+        "RMEWF-Financial Assistance For Ex-Servicemen In Penury",
+        "Employees' Pension Scheme"
+      ],
+      "alternativeNames": [],
+      "allIds": [
+        4652,
+        1872,
+        4522,
+        3556,
+        1161
+      ],
+      "latencyMs": 633.25
+    }
+  ]
+}

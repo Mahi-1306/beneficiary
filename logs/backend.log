@@ -1,0 +1,67 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.0)
+
+2026-12-25T21:04:12.708+05:30  INFO 16924 --- [beneficiary-system-v2] [           main] c.e.b.BeneficiarySystemV2Application     : Starting BeneficiarySystemV2Application v0.0.1-SNAPSHOT using Java 22.0.1 with PID 16924 (C:\Users\kmahi\OneDrive\Desktop\new project\backend\target\beneficiary-system-v2-0.0.1-SNAPSHOT.jar started by kmahi in C:\Users\kmahi\OneDrive\Desktop\new project\backend)
+2026-12-25T21:04:12.733+05:30  INFO 16924 --- [beneficiary-system-v2] [           main] c.e.b.BeneficiarySystemV2Application     : No active profile set, falling back to 1 default profile: "default"
+2026-12-25T21:04:15.057+05:30  INFO 16924 --- [beneficiary-system-v2] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-25T21:04:15.208+05:30  INFO 16924 --- [beneficiary-system-v2] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 127 ms. Found 4 JPA repository interfaces.
+2026-12-25T21:04:16.664+05:30  INFO 16924 --- [beneficiary-system-v2] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-25T21:04:16.714+05:30  INFO 16924 --- [beneficiary-system-v2] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-25T21:04:16.715+05:30  INFO 16924 --- [beneficiary-system-v2] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-12-25T21:04:16.835+05:30  INFO 16924 --- [beneficiary-system-v2] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 3865 ms
+2026-12-25T21:04:17.399+05:30  INFO 16924 --- [beneficiary-system-v2] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-25T21:04:17.588+05:30  INFO 16924 --- [beneficiary-system-v2] [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.1.Final
+2026-12-25T21:04:18.442+05:30  INFO 16924 --- [beneficiary-system-v2] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-25T21:04:18.476+05:30  INFO 16924 --- [beneficiary-system-v2] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-25T21:04:19.023+05:30  INFO 16924 --- [beneficiary-system-v2] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4a6ef712
+2026-12-25T21:04:19.034+05:30  INFO 16924 --- [beneficiary-system-v2] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-25T21:04:19.118+05:30  WARN 16924 --- [beneficiary-system-v2] [           main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-25T21:04:19.152+05:30  INFO 16924 --- [beneficiary-system-v2] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/beneficiary_system_v2?createDatabaseIfNotExist=true&serverTimezone=UTC]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.40
+	Default catalog/schema: beneficiary_system_v2/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-25T21:04:20.567+05:30  INFO 16924 --- [beneficiary-system-v2] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-25T21:04:20.676+05:30  INFO 16924 --- [beneficiary-system-v2] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-25T21:04:20.958+05:30  INFO 16924 --- [beneficiary-system-v2] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-25T21:04:22.588+05:30  WARN 16924 --- [beneficiary-system-v2] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-25T21:04:24.847+05:30  INFO 16924 --- [beneficiary-system-v2] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-25T21:04:24.932+05:30  INFO 16924 --- [beneficiary-system-v2] [           main] c.e.b.BeneficiarySystemV2Application     : Started BeneficiarySystemV2Application in 13.254 seconds (process running for 14.818)
+2026-12-25T21:04:25.604+05:30  INFO 16924 --- [beneficiary-system-v2] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-25T21:04:25.609+05:30  INFO 16924 --- [beneficiary-system-v2] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-25T21:04:25.618+05:30  INFO 16924 --- [beneficiary-system-v2] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 6 ms
+2026-12-25T21:04:27.640+05:30  INFO 16924 --- [beneficiary-system-v2] [           main] c.e.b.scheme.GovernmentSchemeSeedData    : Skipping existing scheme record: Kuruvai Special Package - 2026
+2026-12-25T21:04:27.654+05:30  INFO 16924 --- [beneficiary-system-v2] [           main] c.e.b.scheme.GovernmentSchemeSeedData    : Skipping existing scheme record: Chief Minister's Uzhavar Pathukappu Thittam - Tamil Nadu
+2026-12-25T21:04:27.673+05:30  INFO 16924 --- [beneficiary-system-v2] [           main] c.e.b.scheme.GovernmentSchemeSeedData    : Skipping existing scheme record: Tamil Nadu Mission for Sustainable Dry Land Development (TNMSDD)
+2026-12-25T21:04:27.684+05:30  INFO 16924 --- [beneficiary-system-v2] [           main] c.e.b.scheme.GovernmentSchemeSeedData    : Skipping existing scheme record: Collective Farming - Tamil Nadu
+2026-12-25T21:04:27.698+05:30  INFO 16924 --- [beneficiary-system-v2] [           main] c.e.b.scheme.GovernmentSchemeSeedData    : Skipping existing scheme record: Crop Insurance Scheme (PMFBY) - Tamil Nadu
+2026-12-25T21:04:27.879+05:30  INFO 16924 --- [beneficiary-system-v2] [           main] c.e.b.scheme.GovernmentSchemeSeedData    : Repaired existing scheme links and requirements: Indira Gandhi National Old Age Pension Scheme (IGNOAPS) - Tamil Nadu
+2026-12-25T21:04:27.883+05:30  INFO 16924 --- [beneficiary-system-v2] [           main] c.e.b.scheme.GovernmentSchemeSeedData    : Skipping existing scheme record: Indira Gandhi National Old Age Pension Scheme (IGNOAPS) - Tamil Nadu
+2026-12-25T21:04:27.898+05:30  INFO 16924 --- [beneficiary-system-v2] [           main] c.e.b.scheme.GovernmentSchemeSeedData    : Skipping existing scheme record: Differently Abled Pension Scheme (DAPS) - Tamil Nadu
+2026-12-25T21:04:27.913+05:30  INFO 16924 --- [beneficiary-system-v2] [           main] c.e.b.scheme.GovernmentSchemeSeedData    : Skipping existing scheme record: Indira Gandhi National Disability Pension Scheme (IGNDPS) - Tamil Nadu
+2026-12-25T21:04:27.939+05:30  INFO 16924 --- [beneficiary-system-v2] [           main] c.e.b.scheme.GovernmentSchemeSeedData    : Skipping existing scheme record: Maintenance Allowance for Intellectually Disabled Persons - Tamil Nadu
+2026-12-25T21:04:27.957+05:30  WARN 16924 --- [beneficiary-system-v2] [           main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-25T21:04:27.958+05:30  WARN 16924 --- [beneficiary-system-v2] [           main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-25T21:04:30.227+05:30  WARN 16924 --- [beneficiary-system-v2] [nio-8080-exec-1] .w.s.m.s.DefaultHandlerExceptionResolver : Ignoring exception, response committed already: org.springframework.http.converter.HttpMessageNotWritableException: Could not write JSON: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-12-25T21:04:30.230+05:30  WARN 16924 --- [beneficiary-system-v2] [nio-8080-exec-4] .w.s.m.s.DefaultHandlerExceptionResolver : Ignoring exception, response committed already: org.springframework.http.converter.HttpMessageNotWritableException: Could not write JSON: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-12-25T21:05:02.895+05:30  INFO 16924 --- [beneficiary-system-v2] [nio-8080-exec-6] c.e.b.d.BeneficiaryProfileFusionService  : [FUSED BENEFICIARY PROFILE] BeneficiaryProfileResponse[beneficiaryData=BeneficiaryData[fullName=MAHITHA K, aadhaarNumber=null, dateOfBirth=15/08/2007, gender=Female, address=null, state=Tamil Nadu, annualIncome=120000, occupation=null, student=null, farmer=null, category=null, availableDocuments=INCOME_CERTIFICATE,MARKSHEET_12TH, panNumber=null, accountHolderName=null, accountNumber=null, ifscCode=null, bankName=null, branch=null], conflictDetected=false, conflicts=[]]
+2026-12-25T21:05:02.929+05:30  INFO 16924 --- [beneficiary-system-v2] [nio-8080-exec-6] c.e.b.d.BeneficiaryProfileFusionService  : [FUSED BENEFICIARY PROFILE] BeneficiaryProfileResponse[beneficiaryData=BeneficiaryData[fullName=MAHITHA K, aadhaarNumber=null, dateOfBirth=15/08/2007, gender=Female, address=null, state=Tamil Nadu, annualIncome=120000, occupation=null, student=null, farmer=null, category=null, availableDocuments=INCOME_CERTIFICATE,MARKSHEET_12TH, panNumber=null, accountHolderName=null, accountNumber=null, ifscCode=null, bankName=null, branch=null], conflictDetected=false, conflicts=[]]
+2026-12-25T21:05:08.024+05:30  INFO 16924 --- [beneficiary-system-v2] [nio-8080-exec-7] c.e.b.w.SchemeRecommendationService      : [RECOMMENDATION] workflowId=242 source=HYBRID_SEMANTIC outcome=STRONG_RELEVANT subIntent=OVERSEAS_EDUCATION applicantType=STUDENT semanticStatus=SUCCESS requestedState=Tamil Nadu accessiblePool=634 returned=5 unknownJurisdictionReturned=0 latencyMs=3562
+2026-12-25T21:05:15.911+05:30  INFO 16924 --- [beneficiary-system-v2] [nio-8080-exec-3] c.e.b.w.SchemeRecommendationService      : [RECOMMENDATION] workflowId=243 source=HYBRID_SEMANTIC outcome=NO_RELEVANT_MATCH subIntent=DOMESTIC_EDUCATION applicantType=STUDENT semanticStatus=SUCCESS requestedState=UNSPECIFIED accessiblePool=3561 returned=0 unknownJurisdictionReturned=0 latencyMs=7623
+2026-12-25T21:05:16.448+05:30  WARN 16924 --- [beneficiary-system-v2] [nio-8080-exec-4] c.e.b.ai.GeminiIntentService             : Gemini returned HTTP 401 — falling back to deterministic intent.
+2026-12-25T21:05:16.470+05:30  INFO 16924 --- [beneficiary-system-v2] [nio-8080-exec-4] c.e.b.w.SchemeRecommendationService      : [RECOMMENDATION] workflowId=244 source=CONFIDENCE_GATE outcome=INSUFFICIENT_QUERY_INFO requestedState=UNSPECIFIED returned=0 latencyMs=0
+2026-12-25T21:05:17.638+05:30  INFO 16924 --- [beneficiary-system-v2] [nio-8080-exec-2] c.e.b.w.SchemeRecommendationService      : [RECOMMENDATION] workflowId=245 source=HYBRID_SEMANTIC outcome=STRONG_RELEVANT subIntent=CROP_INSURANCE applicantType=FARMER semanticStatus=SUCCESS requestedState=Tamil Nadu accessiblePool=493 returned=5 unknownJurisdictionReturned=0 latencyMs=1090

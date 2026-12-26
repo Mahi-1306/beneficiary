@@ -1,0 +1,25 @@
+{
+  "catalog_version": "catalog_v3.0.0",
+  "baseline_v2_preserved": true,
+  "generated_at_utc": "2026-12-25T15:00:48.768962+00:00",
+  "total_records": 4704,
+  "active_records": 4703,
+  "discontinued_records": 1,
+  "verified_records": 19,
+  "new_scheme_ids_encoded": [
+    4704
+  ],
+  "embedding_shape": [
+    4704,
+    384
+  ],
+  "v2_checksums_untouched": {
+    "schemes_cache.csv": "a74b23f5f12c0a472f288a4b0d1b341c976a385e32361a960e87313b2b755f75",
+    "scheme_embeddings.npy": "0699e9301d0fd8ece5a56fb935a0347b3174184349b3a2157b84ee1c45bf6f48"
+  },
+  "v3_checksums": {
+    "schemes_cache_v3.csv": "b71e9cc6cc2fc27bbbdf80591b6164c68be196811df26c582d25aa4716280131",
+    "scheme_embeddings_v3.npy": "eea87abe1c81c757aa126257e6e73e4cdc1166823170785bda546607d9b9a51d"
+  },
+  "rollback_instructions": "Set CATALOG_VERSION=v2 (or unset/run rollback_v3_to_v2.sql) to revert cleanly without affecting Benchmark V2."
+}

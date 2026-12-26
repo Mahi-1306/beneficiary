@@ -9,10 +9,31 @@ import java.util.List;
 public record WorkflowDetailsResponse(
         BeneficiaryWorkflow workflow,
         List<GovernmentScheme> recommendedSchemes,
-        GovernmentScheme selectedScheme
+        GovernmentScheme selectedScheme,
+        List<RecommendationExplanation> recommendationExplanations,
+        String retrievalStatus,
+        List<GovernmentScheme> primarySchemes,
+        List<GovernmentScheme> alternativeSchemes,
+        List<String> clarificationQuestions
 ) {
     public WorkflowDetailsResponse(BeneficiaryWorkflow workflow, List<GovernmentScheme> recommendedSchemes) {
-        this(workflow, recommendedSchemes, null);
+        this(workflow, recommendedSchemes, null, null, null, null, null, null);
+    }
+
+    public WorkflowDetailsResponse(
+            BeneficiaryWorkflow workflow,
+            List<GovernmentScheme> recommendedSchemes,
+            GovernmentScheme selectedScheme
+    ) {
+        this(workflow, recommendedSchemes, selectedScheme, null, null, null, null, null);
+    }
+
+    public WorkflowDetailsResponse(
+            BeneficiaryWorkflow workflow,
+            List<GovernmentScheme> recommendedSchemes,
+            GovernmentScheme selectedScheme,
+            List<RecommendationExplanation> recommendationExplanations
+    ) {
+        this(workflow, recommendedSchemes, selectedScheme, recommendationExplanations, null, null, null, null);
     }
 }
-

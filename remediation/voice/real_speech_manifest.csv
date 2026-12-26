@@ -1,0 +1,3 @@
+sample_id,audio_path,language,condition,reference_text,typed_english_reference,expected_category,expected_attributes
+# Example template row (commented or missing file skipped cleanly; never fabricates metrics):
+# REAL_EN_01,remediation/voice/audio/real_en_01.wav,en,Laptop mic / Clean / Normal speed,I am an undergraduate college student in Tamil Nadu looking for scholarship,I am an undergraduate college student in Tamil Nadu looking for scholarship,Education,tamil nadu|student|scholarship

@@ -25,11 +25,16 @@ public class GeminiIntentService {
 
     private static final String PROMPT_TEMPLATE = """
             You are a government scheme classification assistant.
-            Given a beneficiary's stated need, extract the intent as JSON with exactly these fields:
-            - category: one of "Education", "Healthcare", "Social Welfare", "Agriculture", "GENERAL"
+            Given a beneficiary's stated need, extract the intent as JSON with these fields:
+            - category: one of "Education", "Agriculture", "Healthcare", "Social Welfare", "Skills & Employment", "Business & Entrepreneurship", "Housing & Shelter", "Women and Child", "GENERAL"
+            - subIntent: concise fine-grained tag such as "OVERSEAS_EDUCATION", "DOMESTIC_EDUCATION", "EDUCATION_LOAN", "CROP_INSURANCE", "AGRI_EQUIPMENT_SUBSIDY", "OLD_AGE_PENSION", "DISABILITY_PENSION", "MATERNITY_ASSISTANCE", "HEALTH_INSURANCE", "BUSINESS_LOAN", "EMPLOYMENT_TRAINING", "HOUSING_ASSISTANCE", or "GENERAL"
             - beneficiaryType: one of "STUDENT", "FARMER", "WOMAN", "SENIOR_CITIZEN", "GENERAL"
-            - benefitType: one of "FINANCIAL_ASSISTANCE", "HEALTHCARE_SUPPORT", "SUBSIDY", "GENERAL_SUPPORT"
-            - keywords: a JSON array of 2–5 lowercase relevant keywords
+            - applicantType: one of "STUDENT", "FARMER", "EMPLOYEE", "RESEARCHER", "EDUCATIONAL_INSTITUTION", "NGO_ORGANIZATION", "BUSINESS_ENTERPRISE", "INDIVIDUAL_CITIZEN", "GENERAL"
+            - benefitType: one of "SCHOLARSHIP", "EDUCATION_LOAN", "FINANCIAL_ASSISTANCE", "HEALTHCARE_SUPPORT", "SUBSIDY", "PENSION", "SKILL_TRAINING", "GENERAL_SUPPORT"
+            - targetActivity: short snake_case activity (e.g. "STUDY_ABROAD", "DOMESTIC_STUDY", "CROP_LOSS_RELIEF")
+            - educationLevel: one of "SCHOOL", "DIPLOMA", "UNDERGRADUATE", "HIGHER_EDUCATION", "POSTGRADUATE", "DOCTORAL", "UNSPECIFIED"
+            - keywords: a JSON array of 3-8 lowercase relevant keywords
+            - explicitRequirements: a JSON array of explicit user constraints (do NOT guess missing attributes)
 
             Respond with ONLY the raw JSON object, no markdown, no explanation.
 
@@ -102,17 +107,43 @@ public class GeminiIntentService {
         }
 
         JsonNode intent = objectMapper.readTree(text);
-        String category      = stringOrDefault(intent, "category",      "GENERAL");
+        String category = stringOrDefault(intent, "category", "GENERAL");
+        String subIntent = stringOrDefault(intent, "subIntent", "GENERAL");
         String beneficiaryType = stringOrDefault(intent, "beneficiaryType", "GENERAL");
-        String benefitType   = stringOrDefault(intent, "benefitType",   "GENERAL_SUPPORT");
+        String applicantType = stringOrDefault(intent, "applicantType", "GENERAL");
+        String benefitType = stringOrDefault(intent, "benefitType", "GENERAL_SUPPORT");
+        String educationLevel = stringOrDefault(intent, "educationLevel", "UNSPECIFIED");
+        String targetActivity = stringOrDefault(intent, "targetActivity", "UNSPECIFIED");
 
         List<String> keywords = new ArrayList<>();
         JsonNode kw = intent.path("keywords");
         if (kw.isArray()) {
             kw.forEach(k -> keywords.add(k.asText().toLowerCase()));
         }
+        List<String> explicitReqs = new ArrayList<>();
+        JsonNode reqNode = intent.path("explicitRequirements");
+        if (reqNode.isArray()) {
+            reqNode.forEach(r -> explicitReqs.add(r.asText().toLowerCase()));
+        }
 
-        return new WorkflowIntent(category, beneficiaryType, benefitType, keywords);
+        return new WorkflowIntent(
+                category,
+                subIntent,
+                beneficiaryType,
+                applicantType,
+                "UNSPECIFIED",
+                benefitType,
+                "UNSPECIFIED",
+                "GENERAL".equalsIgnoreCase(beneficiaryType) ? "UNSPECIFIED" : beneficiaryType,
+                educationLevel,
+                targetActivity,
+                "CLEAR",
+                keywords,
+                explicitReqs,
+                List.of(),
+                List.of(),
+                List.of()
+        );
     }
 
     private static String stringOrDefault(JsonNode node, String field, String defaultValue) {

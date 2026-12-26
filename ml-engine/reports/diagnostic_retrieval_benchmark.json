@@ -1,0 +1,1232 @@
+{
+  "labelProvenance": "DIAGNOSTIC_CURATED_GOLD (audited against schemes_cache.csv; separate from human 500-pair ground truth)",
+  "catalogCount": 4703,
+  "summary": {
+    "1_Baseline_Lexical": {
+      "queries": 11,
+      "meanPrecisionAt5": 0.2545,
+      "meanRecallAt5": 0.3121,
+      "meanNdcgAt5": 0.3446,
+      "meanMrr": 0.5076,
+      "meanConstraintViolationRate": 0.3818,
+      "meanJurisdictionViolationRate": 0.0,
+      "meanLatencyMs": 140.91
+    },
+    "2_Baseline_Semantic_GlobalAcc": {
+      "queries": 11,
+      "meanPrecisionAt5": 0.3273,
+      "meanRecallAt5": 0.4212,
+      "meanNdcgAt5": 0.3885,
+      "meanMrr": 0.553,
+      "meanConstraintViolationRate": 0.2545,
+      "meanJurisdictionViolationRate": 0.0,
+      "meanLatencyMs": 36.05
+    },
+    "3_Baseline_Hybrid_PreFix": {
+      "queries": 11,
+      "meanPrecisionAt5": 0.3273,
+      "meanRecallAt5": 0.4212,
+      "meanNdcgAt5": 0.3885,
+      "meanMrr": 0.553,
+      "meanConstraintViolationRate": 0.2545,
+      "meanJurisdictionViolationRate": 0.0,
+      "meanLatencyMs": 177.07
+    },
+    "4_Improved_FineGrained_Hybrid": {
+      "queries": 11,
+      "meanPrecisionAt5": 0.5697,
+      "meanRecallAt5": 0.6848,
+      "meanNdcgAt5": 0.6389,
+      "meanMrr": 0.7879,
+      "meanConstraintViolationRate": 0.0,
+      "meanJurisdictionViolationRate": 0.0,
+      "meanLatencyMs": 99.05
+    }
+  },
+  "perQuery": [
+    {
+      "queryId": "EDU_OVERSEAS_TN",
+      "domain": "Education",
+      "system": "1_Baseline_Lexical",
+      "precisionAt5": 0.0,
+      "recallAt5": 0.0,
+      "ndcgAt5": 0.0,
+      "mrr": 0.0,
+      "constraintViolationRate": 1.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 214.55060000062076,
+      "top5Ids": [
+        3771,
+        4693,
+        3926,
+        4125,
+        2531
+      ],
+      "top5Names": [
+        "Scheme for Meritorious Students to Pursue Higher Secondary Education in the Best Schools of Tamil Nadu",
+        "National Scholarship Scheme",
+        "Scholarship (Above VIII Standard) - Tamil Nadu",
+        "Special Education - Tamil Nadu",
+        "Moovalur Ramamirtham Ammaiyar Higher Education Assurance Scheme"
+      ]
+    },
+    {
+      "queryId": "EDU_OVERSEAS_TN",
+      "domain": "Education",
+      "system": "2_Baseline_Semantic_GlobalAcc",
+      "precisionAt5": 0.0,
+      "recallAt5": 0.0,
+      "ndcgAt5": 0.0,
+      "mrr": 0.0,
+      "constraintViolationRate": 1.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 91.92720000010013,
+      "top5Ids": [
+        3963,
+        2864,
+        4228,
+        1473,
+        3183
+      ],
+      "top5Names": [
+        "Scholarships to Students Studying in Central Government Institution like IIT, IIM, IIIT, NIT and Central Universities",
+        "National Scholarship For Post Graduate Studies",
+        "Study in India Programme",
+        "Free Education Scholarship for Three-Year Diploma (Polytechnic Courses)",
+        "Post Graduate Scholarship for University Rank Holders Scheme"
+      ]
+    },
+    {
+      "queryId": "EDU_OVERSEAS_TN",
+      "domain": "Education",
+      "system": "3_Baseline_Hybrid_PreFix",
+      "precisionAt5": 0.0,
+      "recallAt5": 0.0,
+      "ndcgAt5": 0.0,
+      "mrr": 0.0,
+      "constraintViolationRate": 1.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 306.6381000007823,
+      "top5Ids": [
+        3963,
+        2864,
+        4228,
+        1473,
+        3183
+      ],
+      "top5Names": [
+        "Scholarships to Students Studying in Central Government Institution like IIT, IIM, IIIT, NIT and Central Universities",
+        "National Scholarship For Post Graduate Studies",
+        "Study in India Programme",
+        "Free Education Scholarship for Three-Year Diploma (Polytechnic Courses)",
+        "Post Graduate Scholarship for University Rank Holders Scheme"
+      ]
+    },
+    {
+      "queryId": "EDU_OVERSEAS_TN",
+      "domain": "Education",
+      "system": "4_Improved_FineGrained_Hybrid",
+      "precisionAt5": 0.6,
+      "recallAt5": 0.6,
+      "ndcgAt5": 0.7322342245590217,
+      "mrr": 1.0,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 472.3946000003707,
+      "top5Ids": [
+        2851,
+        2850,
+        1798,
+        3991,
+        3011
+      ],
+      "top5Names": [
+        "National Overseas Scholarship For Scheduled Tribes (ST) Students",
+        "National Overseas Scholarship For Scheduled Caste Etc. Candidates",
+        "INAE Travel Grant Scheme for Engineering Students from IITs/NITs/Govt. Approved Engineering Colleges/Institutions other than AICTE",
+        "SERB International Research Experience",
+        "Padho Pardesh"
+      ]
+    },
+    {
+      "queryId": "EDU_LOAN_TN",
+      "domain": "Education",
+      "system": "1_Baseline_Lexical",
+      "precisionAt5": 0.0,
+      "recallAt5": 0.0,
+      "ndcgAt5": 0.0,
+      "mrr": 0.0,
+      "constraintViolationRate": 1.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 209.53240000017104,
+      "top5Ids": [
+        3771,
+        4693,
+        4125,
+        2531,
+        3926
+      ],
+      "top5Names": [
+        "Scheme for Meritorious Students to Pursue Higher Secondary Education in the Best Schools of Tamil Nadu",
+        "National Scholarship Scheme",
+        "Special Education - Tamil Nadu",
+        "Moovalur Ramamirtham Ammaiyar Higher Education Assurance Scheme",
+        "Scholarship (Above VIII Standard) - Tamil Nadu"
+      ]
+    },
+    {
+      "queryId": "EDU_LOAN_TN",
+      "domain": "Education",
+      "system": "2_Baseline_Semantic_GlobalAcc",
+      "precisionAt5": 0.4,
+      "recallAt5": 0.4,
+      "ndcgAt5": 0.2772734273550483,
+      "mrr": 0.25,
+      "constraintViolationRate": 0.4,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 87.59960000043066,
+      "top5Ids": [
+        2254,
+        3963,
+        1473,
+        1123,
+        1031
+      ],
+      "top5Names": [
+        "Loan Based Schemes For Safai Karamchari - Education Loan",
+        "Scholarships to Students Studying in Central Government Institution like IIT, IIM, IIIT, NIT and Central Universities",
+        "Free Education Scholarship for Three-Year Diploma (Polytechnic Courses)",
+        "Education Loan Scheme",
+        "Dr Ambedkar Central Sector Scheme of Interest Subsidy on Educational Loans for Overseas Studies for Other Backward Classes (OBCs) and Economically Backward Classes (EBCs)"
+      ]
+    },
+    {
+      "queryId": "EDU_LOAN_TN",
+      "domain": "Education",
+      "system": "3_Baseline_Hybrid_PreFix",
+      "precisionAt5": 0.4,
+      "recallAt5": 0.4,
+      "ndcgAt5": 0.2772734273550483,
+      "mrr": 0.25,
+      "constraintViolationRate": 0.4,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 297.36770000090473,
+      "top5Ids": [
+        2254,
+        3963,
+        1473,
+        1123,
+        1031
+      ],
+      "top5Names": [
+        "Loan Based Schemes For Safai Karamchari - Education Loan",
+        "Scholarships to Students Studying in Central Government Institution like IIT, IIM, IIIT, NIT and Central Universities",
+        "Free Education Scholarship for Three-Year Diploma (Polytechnic Courses)",
+        "Education Loan Scheme",
+        "Dr Ambedkar Central Sector Scheme of Interest Subsidy on Educational Loans for Overseas Studies for Other Backward Classes (OBCs) and Economically Backward Classes (EBCs)"
+      ]
+    },
+    {
+      "queryId": "EDU_LOAN_TN",
+      "domain": "Education",
+      "system": "4_Improved_FineGrained_Hybrid",
+      "precisionAt5": 0.6,
+      "recallAt5": 0.6,
+      "ndcgAt5": 0.639945385422766,
+      "mrr": 1.0,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 87.18619999945076,
+      "top5Ids": [
+        1031,
+        2254,
+        1123,
+        3280,
+        1125
+      ],
+      "top5Names": [
+        "Dr Ambedkar Central Sector Scheme of Interest Subsidy on Educational Loans for Overseas Studies for Other Backward Classes (OBCs) and Economically Backward Classes (EBCs)",
+        "Loan Based Schemes For Safai Karamchari - Education Loan",
+        "Education Loan Scheme",
+        "Pradhan Mantri Uchchatar Shiksha Protsahan Yojana: Central Sector Interest Subsidy Scheme",
+        "Education Loan Scheme (NSFDC)"
+      ]
+    },
+    {
+      "queryId": "AGRI_CROP_INS_TN",
+      "domain": "Agriculture",
+      "system": "1_Baseline_Lexical",
+      "precisionAt5": 0.2,
+      "recallAt5": 0.5,
+      "ndcgAt5": 0.6131471927654584,
+      "mrr": 1.0,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 133.85250000010274,
+      "top5Ids": [
+        4699,
+        717,
+        1551,
+        4696,
+        4697
+      ],
+      "top5Names": [
+        "Crop Insurance Scheme (PMFBY) - Tamil Nadu",
+        "Chief Minister’s Comprehensive Health Insurance Scheme - Tamil Nadu",
+        "Generator Subsidy-Tamil Nadu",
+        "Chief Minister's Uzhavar Pathukappu Thittam - Tamil Nadu",
+        "Tamil Nadu Mission for Sustainable Dry Land Development (TNMSDD)"
+      ]
+    },
+    {
+      "queryId": "AGRI_CROP_INS_TN",
+      "domain": "Agriculture",
+      "system": "2_Baseline_Semantic_GlobalAcc",
+      "precisionAt5": 0.2,
+      "recallAt5": 0.5,
+      "ndcgAt5": 0.6131471927654584,
+      "mrr": 1.0,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 22.64279999963037,
+      "top5Ids": [
+        4699,
+        2781,
+        3445,
+        985,
+        4695
+      ],
+      "top5Names": [
+        "Crop Insurance Scheme (PMFBY) - Tamil Nadu",
+        "National Agriculture Insurance Scheme",
+        "Quality Paddy Seed Distribution",
+        "Distribution of Manually Operated Plant Protection Equipment",
+        "Kuruvai Special Package - 2026"
+      ]
+    },
+    {
+      "queryId": "AGRI_CROP_INS_TN",
+      "domain": "Agriculture",
+      "system": "3_Baseline_Hybrid_PreFix",
+      "precisionAt5": 0.2,
+      "recallAt5": 0.5,
+      "ndcgAt5": 0.6131471927654584,
+      "mrr": 1.0,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 156.57939999982773,
+      "top5Ids": [
+        4699,
+        2781,
+        3445,
+        985,
+        4695
+      ],
+      "top5Names": [
+        "Crop Insurance Scheme (PMFBY) - Tamil Nadu",
+        "National Agriculture Insurance Scheme",
+        "Quality Paddy Seed Distribution",
+        "Distribution of Manually Operated Plant Protection Equipment",
+        "Kuruvai Special Package - 2026"
+      ]
+    },
+    {
+      "queryId": "AGRI_CROP_INS_TN",
+      "domain": "Agriculture",
+      "system": "4_Improved_FineGrained_Hybrid",
+      "precisionAt5": 0.6666666666666666,
+      "recallAt5": 1.0,
+      "ndcgAt5": 0.9197207891481876,
+      "mrr": 1.0,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 3.0,
+      "latencyMs": 58.85110000053828,
+      "top5Ids": [
+        4699,
+        2781,
+        3228
+      ],
+      "top5Names": [
+        "Crop Insurance Scheme (PMFBY) - Tamil Nadu",
+        "National Agriculture Insurance Scheme",
+        "Pradhan Mantri Fasal Bima Yojna (PMFBY)"
+      ]
+    },
+    {
+      "queryId": "AGRI_TRACTOR_TN",
+      "domain": "Agriculture",
+      "system": "1_Baseline_Lexical",
+      "precisionAt5": 0.0,
+      "recallAt5": 0.0,
+      "ndcgAt5": 0.0,
+      "mrr": 0.0,
+      "constraintViolationRate": 1.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 99.42499999942811,
+      "top5Ids": [
+        4696,
+        4697,
+        4698,
+        4699,
+        1551
+      ],
+      "top5Names": [
+        "Chief Minister's Uzhavar Pathukappu Thittam - Tamil Nadu",
+        "Tamil Nadu Mission for Sustainable Dry Land Development (TNMSDD)",
+        "Collective Farming - Tamil Nadu",
+        "Crop Insurance Scheme (PMFBY) - Tamil Nadu",
+        "Generator Subsidy-Tamil Nadu"
+      ]
+    },
+    {
+      "queryId": "AGRI_TRACTOR_TN",
+      "domain": "Agriculture",
+      "system": "2_Baseline_Semantic_GlobalAcc",
+      "precisionAt5": 0.2,
+      "recallAt5": 0.5,
+      "ndcgAt5": 0.3868528072345416,
+      "mrr": 0.5,
+      "constraintViolationRate": 0.4,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 23.047000000588014,
+      "top5Ids": [
+        985,
+        3336,
+        1226,
+        281,
+        4234
+      ],
+      "top5Names": [
+        "Distribution of Manually Operated Plant Protection Equipment",
+        "Primary Cooperative Agriculture and Rural Development Bank: For Tractor Purchase",
+        "Farmers Training",
+        "Animal Husbandry",
+        "Sub-mission On Agriculture Mechanization"
+      ]
+    },
+    {
+      "queryId": "AGRI_TRACTOR_TN",
+      "domain": "Agriculture",
+      "system": "3_Baseline_Hybrid_PreFix",
+      "precisionAt5": 0.2,
+      "recallAt5": 0.5,
+      "ndcgAt5": 0.3868528072345416,
+      "mrr": 0.5,
+      "constraintViolationRate": 0.4,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 122.56170000000566,
+      "top5Ids": [
+        985,
+        3336,
+        1226,
+        281,
+        4234
+      ],
+      "top5Names": [
+        "Distribution of Manually Operated Plant Protection Equipment",
+        "Primary Cooperative Agriculture and Rural Development Bank: For Tractor Purchase",
+        "Farmers Training",
+        "Animal Husbandry",
+        "Sub-mission On Agriculture Mechanization"
+      ]
+    },
+    {
+      "queryId": "AGRI_TRACTOR_TN",
+      "domain": "Agriculture",
+      "system": "4_Improved_FineGrained_Hybrid",
+      "precisionAt5": 0.2,
+      "recallAt5": 0.5,
+      "ndcgAt5": 0.3868528072345416,
+      "mrr": 0.5,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 75.49789999939094,
+      "top5Ids": [
+        985,
+        3336,
+        1225,
+        4234,
+        214
+      ],
+      "top5Names": [
+        "Distribution of Manually Operated Plant Protection Equipment",
+        "Primary Cooperative Agriculture and Rural Development Bank: For Tractor Purchase",
+        "Farmers Interest Group (FIG)",
+        "Sub-mission On Agriculture Mechanization",
+        "Agri-Clinics And Agri-Business Centres Scheme"
+      ]
+    },
+    {
+      "queryId": "HEALTH_MATERNITY_TN",
+      "domain": "Healthcare",
+      "system": "1_Baseline_Lexical",
+      "precisionAt5": 0.0,
+      "recallAt5": 0.0,
+      "ndcgAt5": 0.0,
+      "mrr": 0.0,
+      "constraintViolationRate": 1.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 115.23010000018985,
+      "top5Ids": [
+        1604,
+        752,
+        2950,
+        1854,
+        1874
+      ],
+      "top5Names": [
+        "Government Service Home - Tamil Nadu",
+        "Child Adoption - Tamil Nadu",
+        "Old Age Homes - Tamil Nadu",
+        "Indira Gandhi National Disability Pension Scheme - Tamil Nadu",
+        "Indira Gandhi National Widow Pension Scheme - Tamil Nadu"
+      ]
+    },
+    {
+      "queryId": "HEALTH_MATERNITY_TN",
+      "domain": "Healthcare",
+      "system": "2_Baseline_Semantic_GlobalAcc",
+      "precisionAt5": 0.4,
+      "recallAt5": 0.5,
+      "ndcgAt5": 0.23320040314347346,
+      "mrr": 0.25,
+      "constraintViolationRate": 0.6,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 21.745100000771345,
+      "top5Ids": [
+        348,
+        349,
+        752,
+        1008,
+        2046
+      ],
+      "top5Names": [
+        "Assistance For Delivery / Miscarriage Of Pregnancy / Termination Of Pregnancy To Female Differently Abled Person",
+        "Assistance for Delivery of a Child or the Miscarriage of Pregnancy or the Termination of Pregnancy",
+        "Child Adoption - Tamil Nadu",
+        "District Central Cooperative Banks and through its Branches: For Maternity Loan through Self Help Groups",
+        "Janani Suraksha Yojana (JSY)"
+      ]
+    },
+    {
+      "queryId": "HEALTH_MATERNITY_TN",
+      "domain": "Healthcare",
+      "system": "3_Baseline_Hybrid_PreFix",
+      "precisionAt5": 0.4,
+      "recallAt5": 0.5,
+      "ndcgAt5": 0.23320040314347346,
+      "mrr": 0.25,
+      "constraintViolationRate": 0.6,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 137.0825000012701,
+      "top5Ids": [
+        348,
+        349,
+        752,
+        1008,
+        2046
+      ],
+      "top5Names": [
+        "Assistance For Delivery / Miscarriage Of Pregnancy / Termination Of Pregnancy To Female Differently Abled Person",
+        "Assistance for Delivery of a Child or the Miscarriage of Pregnancy or the Termination of Pregnancy",
+        "Child Adoption - Tamil Nadu",
+        "District Central Cooperative Banks and through its Branches: For Maternity Loan through Self Help Groups",
+        "Janani Suraksha Yojana (JSY)"
+      ]
+    },
+    {
+      "queryId": "HEALTH_MATERNITY_TN",
+      "domain": "Healthcare",
+      "system": "4_Improved_FineGrained_Hybrid",
+      "precisionAt5": 0.8,
+      "recallAt5": 1.0,
+      "ndcgAt5": 0.7833815686333752,
+      "mrr": 1.0,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 46.08840000037162,
+      "top5Ids": [
+        1008,
+        2046,
+        4296,
+        2044,
+        3246
+      ],
+      "top5Names": [
+        "District Central Cooperative Banks and through its Branches: For Maternity Loan through Self Help Groups",
+        "Janani Suraksha Yojana (JSY)",
+        "Surakshit Matritva Aashwasan Yojana",
+        "Janani Shishu Suraksha Karyakram",
+        "Pradhan Mantri Matru Vandana Yojana"
+      ]
+    },
+    {
+      "queryId": "HEALTH_INSURANCE_TN",
+      "domain": "Healthcare",
+      "system": "1_Baseline_Lexical",
+      "precisionAt5": 0.4,
+      "recallAt5": 0.4,
+      "ndcgAt5": 0.5575053277365711,
+      "mrr": 1.0,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 168.54030000013154,
+      "top5Ids": [
+        717,
+        4699,
+        716,
+        752,
+        4498
+      ],
+      "top5Names": [
+        "Chief Minister’s Comprehensive Health Insurance Scheme - Tamil Nadu",
+        "Crop Insurance Scheme (PMFBY) - Tamil Nadu",
+        "Chief Minister's Comprehensive Health Insurance Scheme",
+        "Child Adoption - Tamil Nadu",
+        "Unemployment Assistance Scheme - Tamil Nadu"
+      ]
+    },
+    {
+      "queryId": "HEALTH_INSURANCE_TN",
+      "domain": "Healthcare",
+      "system": "2_Baseline_Semantic_GlobalAcc",
+      "precisionAt5": 0.4,
+      "recallAt5": 0.4,
+      "ndcgAt5": 0.6061680178534538,
+      "mrr": 1.0,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 28.19069999986823,
+      "top5Ids": [
+        4694,
+        717,
+        1737,
+        2950,
+        1283
+      ],
+      "top5Names": [
+        "Ayushman Bharat Pradhan Mantri Jan Arogya Yojana",
+        "Chief Minister’s Comprehensive Health Insurance Scheme - Tamil Nadu",
+        "Health Minister’s Discretionary Grant",
+        "Old Age Homes - Tamil Nadu",
+        "Financial Assistance for Medical Treatment of Journalists"
+      ]
+    },
+    {
+      "queryId": "HEALTH_INSURANCE_TN",
+      "domain": "Healthcare",
+      "system": "3_Baseline_Hybrid_PreFix",
+      "precisionAt5": 0.4,
+      "recallAt5": 0.4,
+      "ndcgAt5": 0.6061680178534538,
+      "mrr": 1.0,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 196.82230000034906,
+      "top5Ids": [
+        4694,
+        717,
+        1737,
+        2950,
+        1283
+      ],
+      "top5Names": [
+        "Ayushman Bharat Pradhan Mantri Jan Arogya Yojana",
+        "Chief Minister’s Comprehensive Health Insurance Scheme - Tamil Nadu",
+        "Health Minister’s Discretionary Grant",
+        "Old Age Homes - Tamil Nadu",
+        "Financial Assistance for Medical Treatment of Journalists"
+      ]
+    },
+    {
+      "queryId": "HEALTH_INSURANCE_TN",
+      "domain": "Healthcare",
+      "system": "4_Improved_FineGrained_Hybrid",
+      "precisionAt5": 0.6,
+      "recallAt5": 0.6,
+      "ndcgAt5": 0.6595245679994904,
+      "mrr": 1.0,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 67.82550000025367,
+      "top5Ids": [
+        717,
+        4694,
+        2950,
+        2911,
+        1604
+      ],
+      "top5Names": [
+        "Chief Minister’s Comprehensive Health Insurance Scheme - Tamil Nadu",
+        "Ayushman Bharat Pradhan Mantri Jan Arogya Yojana",
+        "Old Age Homes - Tamil Nadu",
+        "Niramaya Health Insurance Scheme",
+        "Government Service Home - Tamil Nadu"
+      ]
+    },
+    {
+      "queryId": "DISABILITY_PENSION_TN",
+      "domain": "Disability",
+      "system": "1_Baseline_Lexical",
+      "precisionAt5": 1.0,
+      "recallAt5": 1.0,
+      "ndcgAt5": 1.0,
+      "mrr": 1.0,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 108.52750000049127,
+      "top5Ids": [
+        4701,
+        1854,
+        4702,
+        912,
+        943
+      ],
+      "top5Names": [
+        "Differently Abled Pension Scheme (DAPS) - Tamil Nadu",
+        "Indira Gandhi National Disability Pension Scheme - Tamil Nadu",
+        "Indira Gandhi National Disability Pension Scheme (IGNDPS) - Tamil Nadu",
+        "Destitute Differently Abled Pension Scheme",
+        "Differently Abled Pension Scheme"
+      ]
+    },
+    {
+      "queryId": "DISABILITY_PENSION_TN",
+      "domain": "Disability",
+      "system": "2_Baseline_Semantic_GlobalAcc",
+      "precisionAt5": 0.6,
+      "recallAt5": 0.6,
+      "ndcgAt5": 0.6164336326286645,
+      "mrr": 1.0,
+      "constraintViolationRate": 0.2,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 17.983199999434873,
+      "top5Ids": [
+        4701,
+        3075,
+        1600,
+        1854,
+        912
+      ],
+      "top5Names": [
+        "Differently Abled Pension Scheme (DAPS) - Tamil Nadu",
+        "Pension Scheme for Destitute Transgender",
+        "Government Institute for the Mentally Retarded - Tamil Nadu",
+        "Indira Gandhi National Disability Pension Scheme - Tamil Nadu",
+        "Destitute Differently Abled Pension Scheme"
+      ]
+    },
+    {
+      "queryId": "DISABILITY_PENSION_TN",
+      "domain": "Disability",
+      "system": "3_Baseline_Hybrid_PreFix",
+      "precisionAt5": 0.6,
+      "recallAt5": 0.6,
+      "ndcgAt5": 0.6164336326286645,
+      "mrr": 1.0,
+      "constraintViolationRate": 0.2,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 126.59850000000006,
+      "top5Ids": [
+        4701,
+        3075,
+        1600,
+        1854,
+        912
+      ],
+      "top5Names": [
+        "Differently Abled Pension Scheme (DAPS) - Tamil Nadu",
+        "Pension Scheme for Destitute Transgender",
+        "Government Institute for the Mentally Retarded - Tamil Nadu",
+        "Indira Gandhi National Disability Pension Scheme - Tamil Nadu",
+        "Destitute Differently Abled Pension Scheme"
+      ]
+    },
+    {
+      "queryId": "DISABILITY_PENSION_TN",
+      "domain": "Disability",
+      "system": "4_Improved_FineGrained_Hybrid",
+      "precisionAt5": 1.0,
+      "recallAt5": 1.0,
+      "ndcgAt5": 1.0,
+      "mrr": 1.0,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 48.365100000410166,
+      "top5Ids": [
+        4701,
+        1854,
+        4702,
+        912,
+        943
+      ],
+      "top5Names": [
+        "Differently Abled Pension Scheme (DAPS) - Tamil Nadu",
+        "Indira Gandhi National Disability Pension Scheme - Tamil Nadu",
+        "Indira Gandhi National Disability Pension Scheme (IGNDPS) - Tamil Nadu",
+        "Destitute Differently Abled Pension Scheme",
+        "Differently Abled Pension Scheme"
+      ]
+    },
+    {
+      "queryId": "OLD_AGE_PENSION_TN",
+      "domain": "Pension",
+      "system": "1_Baseline_Lexical",
+      "precisionAt5": 0.6,
+      "recallAt5": 0.75,
+      "ndcgAt5": 0.8048099750039491,
+      "mrr": 1.0,
+      "constraintViolationRate": 0.2,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 101.20100000040111,
+      "top5Ids": [
+        1862,
+        4700,
+        2950,
+        2958,
+        1854
+      ],
+      "top5Names": [
+        "Indira Gandhi National Old Age Pension Scheme -Tamil Nadu",
+        "Indira Gandhi National Old Age Pension Scheme (IGNOAPS) - Tamil Nadu",
+        "Old Age Homes - Tamil Nadu",
+        "Old Age Pension Scheme under Chief  Minister’s Uzhavar Padhukappu Thittam",
+        "Indira Gandhi National Disability Pension Scheme - Tamil Nadu"
+      ]
+    },
+    {
+      "queryId": "OLD_AGE_PENSION_TN",
+      "domain": "Pension",
+      "system": "2_Baseline_Semantic_GlobalAcc",
+      "precisionAt5": 0.6,
+      "recallAt5": 0.75,
+      "ndcgAt5": 0.75369761125927,
+      "mrr": 1.0,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 20.78059999985271,
+      "top5Ids": [
+        4700,
+        2950,
+        2939,
+        1862,
+        3075
+      ],
+      "top5Names": [
+        "Indira Gandhi National Old Age Pension Scheme (IGNOAPS) - Tamil Nadu",
+        "Old Age Homes - Tamil Nadu",
+        "NSAP - Indira Gandhi National Old Age Pension Scheme",
+        "Indira Gandhi National Old Age Pension Scheme -Tamil Nadu",
+        "Pension Scheme for Destitute Transgender"
+      ]
+    },
+    {
+      "queryId": "OLD_AGE_PENSION_TN",
+      "domain": "Pension",
+      "system": "3_Baseline_Hybrid_PreFix",
+      "precisionAt5": 0.6,
+      "recallAt5": 0.75,
+      "ndcgAt5": 0.75369761125927,
+      "mrr": 1.0,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 122.08840000039345,
+      "top5Ids": [
+        4700,
+        2950,
+        2939,
+        1862,
+        3075
+      ],
+      "top5Names": [
+        "Indira Gandhi National Old Age Pension Scheme (IGNOAPS) - Tamil Nadu",
+        "Old Age Homes - Tamil Nadu",
+        "NSAP - Indira Gandhi National Old Age Pension Scheme",
+        "Indira Gandhi National Old Age Pension Scheme -Tamil Nadu",
+        "Pension Scheme for Destitute Transgender"
+      ]
+    },
+    {
+      "queryId": "OLD_AGE_PENSION_TN",
+      "domain": "Pension",
+      "system": "4_Improved_FineGrained_Hybrid",
+      "precisionAt5": 0.8,
+      "recallAt5": 1.0,
+      "ndcgAt5": 0.9047172294870752,
+      "mrr": 1.0,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 59.43479999950796,
+      "top5Ids": [
+        4700,
+        2950,
+        1862,
+        2939,
+        2958
+      ],
+      "top5Names": [
+        "Indira Gandhi National Old Age Pension Scheme (IGNOAPS) - Tamil Nadu",
+        "Old Age Homes - Tamil Nadu",
+        "Indira Gandhi National Old Age Pension Scheme -Tamil Nadu",
+        "NSAP - Indira Gandhi National Old Age Pension Scheme",
+        "Old Age Pension Scheme under Chief  Minister’s Uzhavar Padhukappu Thittam"
+      ]
+    },
+    {
+      "queryId": "SKILL_TRAINING_TN",
+      "domain": "Employment",
+      "system": "1_Baseline_Lexical",
+      "precisionAt5": 0.2,
+      "recallAt5": 0.2,
+      "ndcgAt5": 0.14606834984270647,
+      "mrr": 0.25,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 127.02489999992395,
+      "top5Ids": [
+        2754,
+        4498,
+        1600,
+        2552,
+        4125
+      ],
+      "top5Names": [
+        "Multimedia Training - Tamil Nadu",
+        "Unemployment Assistance Scheme - Tamil Nadu",
+        "Government Institute for the Mentally Retarded - Tamil Nadu",
+        "Msme Skill Training And Employment Scheme",
+        "Special Education - Tamil Nadu"
+      ]
+    },
+    {
+      "queryId": "SKILL_TRAINING_TN",
+      "domain": "Employment",
+      "system": "2_Baseline_Semantic_GlobalAcc",
+      "precisionAt5": 0.4,
+      "recallAt5": 0.4,
+      "ndcgAt5": 0.3007851801491499,
+      "mrr": 0.3333333333333333,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 22.003299999596493,
+      "top5Ids": [
+        4498,
+        843,
+        2552,
+        4491,
+        2861
+      ],
+      "top5Names": [
+        "Unemployment Assistance Scheme - Tamil Nadu",
+        "Craftsmen Training Scheme",
+        "Msme Skill Training And Employment Scheme",
+        "Unemployed Youth Employment Generation Programme",
+        "National Scheme of Apprenticeship Training"
+      ]
+    },
+    {
+      "queryId": "SKILL_TRAINING_TN",
+      "domain": "Employment",
+      "system": "3_Baseline_Hybrid_PreFix",
+      "precisionAt5": 0.4,
+      "recallAt5": 0.4,
+      "ndcgAt5": 0.3007851801491499,
+      "mrr": 0.3333333333333333,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 149.11549999942508,
+      "top5Ids": [
+        4498,
+        843,
+        2552,
+        4491,
+        2861
+      ],
+      "top5Names": [
+        "Unemployment Assistance Scheme - Tamil Nadu",
+        "Craftsmen Training Scheme",
+        "Msme Skill Training And Employment Scheme",
+        "Unemployed Youth Employment Generation Programme",
+        "National Scheme of Apprenticeship Training"
+      ]
+    },
+    {
+      "queryId": "SKILL_TRAINING_TN",
+      "domain": "Employment",
+      "system": "4_Improved_FineGrained_Hybrid",
+      "precisionAt5": 0.4,
+      "recallAt5": 0.4,
+      "ndcgAt5": 0.3600546145772341,
+      "mrr": 0.5,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 42.574099999910686,
+      "top5Ids": [
+        4498,
+        2552,
+        2754,
+        2861,
+        1600
+      ],
+      "top5Names": [
+        "Unemployment Assistance Scheme - Tamil Nadu",
+        "Msme Skill Training And Employment Scheme",
+        "Multimedia Training - Tamil Nadu",
+        "National Scheme of Apprenticeship Training",
+        "Government Institute for the Mentally Retarded - Tamil Nadu"
+      ]
+    },
+    {
+      "queryId": "BUSINESS_LOAN_TN",
+      "domain": "Business",
+      "system": "1_Baseline_Lexical",
+      "precisionAt5": 0.2,
+      "recallAt5": 0.3333333333333333,
+      "ndcgAt5": 0.2781491965442198,
+      "mrr": 0.3333333333333333,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 143.6825000000681,
+      "top5Ids": [
+        2898,
+        1010,
+        285,
+        1551,
+        1013
+      ],
+      "top5Names": [
+        "New Entrepreneur-cum-enterprise Development Scheme",
+        "District Central Cooperative Banks and through its Branches: For Revamped Micro Credit Loan for Women Vendors of Flower, Vegetable, Fruit etc.",
+        "Annal Ambedkar Business Champions Scheme",
+        "Generator Subsidy-Tamil Nadu",
+        "District Central Cooperative Banks and through its Branches: Small Road Transport Operators Loan (SRTO Loan)"
+      ]
+    },
+    {
+      "queryId": "BUSINESS_LOAN_TN",
+      "domain": "Business",
+      "system": "2_Baseline_Semantic_GlobalAcc",
+      "precisionAt5": 0.2,
+      "recallAt5": 0.3333333333333333,
+      "ndcgAt5": 0.23958467719708867,
+      "mrr": 0.25,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 32.0291999996698,
+      "top5Ids": [
+        2898,
+        1010,
+        4245,
+        285,
+        4239
+      ],
+      "top5Names": [
+        "New Entrepreneur-cum-enterprise Development Scheme",
+        "District Central Cooperative Banks and through its Branches: For Revamped Micro Credit Loan for Women Vendors of Flower, Vegetable, Fruit etc.",
+        "Subsidy for Fund Raising from SME Exchange",
+        "Annal Ambedkar Business Champions Scheme",
+        "Subsidy for Asset Creation for Intellectual Property: Patent Registration"
+      ]
+    },
+    {
+      "queryId": "BUSINESS_LOAN_TN",
+      "domain": "Business",
+      "system": "3_Baseline_Hybrid_PreFix",
+      "precisionAt5": 0.2,
+      "recallAt5": 0.3333333333333333,
+      "ndcgAt5": 0.23958467719708867,
+      "mrr": 0.25,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 175.8150999994541,
+      "top5Ids": [
+        2898,
+        1010,
+        4245,
+        285,
+        4239
+      ],
+      "top5Names": [
+        "New Entrepreneur-cum-enterprise Development Scheme",
+        "District Central Cooperative Banks and through its Branches: For Revamped Micro Credit Loan for Women Vendors of Flower, Vegetable, Fruit etc.",
+        "Subsidy for Fund Raising from SME Exchange",
+        "Annal Ambedkar Business Champions Scheme",
+        "Subsidy for Asset Creation for Intellectual Property: Patent Registration"
+      ]
+    },
+    {
+      "queryId": "BUSINESS_LOAN_TN",
+      "domain": "Business",
+      "system": "4_Improved_FineGrained_Hybrid",
+      "precisionAt5": 0.2,
+      "recallAt5": 0.3333333333333333,
+      "ndcgAt5": 0.2781491965442198,
+      "mrr": 0.3333333333333333,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 70.06560000081663,
+      "top5Ids": [
+        2898,
+        1010,
+        285,
+        518,
+        3229
+      ],
+      "top5Names": [
+        "New Entrepreneur-cum-enterprise Development Scheme",
+        "District Central Cooperative Banks and through its Branches: For Revamped Micro Credit Loan for Women Vendors of Flower, Vegetable, Fruit etc.",
+        "Annal Ambedkar Business Champions Scheme",
+        "Bank Loan Processing Fee Reimbursement Scheme",
+        "Pradhan Mantri Formalisation Of Micro Food Processing Enterprises"
+      ]
+    },
+    {
+      "queryId": "WOMEN_WIDOW_TN",
+      "domain": "Women Welfare",
+      "system": "1_Baseline_Lexical",
+      "precisionAt5": 0.2,
+      "recallAt5": 0.25,
+      "ndcgAt5": 0.3903800499921017,
+      "mrr": 1.0,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 128.41370000023744,
+      "top5Ids": [
+        1105,
+        1106,
+        1874,
+        1854,
+        1862
+      ],
+      "top5Names": [
+        "E.V.R. Maniammaiyar Ninaivu Marriage Assistance Scheme for Daughter’s of Poor Widows: Scheme-I",
+        "E.V.R. Maniammaiyar Ninaivu Marriage Assistance Scheme for Daughter’s of Poor Widows: Scheme-II",
+        "Indira Gandhi National Widow Pension Scheme - Tamil Nadu",
+        "Indira Gandhi National Disability Pension Scheme - Tamil Nadu",
+        "Indira Gandhi National Old Age Pension Scheme -Tamil Nadu"
+      ]
+    },
+    {
+      "queryId": "WOMEN_WIDOW_TN",
+      "domain": "Women Welfare",
+      "system": "2_Baseline_Semantic_GlobalAcc",
+      "precisionAt5": 0.2,
+      "recallAt5": 0.25,
+      "ndcgAt5": 0.24630238874072996,
+      "mrr": 0.5,
+      "constraintViolationRate": 0.2,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 28.562999999849126,
+      "top5Ids": [
+        1874,
+        913,
+        1106,
+        1872,
+        2367
+      ],
+      "top5Names": [
+        "Indira Gandhi National Widow Pension Scheme - Tamil Nadu",
+        "Destitute Widow Pension Scheme",
+        "E.V.R. Maniammaiyar Ninaivu Marriage Assistance Scheme for Daughter’s of Poor Widows: Scheme-II",
+        "Indira Gandhi National Widow Pension Scheme",
+        "Marriage Assistance"
+      ]
+    },
+    {
+      "queryId": "WOMEN_WIDOW_TN",
+      "domain": "Women Welfare",
+      "system": "3_Baseline_Hybrid_PreFix",
+      "precisionAt5": 0.2,
+      "recallAt5": 0.25,
+      "ndcgAt5": 0.24630238874072996,
+      "mrr": 0.5,
+      "constraintViolationRate": 0.2,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 157.1272000001045,
+      "top5Ids": [
+        1874,
+        913,
+        1106,
+        1872,
+        2367
+      ],
+      "top5Names": [
+        "Indira Gandhi National Widow Pension Scheme - Tamil Nadu",
+        "Destitute Widow Pension Scheme",
+        "E.V.R. Maniammaiyar Ninaivu Marriage Assistance Scheme for Daughter’s of Poor Widows: Scheme-II",
+        "Indira Gandhi National Widow Pension Scheme",
+        "Marriage Assistance"
+      ]
+    },
+    {
+      "queryId": "WOMEN_WIDOW_TN",
+      "domain": "Women Welfare",
+      "system": "4_Improved_FineGrained_Hybrid",
+      "precisionAt5": 0.4,
+      "recallAt5": 0.5,
+      "ndcgAt5": 0.36331756126716835,
+      "mrr": 0.3333333333333333,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 61.32049999996525,
+      "top5Ids": [
+        1874,
+        1106,
+        1105,
+        913,
+        1862
+      ],
+      "top5Names": [
+        "Indira Gandhi National Widow Pension Scheme - Tamil Nadu",
+        "E.V.R. Maniammaiyar Ninaivu Marriage Assistance Scheme for Daughter’s of Poor Widows: Scheme-II",
+        "E.V.R. Maniammaiyar Ninaivu Marriage Assistance Scheme for Daughter’s of Poor Widows: Scheme-I",
+        "Destitute Widow Pension Scheme",
+        "Indira Gandhi National Old Age Pension Scheme -Tamil Nadu"
+      ]
+    }
+  ]
+}

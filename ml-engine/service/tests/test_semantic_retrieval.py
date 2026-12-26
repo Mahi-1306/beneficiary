@@ -18,7 +18,11 @@ if str(ML_ENGINE_DIR) not in sys.path:
     sys.path.insert(0, str(ML_ENGINE_DIR))
 
 from service.app import app  # noqa: E402
-from service.config import SCHEMES_CACHE_PATH  # noqa: E402
+from service.config import (  # noqa: E402
+    SCHEMES_CACHE_PATH,
+    V2_SCHEME_EMBEDDINGS_PATH,
+    V2_SCHEMES_CACHE_PATH,
+)
 from service.retriever import SemanticRetriever  # noqa: E402
 
 
@@ -32,6 +36,7 @@ class TestSemanticRetrievalService(unittest.TestCase):
             .astype(int)
             .tolist()
         )
+        cls.expected_catalog_count = len(cls.valid_scheme_ids)
         cls._client_cm = TestClient(app)
         cls.client = cls._client_cm.__enter__()
 
@@ -44,7 +49,8 @@ class TestSemanticRetrievalService(unittest.TestCase):
         self.assertEqual(resp.status_code, 200)
         data = resp.json()
         self.assertEqual(data["status"], "UP")
-        self.assertEqual(data["embeddingCount"], 4703)
+        self.assertEqual(data["embeddingCount"], self.expected_catalog_count)
+        self.assertGreaterEqual(data["embeddingCount"], 4703)
         self.assertEqual(data["embeddingDimension"], 384)
         self.assertEqual(data["modelName"], "all-MiniLM-L6-v2")
         self.assertTrue(data["offlineLoaded"])
@@ -56,7 +62,7 @@ class TestSemanticRetrievalService(unittest.TestCase):
         )
         self.assertEqual(resp.status_code, 200)
         data = resp.json()
-        self.assertEqual(data["embeddingCount"], 4703)
+        self.assertEqual(data["embeddingCount"], self.expected_catalog_count)
         results = data["results"]
         self.assertEqual(len(results), 10)
 
@@ -128,7 +134,7 @@ class TestSemanticRetrievalService(unittest.TestCase):
              patch("service.retriever.SentenceTransformer", wraps=__import__("sentence_transformers").SentenceTransformer) as spy_st:
             retriever = SemanticRetriever()
             self.assertTrue(retriever.offline_loaded)
-            self.assertEqual(retriever.embedding_count, 4703)
+            self.assertEqual(retriever.embedding_count, self.expected_catalog_count)
             self.assertEqual(retriever.embedding_dimension, 384)
             spy_st.assert_called_once_with("all-MiniLM-L6-v2", local_files_only=True)
 
@@ -185,7 +191,24 @@ class TestSemanticRetrievalService(unittest.TestCase):
             self.assertEqual(resp.status_code, 200)
             data = resp.json()
             self.assertEqual(data["results"], [])
-            self.assertEqual(data["embeddingCount"], 4703)
+            self.assertEqual(data["embeddingCount"], self.expected_catalog_count)
+
+    def test_12_v3_catalog_alignment_and_v2_rollback_preserved(self) -> None:
+        v2_retriever = SemanticRetriever(
+            schemes_cache_path=V2_SCHEMES_CACHE_PATH,
+            embeddings_path=V2_SCHEME_EMBEDDINGS_PATH,
+            model_instance=self.client.app.state.retriever.model,
+        )
+        self.assertEqual(v2_retriever.embedding_count, 4703)
+        self.assertEqual(v2_retriever.embedding_dimension, 384)
+
+        cache_df = pd.read_csv(SCHEMES_CACHE_PATH)
+        self.assertIn("Annal Ambedkar Overseas Higher Education Scholarship", cache_df["scheme_name"].tolist())
+        hits = self.client.post(
+            "/api/v1/retrieve",
+            json={"need": "Tamil Nadu student Annal Ambedkar overseas higher education scholarship", "topK": 10},
+        ).json()["results"]
+        self.assertTrue(any(item["schemeId"] == 4704 for item in hits))
 
     def test_11_invalid_allowed_scheme_ids_rejected(self) -> None:
         for bad_allowed in ([0], [-5]):

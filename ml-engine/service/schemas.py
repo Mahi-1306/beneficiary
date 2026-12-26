@@ -82,3 +82,26 @@ class HealthResponse(BaseModel):
     embeddingDimension: int
     modelName: str
     offlineLoaded: bool
+    speechModelName: Optional[str] = None
+    speechLoaded: Optional[bool] = None
+
+
+class TranscribeResponse(BaseModel):
+    """Structured multilingual speech transcription and English query normalization output."""
+
+    model_config = ConfigDict(extra="forbid")
+
+    originalText: str
+    normalizedEnglishText: str
+    detectedLanguage: str
+    requestedLanguage: str
+    languageProbability: float
+    durationSeconds: float
+    inferenceLatencyMs: float
+    normalizationApplied: bool
+    normalizationMethod: str
+    preservedEntities: List[str]
+    needsManualVerification: bool
+    modelName: str
+    fallbackUsed: bool = False
+    ambiguityWarnings: List[str] = Field(default_factory=list)

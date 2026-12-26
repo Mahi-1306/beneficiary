@@ -9,6 +9,9 @@ const STATUS_MESSAGES: Record<number, string> = {
 
 export function normalizeApiError(err: unknown): string {
   if (err instanceof ApiError) {
+    if ((err.status === 503 || err.status === 504 || err.status === 400) && err.error && err.error !== 'Service Unavailable' && err.error !== 'Bad Request') {
+      return err.error
+    }
     return STATUS_MESSAGES[err.status] ?? `An error occurred (${err.status}). Please try again.`
   }
   if (err instanceof Error) {

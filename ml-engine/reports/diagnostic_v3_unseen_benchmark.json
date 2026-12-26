@@ -1,0 +1,568 @@
+{
+  "catalogVersion": "catalog_v3.0.0",
+  "labelProvenance": "DIAGNOSTIC_CURATED_GOLD (V3 unseen queries; separate from V2 500-pair human benchmark)",
+  "summary": {
+    "Baseline_PreFix_V3Pool": {
+      "queriesWithGold": 9,
+      "meanPrecisionAt5": 0.2222,
+      "meanRecallAt5": 0.5222,
+      "meanNdcgAt5": 0.5953,
+      "meanMrr": 0.6944,
+      "meanConstraintViolationRate": 0.2444,
+      "meanJurisdictionViolationRate": 0.0222,
+      "meanLatencyMs": 23.67
+    },
+    "Improved_V3_DirectionAware": {
+      "queriesWithGold": 9,
+      "meanPrecisionAt5": 0.3556,
+      "meanRecallAt5": 0.7333,
+      "meanNdcgAt5": 0.8066,
+      "meanMrr": 0.8889,
+      "meanConstraintViolationRate": 0.0222,
+      "meanJurisdictionViolationRate": 0.0,
+      "meanLatencyMs": 84.05
+    }
+  },
+  "perQuery": [
+    {
+      "queryId": "ORIG_EDU_OVERSEAS_TN",
+      "domain": "Education (Original)",
+      "system": "Baseline_PreFix_V3Pool",
+      "precisionAt5": 0.2,
+      "recallAt5": 0.2,
+      "ndcgAt5": 0.16006965043811028,
+      "mrr": 0.25,
+      "constraintViolationRate": 0.8,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 47.433900000214635,
+      "top5Ids": [
+        3963,
+        2864,
+        4228,
+        4704,
+        1473
+      ],
+      "top5Names": [
+        "Scholarships to Students Studying in Central Government Institution like IIT, IIM, IIIT, NIT and Central Universities",
+        "National Scholarship For Post Graduate Studies",
+        "Study in India Programme",
+        "Annal Ambedkar Overseas Higher Education Scholarship",
+        "Free Education Scholarship for Three-Year Diploma (Polytechnic Courses)"
+      ]
+    },
+    {
+      "queryId": "ORIG_EDU_OVERSEAS_TN",
+      "domain": "Education (Original)",
+      "system": "Improved_V3_DirectionAware",
+      "precisionAt5": 0.6,
+      "recallAt5": 0.6,
+      "ndcgAt5": 0.6595245679994904,
+      "mrr": 1.0,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 305.9457999997903,
+      "top5Ids": [
+        4704,
+        2850,
+        3537,
+        3959,
+        2891
+      ],
+      "top5Names": [
+        "Annal Ambedkar Overseas Higher Education Scholarship",
+        "National Overseas Scholarship For Scheduled Caste Etc. Candidates",
+        "Research Study/Seminar (Grant-in-Aid Scheme)",
+        "Scholarships for Higher Education for Young Achievers Scheme (SHREYAS)  (OBC & Others)",
+        "Netaji Subhas - ICAR International Fellowship"
+      ]
+    },
+    {
+      "queryId": "UNSEEN_EDU_OVERSEAS_SC_TN",
+      "domain": "Education",
+      "system": "Baseline_PreFix_V3Pool",
+      "precisionAt5": 0.2,
+      "recallAt5": 0.5,
+      "ndcgAt5": 0.3868528072345416,
+      "mrr": 0.5,
+      "constraintViolationRate": 0.8,
+      "jurisdictionViolationRate": 0.2,
+      "returnedCount": 5.0,
+      "latencyMs": 16.90119999966555,
+      "top5Ids": [
+        2864,
+        4704,
+        3963,
+        3183,
+        1430
+      ],
+      "top5Names": [
+        "National Scholarship For Post Graduate Studies",
+        "Annal Ambedkar Overseas Higher Education Scholarship",
+        "Scholarships to Students Studying in Central Government Institution like IIT, IIM, IIIT, NIT and Central Universities",
+        "Post Graduate Scholarship for University Rank Holders Scheme",
+        "Financial Support To The Students Of N.E.R For Higher Professional Courses (NEC Merit Scholarship)"
+      ]
+    },
+    {
+      "queryId": "UNSEEN_EDU_OVERSEAS_SC_TN",
+      "domain": "Education",
+      "system": "Improved_V3_DirectionAware",
+      "precisionAt5": 0.4,
+      "recallAt5": 1.0,
+      "ndcgAt5": 1.0,
+      "mrr": 1.0,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 252.46539999989182,
+      "top5Ids": [
+        2850,
+        4704,
+        2852,
+        533,
+        3537
+      ],
+      "top5Names": [
+        "National Overseas Scholarship For Scheduled Caste Etc. Candidates",
+        "Annal Ambedkar Overseas Higher Education Scholarship",
+        "National Overseas Scholarship For Students With Disabilities",
+        "Begum Hazrat Mahal National Scholarship Program",
+        "Research Study/Seminar (Grant-in-Aid Scheme)"
+      ]
+    },
+    {
+      "queryId": "UNSEEN_EDU_DOMESTIC_UG_TN",
+      "domain": "Education",
+      "system": "Baseline_PreFix_V3Pool",
+      "precisionAt5": 0.0,
+      "recallAt5": 0.0,
+      "ndcgAt5": 0.0,
+      "mrr": 0.0,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 18.337000000428816,
+      "top5Ids": [
+        3963,
+        3180,
+        3926,
+        664,
+        3288
+      ],
+      "top5Names": [
+        "Scholarships to Students Studying in Central Government Institution like IIT, IIM, IIIT, NIT and Central Universities",
+        "Post Graduate Indira Gandhi Scholarship For Single Girl Child",
+        "Scholarship (Above VIII Standard) - Tamil Nadu",
+        "CBSE Merit Scholarship Scheme For Single Girl Child",
+        "Pragati Scholarship Scheme For Girl Students (Technical Degree)"
+      ]
+    },
+    {
+      "queryId": "UNSEEN_EDU_DOMESTIC_UG_TN",
+      "domain": "Education",
+      "system": "Improved_V3_DirectionAware",
+      "precisionAt5": 0.0,
+      "recallAt5": 0.0,
+      "ndcgAt5": 0.0,
+      "mrr": 0.0,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 37.116299999979674,
+      "top5Ids": [
+        3771,
+        3926,
+        3288,
+        3289,
+        3963
+      ],
+      "top5Names": [
+        "Scheme for Meritorious Students to Pursue Higher Secondary Education in the Best Schools of Tamil Nadu",
+        "Scholarship (Above VIII Standard) - Tamil Nadu",
+        "Pragati Scholarship Scheme For Girl Students (Technical Degree)",
+        "Pragati Scholarship Scheme For Girl Students (Technical Diploma)",
+        "Scholarships to Students Studying in Central Government Institution like IIT, IIM, IIIT, NIT and Central Universities"
+      ]
+    },
+    {
+      "queryId": "UNSEEN_AGRI_DRYLAND_TN",
+      "domain": "Agriculture",
+      "system": "Baseline_PreFix_V3Pool",
+      "precisionAt5": 0.4,
+      "recallAt5": 0.6666666666666666,
+      "ndcgAt5": 0.819876640193745,
+      "mrr": 1.0,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 18.117600000550738,
+      "top5Ids": [
+        4697,
+        1226,
+        3329,
+        4449,
+        4698
+      ],
+      "top5Names": [
+        "Tamil Nadu Mission for Sustainable Dry Land Development (TNMSDD)",
+        "Farmers Training",
+        "Primary Cooperative Agriculture and Rural Development Bank: For Horticulture",
+        "Training to Farmers",
+        "Collective Farming - Tamil Nadu"
+      ]
+    },
+    {
+      "queryId": "UNSEEN_AGRI_DRYLAND_TN",
+      "domain": "Agriculture",
+      "system": "Improved_V3_DirectionAware",
+      "precisionAt5": 0.4,
+      "recallAt5": 0.6666666666666666,
+      "ndcgAt5": 0.878961873034099,
+      "mrr": 1.0,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 24.162800000340212,
+      "top5Ids": [
+        4697,
+        4698,
+        1226,
+        4588,
+        4449
+      ],
+      "top5Names": [
+        "Tamil Nadu Mission for Sustainable Dry Land Development (TNMSDD)",
+        "Collective Farming - Tamil Nadu",
+        "Farmers Training",
+        "Visit of Contract Farming Farmers to the Research Stations in Karnataka",
+        "Training to Farmers"
+      ]
+    },
+    {
+      "queryId": "UNSEEN_AGRI_WORKER_TN",
+      "domain": "Agriculture",
+      "system": "Baseline_PreFix_V3Pool",
+      "precisionAt5": 0.2,
+      "recallAt5": 0.3333333333333333,
+      "ndcgAt5": 0.7262287617954056,
+      "mrr": 1.0,
+      "constraintViolationRate": 0.4,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 25.335199999972247,
+      "top5Ids": [
+        4696,
+        1226,
+        911,
+        2367,
+        3090
+      ],
+      "top5Names": [
+        "Chief Minister's Uzhavar Pathukappu Thittam - Tamil Nadu",
+        "Farmers Training",
+        "Destitute Agricultural Labourers Pension Scheme",
+        "Marriage Assistance",
+        "Pension to Unmarried Poor, Incapacitated Women of Age 50 years and above"
+      ]
+    },
+    {
+      "queryId": "UNSEEN_AGRI_WORKER_TN",
+      "domain": "Agriculture",
+      "system": "Improved_V3_DirectionAware",
+      "precisionAt5": 0.4,
+      "recallAt5": 0.6666666666666666,
+      "ndcgAt5": 0.8304853296300547,
+      "mrr": 1.0,
+      "constraintViolationRate": 0.2,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 37.67179999977088,
+      "top5Ids": [
+        4696,
+        911,
+        1226,
+        4698,
+        4498
+      ],
+      "top5Names": [
+        "Chief Minister's Uzhavar Pathukappu Thittam - Tamil Nadu",
+        "Destitute Agricultural Labourers Pension Scheme",
+        "Farmers Training",
+        "Collective Farming - Tamil Nadu",
+        "Unemployment Assistance Scheme - Tamil Nadu"
+      ]
+    },
+    {
+      "queryId": "UNSEEN_HEALTH_AUTISM_AI",
+      "domain": "Healthcare",
+      "system": "Baseline_PreFix_V3Pool",
+      "precisionAt5": 0.2,
+      "recallAt5": 1.0,
+      "ndcgAt5": 0.6309297535714574,
+      "mrr": 0.5,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 19.772399999965273,
+      "top5Ids": [
+        130,
+        2911,
+        1684,
+        3304,
+        3231
+      ],
+      "top5Names": [
+        "Aam Aadmi Bima Yojana",
+        "Niramaya Health Insurance Scheme",
+        "Group Insurance Scheme for Powerloom Weavers",
+        "Pre Matric Scholarship For Students With Disabilities",
+        "Pradhan Mantri Garib Kalyan Package : Insurance Scheme For Health Workers Fighting COVID-19"
+      ]
+    },
+    {
+      "queryId": "UNSEEN_HEALTH_AUTISM_AI",
+      "domain": "Healthcare",
+      "system": "Improved_V3_DirectionAware",
+      "precisionAt5": 0.2,
+      "recallAt5": 1.0,
+      "ndcgAt5": 1.0,
+      "mrr": 1.0,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 16.840399999637157,
+      "top5Ids": [
+        2911,
+        3231,
+        1684,
+        3304,
+        130
+      ],
+      "top5Names": [
+        "Niramaya Health Insurance Scheme",
+        "Pradhan Mantri Garib Kalyan Package : Insurance Scheme For Health Workers Fighting COVID-19",
+        "Group Insurance Scheme for Powerloom Weavers",
+        "Pre Matric Scholarship For Students With Disabilities",
+        "Aam Aadmi Bima Yojana"
+      ]
+    },
+    {
+      "queryId": "UNSEEN_DISABILITY_MAINT_TN",
+      "domain": "Disability",
+      "system": "Baseline_PreFix_V3Pool",
+      "precisionAt5": 0.4,
+      "recallAt5": 0.6666666666666666,
+      "ndcgAt5": 0.9072836011519267,
+      "mrr": 1.0,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 17.74810000006255,
+      "top5Ids": [
+        4703,
+        2327,
+        2328,
+        2325,
+        2324
+      ],
+      "top5Names": [
+        "Maintenance Allowance for Intellectually Disabled Persons - Tamil Nadu",
+        "Maintenance Allowance to Intellectually Disabled Persons",
+        "Maintenance Allowance to Severely Affected Persons",
+        "Maintenance Allowance for Persons Affected with Muscular Dystrophy",
+        "Maintenance Allowance for Leprosy Affected Persons"
+      ]
+    },
+    {
+      "queryId": "UNSEEN_DISABILITY_MAINT_TN",
+      "domain": "Disability",
+      "system": "Improved_V3_DirectionAware",
+      "precisionAt5": 0.4,
+      "recallAt5": 0.6666666666666666,
+      "ndcgAt5": 0.9072836011519267,
+      "mrr": 1.0,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 25.84449999994831,
+      "top5Ids": [
+        4703,
+        2327,
+        2328,
+        2325,
+        2324
+      ],
+      "top5Names": [
+        "Maintenance Allowance for Intellectually Disabled Persons - Tamil Nadu",
+        "Maintenance Allowance to Intellectually Disabled Persons",
+        "Maintenance Allowance to Severely Affected Persons",
+        "Maintenance Allowance for Persons Affected with Muscular Dystrophy",
+        "Maintenance Allowance for Leprosy Affected Persons"
+      ]
+    },
+    {
+      "queryId": "UNSEEN_WOMEN_COIR_AI",
+      "domain": "Women Welfare",
+      "system": "Baseline_PreFix_V3Pool",
+      "precisionAt5": 0.2,
+      "recallAt5": 1.0,
+      "ndcgAt5": 1.0,
+      "mrr": 1.0,
+      "constraintViolationRate": 0.2,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 20.364799999697425,
+      "top5Ids": [
+        792,
+        812,
+        628,
+        4668,
+        2871
+      ],
+      "top5Names": [
+        "Coir Vikas Yojana-Skill Upgradation and Mahila Coir Yojana",
+        "Comprehensive Handicrafts Cluster Development Scheme",
+        "Capacity Building For Service Providers - Entrepreneurship Programme",
+        "Women Scientist Scheme-C",
+        "National Talent Scholarship Undergraduate"
+      ]
+    },
+    {
+      "queryId": "UNSEEN_WOMEN_COIR_AI",
+      "domain": "Women Welfare",
+      "system": "Improved_V3_DirectionAware",
+      "precisionAt5": 0.2,
+      "recallAt5": 1.0,
+      "ndcgAt5": 1.0,
+      "mrr": 1.0,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 23.290400000405498,
+      "top5Ids": [
+        792,
+        2295,
+        790,
+        4668,
+        812
+      ],
+      "top5Names": [
+        "Coir Vikas Yojana-Skill Upgradation and Mahila Coir Yojana",
+        "Mahatma Gandhi National Rural Employment Guarantee Act",
+        "Coir Vikas Yojana- Coir Industry Technology Upgradation Scheme",
+        "Women Scientist Scheme-C",
+        "Comprehensive Handicrafts Cluster Development Scheme"
+      ]
+    },
+    {
+      "queryId": "UNSEEN_PENSION_FARMER_TN",
+      "domain": "Pension",
+      "system": "Baseline_PreFix_V3Pool",
+      "precisionAt5": 0.2,
+      "recallAt5": 0.3333333333333333,
+      "ndcgAt5": 0.7262287617954056,
+      "mrr": 1.0,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 28.98910000021715,
+      "top5Ids": [
+        2958,
+        4696,
+        911,
+        2950,
+        913
+      ],
+      "top5Names": [
+        "Old Age Pension Scheme under Chief  Minister’s Uzhavar Padhukappu Thittam",
+        "Chief Minister's Uzhavar Pathukappu Thittam - Tamil Nadu",
+        "Destitute Agricultural Labourers Pension Scheme",
+        "Old Age Homes - Tamil Nadu",
+        "Destitute Widow Pension Scheme"
+      ]
+    },
+    {
+      "queryId": "UNSEEN_PENSION_FARMER_TN",
+      "domain": "Pension",
+      "system": "Improved_V3_DirectionAware",
+      "precisionAt5": 0.6,
+      "recallAt5": 1.0,
+      "ndcgAt5": 0.9832184408687481,
+      "mrr": 1.0,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 33.1423999996332,
+      "top5Ids": [
+        2958,
+        1862,
+        4696,
+        4700,
+        2950
+      ],
+      "top5Names": [
+        "Old Age Pension Scheme under Chief  Minister’s Uzhavar Padhukappu Thittam",
+        "Indira Gandhi National Old Age Pension Scheme -Tamil Nadu",
+        "Chief Minister's Uzhavar Pathukappu Thittam - Tamil Nadu",
+        "Indira Gandhi National Old Age Pension Scheme (IGNOAPS) - Tamil Nadu",
+        "Old Age Homes - Tamil Nadu"
+      ]
+    },
+    {
+      "queryId": "UNSEEN_IMPOSSIBLE_NO_MATCH",
+      "domain": "Negative Control",
+      "system": "Baseline_PreFix_V3Pool",
+      "precisionAt5": 0.0,
+      "recallAt5": 0.0,
+      "ndcgAt5": 0.0,
+      "mrr": 0.0,
+      "constraintViolationRate": 0.8,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 27.63310000045749,
+      "top5Ids": [
+        4704,
+        2864,
+        4228,
+        1912,
+        3963
+      ],
+      "top5Names": [
+        "Annal Ambedkar Overseas Higher Education Scholarship",
+        "National Scholarship For Post Graduate Studies",
+        "Study in India Programme",
+        "Innovation In Science Pursuit For Inspired Research (INSPIRE) - Scholarship For Higher Education (SHE)",
+        "Scholarships to Students Studying in Central Government Institution like IIT, IIM, IIIT, NIT and Central Universities"
+      ]
+    },
+    {
+      "queryId": "UNSEEN_IMPOSSIBLE_NO_MATCH",
+      "domain": "Negative Control",
+      "system": "Improved_V3_DirectionAware",
+      "precisionAt5": 0.0,
+      "recallAt5": 0.0,
+      "ndcgAt5": 0.0,
+      "mrr": 0.0,
+      "constraintViolationRate": 0.0,
+      "jurisdictionViolationRate": 0.0,
+      "returnedCount": 5.0,
+      "latencyMs": 480.621799999426,
+      "top5Ids": [
+        4704,
+        2850,
+        2852,
+        4538,
+        1786
+      ],
+      "top5Names": [
+        "Annal Ambedkar Overseas Higher Education Scholarship",
+        "National Overseas Scholarship For Scheduled Caste Etc. Candidates",
+        "National Overseas Scholarship For Students With Disabilities",
+        "VAIshwik BHArtiya Vaigyanik (VAIBHAV) Fellowship",
+        "ICSSR International Collaboration"
+      ]
+    }
+  ]
+}

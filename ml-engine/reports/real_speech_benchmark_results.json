@@ -1,0 +1,7 @@
+{
+  "status": "NO_HUMAN_RECORDINGS_PRESENT",
+  "manifestPath": "C:\\Users\\kmahi\\OneDrive\\Desktop\\new project\\remediation\\voice\\real_speech_manifest.csv",
+  "manifestRows": 1,
+  "evaluatedCount": 0,
+  "note": "Place consented human WAV/WebM/MP3 recordings in remediation/voice/audio/ and update real_speech_manifest.csv."
+}

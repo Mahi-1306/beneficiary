@@ -25,9 +25,9 @@ export class ApiError extends Error {
 
 async function handleResponse<T>(res: Response): Promise<T> {
   if (!res.ok) {
-    let body: { status?: number; error?: string; path?: string } = {}
+    let body: { status?: number; error?: string; message?: string; path?: string } = {}
     try { body = await res.json() } catch { /* ignore */ }
-    throw new ApiError(res.status, body.error ?? res.statusText, body.path ?? '')
+    throw new ApiError(res.status, body.message ?? body.error ?? res.statusText, body.path ?? '')
   }
   if (res.status === 204) return undefined as T
   return res.json()

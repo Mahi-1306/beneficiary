@@ -32,6 +32,15 @@ public class BeneficiaryWorkflow {
     @Column(nullable = false, columnDefinition = "TEXT")
     private String rawNeed;
 
+    @Column(columnDefinition = "TEXT")
+    private String originalNeed;
+
+    @Column(length = 16)
+    private String inputMode;
+
+    @Column(length = 16)
+    private String spokenLanguage;
+
     @Column(nullable = false, columnDefinition = "MEDIUMTEXT")
     private String intentJson;
 
